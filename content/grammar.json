@@ -3287,7 +3287,16 @@
     ],
     "relatedWordIds": [
       "w_chodba",
-      "w_roh"
+      "w_roh",
+      "w_bricho",
+      "w_katedra",
+      "w_mlha",
+      "w_ostrov",
+      "w_ruka",
+      "w_sprcha",
+      "w_stav",
+      "w_ustav",
+      "w_vitr"
     ]
   },
   {
@@ -3419,7 +3428,17 @@
       "w_hrmet",
       "w_foukat",
       "w_klouzat",
-      "w_snezit"
+      "w_snezit",
+      "w_jaro",
+      "w_podzim",
+      "w_zima",
+      "w_predpoved",
+      "w_stupen",
+      "w_vedro",
+      "w_vitr",
+      "w_teplota",
+      "w_snih",
+      "w_dest"
     ]
   },
   {
@@ -3580,6 +3599,360 @@
       "w_plati",
       "w_uprimnou_soustrast",
       "w_co_bezi_v_kine"
+    ]
+  },
+  {
+    "id": "g104",
+    "number": 104,
+    "titleCz": "HONZOVA RODINA",
+    "titleZh": "課文：Honza 的家人（Hana 要去見家長）",
+    "source": "L11p1",
+    "bodyHtml": "<p class=\"zh\">第 11 課課文：Honza 的父母邀請 Hana 到家裡作客，Honza 先介紹自己的家人。重點是<span class=\"hl\">家庭成員</span>、年齡比較（starší, nejstarší）和反身動詞 <span class=\"cz-i\">starat se o, podobat se, představit si</span>。</p><table><thead><tr><th>人物</th><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Hanko, naši vás pozvali k nám na návštěvu!</td><td class=\"zh\">Hanka，我爸媽邀請你們來我家作客！</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">To má být vtip nebo co?</td><td class=\"zh\">你在開玩笑嗎？</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Ale vůbec ne! Říkali, že spolu chodíme už skoro dva roky a ještě neznají tvoji rodinu.</td><td class=\"zh\">才不是！他們說我們交往快兩年了，還不認識你的家人。</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">Moje rodina… To není nic zajímavého… A co tvoje rodina? Jaká je?</td><td class=\"zh\">我的家人…沒什麼好說的…那你家呢？是什麼樣子？</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Moje rodina je docela srandovní. Asi je to tím, že je velká. Můj táta se jmenuje Jirka. Je inženýr. Podniká, má malou stavební firmu. Pořád má moc práce. Od rána do večera.</td><td class=\"zh\">我家蠻好笑的，大概是因為人很多。我爸叫 Jirka，是工程師，自己做生意，開一家小營造公司。他總是很忙，從早忙到晚。</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">Neustále opakuje: „Nevím, co dřív.\" … Má rád dobré jídlo a chodí rád na ryby. Nikdo neví proč, protože ryby nejí ani na Vánoce.</td><td class=\"zh\">他一直說：「我不知道先做哪個。」…他喜歡美食，也喜歡釣魚。沒人知道為什麼，因為他連聖誕節都不吃魚。</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">Moje maminka se jmenuje Anna. Učí angličtinu a francouzštinu na jazykové škole. … Teď se hlavně stará o děti. Máma půjde brzo do penze. Doma pořád uklízí a strašně se zlobí, když je nepořádek.</td><td class=\"zh\">我媽叫 Anna，在語言學校教英文和法文。…現在主要在照顧孩子。她快退休了。她在家一直打掃，家裡一亂就很生氣。</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">„Co dělají ty boty v předsíni, když mají být v botníku…\" a tak dále. No, dokážeš si to představit.</td><td class=\"zh\">「鞋子怎麼在玄關，不是該在鞋櫃裡嗎…」等等。你可以想像吧。</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">Moje starší sestra Katka už má dvě děti. Vdala se před třemi roky. To byl tenkrát skandál v rodině… Katka se totiž musela po maturitě vdát a rodiče si mysleli, že bude studovat.</td><td class=\"zh\">我姊姊 Katka 已經有兩個小孩，三年前結婚。那時候在家裡是個醜聞…因為她高中畢業考後就不得不結婚，而爸媽以為她會繼續念書。</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">Teď jsou všichni rádi: Davídek a Janička jsou miláčkové celé rodiny. Její muž Robert je ekonom.</td><td class=\"zh\">現在大家都很開心：Davídek 和 Janička 是全家的寶貝。她先生 Robert 是經濟學家。</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">Cože! Ty máš dva bratry?</td><td class=\"zh\">什麼！你有兩個哥哥？</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Mirka znáš, ten je nejstarší, žije v Německu… Mám ještě jednoho bratra, Pavla. To je můj starší bratr. O pět minut.</td><td class=\"zh\">Mirek 你認識，他最大，住在德國…我還有一個哥哥 Pavel，他比我大，大五分鐘。</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">O pět minut starší? To není možné! Jste úplně stejní?</td><td class=\"zh\">大五分鐘？不可能吧！你們長得一模一樣嗎？</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Podobáme se jako vejce vejci. … Pavel má dioptrii, ale nenosí brýle, takže trochu víc mrká než já…</td><td class=\"zh\">我們像兩顆蛋一樣像。…Pavel 近視但不戴眼鏡，所以比我更常眨眼…</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">A máš ještě prarodiče?</td><td class=\"zh\">你的祖父母還在嗎？</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Všichni prarodiče už bohužel zemřeli.</td><td class=\"zh\">很可惜，祖父母都已經過世了。</td></tr></tbody></table><table><thead><tr><th>片語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">naši</td><td class=\"zh\">我爸媽（口語）；k nám 到我們家</td></tr><tr><td class=\"cz-i\">chodit spolu</td><td class=\"zh\">交往</td></tr><tr><td class=\"cz-i\">je to tím, že…</td><td class=\"zh\">那是因為…；Čím to je? 為什麼會這樣？</td></tr><tr><td class=\"cz-i\">Nevím, co dřív.</td><td class=\"zh\">我不知道從哪裡開始</td></tr><tr><td class=\"cz-i\">starat se o + 4 格</td><td class=\"zh\">照顧</td></tr><tr><td class=\"cz-i\">starší – nejstarší・mladší – nejmladší</td><td class=\"zh\">比較老／最老・比較小／最小；O kolik je starší? 大幾歲？</td></tr><tr><td class=\"cz-i\">být v jiném stavu</td><td class=\"zh\">懷孕（委婉）＝ čekat dítě／miminko</td></tr><tr><td class=\"cz-i\">dokážeš si to představit</td><td class=\"zh\">你可以想像</td></tr><tr><td class=\"cz-i\">podobat se jako vejce vejci</td><td class=\"zh\">長得一模一樣</td></tr><tr><td class=\"cz-i\">Buď klidná!</td><td class=\"zh\">別擔心！</td></tr><tr><td class=\"cz-i\">víc než já</td><td class=\"zh\">比我多</td></tr></tbody></table><p class=\"callout zh\">▲ 三個 <span class=\"cz-i\">představit</span>：<span class=\"cz-i\">představit někoho</span> 介紹某人（Chci tě představit naší rodině.）・<span class=\"cz-i\">představit se</span> 自我介紹（Můžu se představit? Jsem Honza.）・<span class=\"hl\"><span class=\"cz-i\">představit si</span></span> 想像（Neumíš si to představit!）<br><span class=\"cz-i\">vzít si něco</span> 拿某物 × <span class=\"cz-i\">vzít se</span> 結婚（＝ mít svatbu）</p>",
+    "categories": [
+      "situation"
+    ],
+    "relatedWordIds": [
+      "w_svatba",
+      "w_spolu",
+      "w_predstavit_se",
+      "w_predstavit_si",
+      "w_prekladat",
+      "w_starat_se",
+      "w_brat_se",
+      "w_podobat_se"
+    ]
+  },
+  {
+    "id": "g105",
+    "number": 105,
+    "titleCz": "Rodina a příbuzní",
+    "titleZh": "家人與親戚：家族樹、婚姻狀態",
+    "source": "L11p1",
+    "bodyHtml": "<table><thead><tr><th>捷克語</th><th>中文</th><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">dědeček, babička</td><td class=\"zh\">祖父、祖母</td><td class=\"cz-i\">prarodiče</td><td class=\"zh\">祖父母</td></tr><tr><td class=\"cz-i\">otec (táta), matka (máma)</td><td class=\"zh\">父親、母親</td><td class=\"cz-i\">rodiče</td><td class=\"zh\">父母</td></tr><tr><td class=\"cz-i\">bratr, sestra</td><td class=\"zh\">兄弟、姊妹</td><td class=\"cz-i\">sourozenci</td><td class=\"zh\">兄弟姊妹</td></tr><tr><td class=\"cz-i\">strýc (strejda), teta</td><td class=\"zh\">叔伯舅、姑姨</td><td class=\"cz-i\">bratranec, sestřenice</td><td class=\"zh\">堂表兄弟、堂表姊妹</td></tr><tr><td class=\"cz-i\">synovec, neteř</td><td class=\"zh\">姪子／外甥、姪女／外甥女</td><td class=\"cz-i\">vnuk, vnučka</td><td class=\"zh\">孫子、孫女</td></tr><tr><td class=\"cz-i\">švagr, švagrová</td><td class=\"zh\">姊夫／妹夫、嫂嫂／弟媳</td><td class=\"cz-i\">tchán, tchyně</td><td class=\"zh\">岳父／公公、岳母／婆婆</td></tr><tr><td class=\"cz-i\">zeť, snacha</td><td class=\"zh\">女婿、媳婦</td><td class=\"cz-i\">dvojče (dvojčata)</td><td class=\"zh\">雙胞胎</td></tr><tr><td class=\"cz-i\">jedináček</td><td class=\"zh\">獨生子女</td><td class=\"cz-i\">nevlastní bratr / sestra</td><td class=\"zh\">同父異母／同母異父的兄弟姊妹</td></tr></tbody></table><table><thead><tr><th>婚姻與生活狀態</th><th>男</th><th>女</th></tr></thead><tbody><tr><td class=\"zh\">已婚</td><td class=\"cz-i\">ženatý（ženit se / oženit se）</td><td class=\"cz-i\">vdaná（vdávat se / vdát se）</td></tr><tr><td class=\"zh\">單身</td><td class=\"cz-i\">svobodný</td><td class=\"cz-i\">svobodná</td></tr><tr><td class=\"zh\">離婚</td><td class=\"cz-i\">rozvedený</td><td class=\"cz-i\">rozvedená</td></tr><tr><td class=\"zh\">喪偶</td><td class=\"cz-i\">vdovec</td><td class=\"cz-i\">vdova</td></tr><tr><td class=\"zh\">沒有小孩</td><td class=\"cz-i\">bezdětný</td><td class=\"cz-i\">bezdětná</td></tr><tr><td class=\"zh\">退休／家管</td><td class=\"cz-i\">v důchodu</td><td class=\"cz-i\">v domácnosti</td></tr></tbody></table><p class=\"callout zh\"><span class=\"hl\">結婚</span>分男女：男人 <span class=\"cz-i\">ženit se</span>（娶 žena），女人 <span class=\"cz-i\">vdávat se</span>；兩人一起 <span class=\"cz-i\">brát se / vzít se</span>。</p><p class=\"zh\">描述自己的家（p149）：<span class=\"cz-i\">Nemám žádné sourozence. Jsem jedináček.</span>・<span class=\"cz-i\">Mám jednu sestru. Mám jednoho bratra.</span>・<span class=\"cz-i\">Mám starší/mladší sestru. Mám staršího/mladšího bratra.</span>・<span class=\"cz-i\">Mám dva/dvě, tři, čtyři starší/mladší bratry a sestry.</span>・<span class=\"cz-i\">Mám pět starších/mladších bratrů a sester.</span></p><p class=\"zh\">可以練習的問題：<span class=\"cz-i\">Kolik máte strýců (z otcovy / z matčiny strany)? Žijou ještě vaši prarodiče? Schází se vaše rodina často? U jakých příležitostí se scházíte? Kolik je vás, když se sejdete všichni?</span></p>",
+    "categories": [
+      "situation"
+    ],
+    "relatedWordIds": [
+      "w_manzel",
+      "w_matka",
+      "w_dedecek",
+      "w_babicka",
+      "w_syn",
+      "w_rodice",
+      "w_prarodice",
+      "w_teta",
+      "w_bratranec",
+      "w_sestrenice",
+      "w_sourozenec",
+      "w_jedinacek",
+      "w_dvojce",
+      "w_stryc",
+      "w_strejda",
+      "w_synovec",
+      "w_neter",
+      "w_svagr",
+      "w_svagrova",
+      "w_tchan",
+      "w_tchyne",
+      "w_zet",
+      "w_snacha",
+      "w_dcera",
+      "w_manzelka",
+      "w_vnuk",
+      "w_vnucka",
+      "w_vdovec",
+      "w_vdova",
+      "w_pribuzny",
+      "w_duchod",
+      "w_domacnost",
+      "w_rozvedeny",
+      "w_svobodny",
+      "w_bezdetny",
+      "w_nevlastni",
+      "w_zenaty",
+      "w_vdana",
+      "w_rozvadet_se",
+      "w_vdavat_se",
+      "w_zenit_se",
+      "w_brat_se"
+    ]
+  },
+  {
+    "id": "g106",
+    "number": 106,
+    "titleCz": "Nominativ plurálu Ma.",
+    "titleZh": "陽性有生名詞的複數第 1 格（kluk → kluci）",
+    "source": "L11p1",
+    "bodyHtml": "<p class=\"zh\">陽性有生名詞（人、動物）的複數第 1 格跟其他性別不同，有三種主要字尾：<span class=\"hl\">-i、-é、-ové</span>。</p><table><thead><tr><th>字尾</th><th>規則</th><th>例</th></tr></thead><tbody><tr><td class=\"cz-i\">-i</td><td class=\"zh\">大多數字；-d, -t, -n 拼成 -di, -ti, -ni（發軟音）</td><td class=\"cz-i\">kamarád → kamarádi, student → studenti, pán → páni</td></tr><tr><td class=\"cz-i\">-i ＋ 子音交替</td><td class=\"zh\">k → c・h → z・ch → š・r → ř</td><td class=\"cz-i\">kluk → kluci・pstruh → pstruzi・Čech → Češi・bratr → bratři</td></tr><tr><td class=\"cz-i\">-é</td><td class=\"zh\">-an・-ista・-(t)el</td><td class=\"cz-i\">Američan → Američané (Američani)・turista → turisté・učitel → učitelé, Španěl → Španělé</td></tr><tr><td class=\"cz-i\">-ové</td><td class=\"zh\">短字、外來字根；以 -a 結尾的陽性字</td><td class=\"cz-i\">syn → synové, Ital → Italové, ekonom → ekonomové・kolega → kolegové, předseda → předsedové</td></tr></tbody></table><table><thead><tr><th>要特別記的</th><th>複數第 1 格</th></tr></thead><tbody><tr><td class=\"cz-i\">otec, cizinec</td><td class=\"cz-i\">otcové, cizinci（-e- 消失）</td></tr><tr><td class=\"cz-i\">pes, lev</td><td class=\"cz-i\">psi, lvi</td></tr><tr><td class=\"cz-i\">člověk</td><td class=\"cz-i\">lidi（lidé）</td></tr><tr><td class=\"cz-i\">přítel</td><td class=\"cz-i\">přátelé</td></tr><tr><td class=\"cz-i\">rodič</td><td class=\"cz-i\">rodiče</td></tr></tbody></table><table><thead><tr><th>形容詞與代名詞</th><th>單數</th><th>複數</th></tr></thead><tbody><tr><td class=\"zh\">ten + 形容詞 -ý → -í</td><td class=\"cz-i\">ten malý dobrý inteligentní kluk</td><td class=\"cz-i\">ti malí dobří inteligentní kluci</td></tr><tr><td class=\"zh\">-rý → -ří・-ký → -cí・-hý → -zí・-chý → -ší</td><td class=\"cz-i\">dobrý, hezký, drahý, tichý</td><td class=\"cz-i\">dobří, hezcí, drazí, tiší</td></tr><tr><td class=\"zh\">-ský → -ští・-cký → -čtí</td><td class=\"cz-i\">český profesor・anglický student</td><td class=\"cz-i\">čeští profesoři・angličtí studenti</td></tr><tr><td class=\"zh\">所有格</td><td class=\"cz-i\">můj, tvůj, náš, váš</td><td class=\"cz-i\">moji, tvoji, naši, vaši rodiče</td></tr><tr><td class=\"zh\">každý → všichni</td><td class=\"cz-i\">každý člověk</td><td class=\"cz-i\">všichni lidi</td></tr></tbody></table><p class=\"callout zh\"><span class=\"cz-i\">To je ten můj kamarád.</span> → <span class=\"cz-i\">To jsou ti moji kamarádi.</span><br>國籍：<span class=\"cz-i\">Češi, Slováci, Poláci, Francouzi, Japonci, Korejci, Finové, Rusové, Norové, Dánové, Italové, Angličané, Američané, Číňané, Španělé</span></p>",
+    "categories": [
+      "case-1",
+      "adjective",
+      "pronoun"
+    ],
+    "relatedWordIds": [
+      "w_kamarad",
+      "w_pritel",
+      "w_cizinec",
+      "w_clovek",
+      "w_cech",
+      "w_pstruh",
+      "w_otec",
+      "w_bratranec",
+      "w_stryc",
+      "w_hoch",
+      "w_predseda",
+      "w_policista",
+      "w_ekonom",
+      "w_lev",
+      "w_slon",
+      "w_tichy"
+    ]
+  },
+  {
+    "id": "g107",
+    "number": 107,
+    "titleCz": "Kdo kde pracuje?",
+    "titleZh": "職業的複數與工作地點（v / na + 第 6 格）",
+    "source": "L11p1",
+    "bodyHtml": "<table><thead><tr><th>在哪裡工作（第 6 格）</th><th>誰（複數第 1 格）</th></tr></thead><tbody><tr><td class=\"cz-i\">v nemocnici</td><td class=\"cz-i\">lékaři a lékařky</td></tr><tr><td class=\"cz-i\">v bance</td><td class=\"cz-i\">úředníci a úřednice, manažeři a manažerky</td></tr><tr><td class=\"cz-i\">na úřadě</td><td class=\"cz-i\">úředníci a úřednice</td></tr><tr><td class=\"cz-i\">ve škole</td><td class=\"cz-i\">učitelé a učitelky</td></tr><tr><td class=\"cz-i\">na policii</td><td class=\"cz-i\">policisté a policistky</td></tr><tr><td class=\"cz-i\">na fakultě</td><td class=\"cz-i\">profesoři a profesorky</td></tr><tr><td class=\"cz-i\">v obchodě</td><td class=\"cz-i\">prodavači a prodavačky</td></tr><tr><td class=\"cz-i\">ve firmě</td><td class=\"cz-i\">manažeři a manažerky</td></tr><tr><td class=\"cz-i\">v restauraci</td><td class=\"cz-i\">číšníci a číšnice</td></tr><tr><td class=\"cz-i\">u soudu</td><td class=\"cz-i\">soudci a soudkyně, právníci a právničky</td></tr><tr><td class=\"cz-i\">na velvyslanectví</td><td class=\"cz-i\">diplomaté a diplomatky</td></tr><tr><td class=\"cz-i\">v rádiu</td><td class=\"cz-i\">redaktoři a redaktorky</td></tr></tbody></table><p class=\"zh\">本表配對依課本 p151 ex.8 的工作地點與職業列表整理（課本未附解答，配對為常識判斷）。</p><p class=\"callout zh\">▲ <span class=\"cz-i\">Čím chceš být?</span> 你想當什麼？→ <span class=\"cz-i\">být + 第 7 格</span>：<span class=\"cz-i\">Chce být novinářem.</span>・<span class=\"cz-i\">Proč Honza nechce být učitelem?</span></p>",
+    "categories": [
+      "case-1",
+      "case-6",
+      "situation"
+    ],
+    "relatedWordIds": [
+      "w_prodavac",
+      "w_inzenyr",
+      "w_cisnik",
+      "w_lekar",
+      "w_urednik",
+      "w_pravnik",
+      "w_soudce",
+      "w_manazer",
+      "w_redaktor",
+      "w_policista",
+      "w_diplomat",
+      "w_firma",
+      "w_soud",
+      "w_velvyslanectvi",
+      "w_vstupovat"
+    ]
+  },
+  {
+    "id": "g108",
+    "number": 108,
+    "titleCz": "PŘÁTELÉ – voláme si, známe se",
+    "titleZh": "課文：朋友（互相：se／si）",
+    "source": "L11p1",
+    "bodyHtml": "<table><thead><tr><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">Ahoj! Jmenuju se Hanka. Už se známe. Mám mluvit o rodině? Moc se mi nechce, skoro žádnou nemám.</td><td class=\"zh\">嗨！我叫 Hanka，我們已經認識了。要我講家人嗎？我不太想講，我幾乎沒有家人。</td></tr><tr><td class=\"cz-i\">Nemám sourozence, rodiče se rozvedli, když jsem byla malá. Žila jsem s matkou, otce vidím jen málokdy.</td><td class=\"zh\">我沒有兄弟姊妹，我小時候爸媽就離婚了。我跟媽媽住，很少見到爸爸。</td></tr><tr><td class=\"cz-i\">Je podruhé ženatý, jeho novou rodinu vůbec neznám. Vím jenom, že mám jednoho nevlastního bratra a dvě nevlastní sestry.</td><td class=\"zh\">他再婚了，我完全不認識他的新家庭。只知道我有一個同父異母的弟弟和兩個妹妹。</td></tr><tr><td class=\"cz-i\">Jsem společenská, mám hodně přátel. Mám dvě opravdu dobré kamarádky: Janu a Kláru. Známe se už od základní školy.</td><td class=\"zh\">我很外向，朋友很多。我有兩個真正的好朋友：Jana 和 Klára。我們從小學就認識。</td></tr><tr><td class=\"cz-i\">Často si voláme. … Když máme problémy, pomáháme si. Říkáme si opravdu všechno. Nemáme žádná tajemství.</td><td class=\"zh\">我們常互相打電話。…有問題時互相幫忙。我們真的什麼都跟對方說，沒有秘密。</td></tr><tr><td class=\"cz-i\">Mám dobré známé taky z univerzity. Je to opravdu skvělá parta. Jezdíme každou zimu na hory … často se navštěvujeme.</td><td class=\"zh\">我在大學也有很好的朋友，是很棒的一群人。我們每年冬天去山上…常常互相拜訪。</td></tr><tr><td class=\"cz-i\">V naší partě jsme nejen my, Češi, ale taky cizinci. … Nejvíc se kamarádím s Hannou a Juanem.</td><td class=\"zh\">我們這群不只有我們捷克人，也有外國人。…我跟 Hanna 和 Juan 最要好。</td></tr><tr><td class=\"cz-i\">Věřím, že naše přátelství nikdy neskončí.</td><td class=\"zh\">我相信我們的友誼永遠不會結束。</td></tr></tbody></table><table><thead><tr><th>一般動詞</th><th>互相做（reciprocal）</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">znát</td><td class=\"cz-i\">známe se</td><td class=\"zh\">我們互相認識</td></tr><tr><td class=\"cz-i\">volat</td><td class=\"cz-i\">voláme si</td><td class=\"zh\">我們互相打電話</td></tr><tr><td class=\"cz-i\">pomáhat</td><td class=\"cz-i\">pomáháme si</td><td class=\"zh\">我們互相幫忙</td></tr><tr><td class=\"cz-i\">říkat</td><td class=\"cz-i\">říkáme si</td><td class=\"zh\">我們互相說</td></tr><tr><td class=\"cz-i\">navštěvovat</td><td class=\"cz-i\">navštěvujeme se</td><td class=\"zh\">我們互相拜訪</td></tr><tr><td class=\"cz-i\">políbit</td><td class=\"cz-i\">políbit se</td><td class=\"zh\">互相親吻</td></tr></tbody></table><p class=\"callout zh\"><span class=\"hl\">se 或 si</span>看原動詞接第幾格：接第 4 格（znát koho）用 <span class=\"cz-i\">se</span>；接第 3 格（volat komu, pomáhat komu）用 <span class=\"cz-i\">si</span>。<br>▲ <span class=\"cz-i\">nechce se mi</span> ＝ <span class=\"cz-i\">nemám chuť</span> 我不想・<span class=\"cz-i\">kamarádit se s + 7 格</span> 跟…做朋友・<span class=\"cz-i\">nejvíc</span> 最<br>! <span class=\"cz-i\">známý spisovatel</span>（有名的作家）× <span class=\"cz-i\">můj známý</span>（我的熟人）・<span class=\"cz-i\">příbuzný jazyk</span>（相近的語言）× <span class=\"cz-i\">můj příbuzný</span>（我的親戚）</p>",
+    "categories": [
+      "situation",
+      "syntax"
+    ],
+    "relatedWordIds": [
+      "w_znamy",
+      "w_pribuzny",
+      "w_pratelstvi",
+      "w_nevlastni",
+      "w_spolecensky",
+      "w_kamaradit_se"
+    ]
+  },
+  {
+    "id": "g109",
+    "number": 109,
+    "titleCz": "Nominativ a akuzativ plurálu",
+    "titleZh": "複數第 1 格與第 4 格：只有 Ma. 不一樣",
+    "source": "L11p1",
+    "bodyHtml": "<table><thead><tr><th>性</th><th>複數第 1 格（To jsou…）</th><th>複數第 4 格（Mám…）</th></tr></thead><tbody><tr><td class=\"zh\">Mi. F N</td><td class=\"cz-i\">banány, počítače, knihy, věci, auta, vejce</td><td class=\"cz-i\">＝ 第 1 格（不變）</td></tr><tr><td class=\"zh\">Ma.</td><td class=\"cz-i\">bratři, bratranci（moji, dobří）</td><td class=\"cz-i\">bratry, bratrance（moje, dobré）＝ 跟 Mi. 一樣</td></tr></tbody></table><p class=\"callout zh\"><span class=\"hl\">Ma. 複數第 4 格長得像 Mi.</span>：<span class=\"cz-i\">Mám bratry</span> ＝ <span class=\"cz-i\">banány</span>・<span class=\"cz-i\">bratrance</span> ＝ <span class=\"cz-i\">počítače</span>。形容詞與所有格也跟著用 -é：<span class=\"cz-i\">moje dobré bratry</span>。</p><table><thead><tr><th>第 1 格</th><th>第 4 格</th></tr></thead><tbody><tr><td class=\"cz-i\">To jsou moji kamarádi a kamarádky.</td><td class=\"cz-i\">Mám dobré kamarády a kamarádky.</td></tr><tr><td class=\"cz-i\">To jsou mladí Američané.</td><td class=\"cz-i\">Vidíš mladé Američany?</td></tr><tr><td class=\"cz-i\">Tam jsou Češi a Češky.</td><td class=\"cz-i\">Neznám ty Čechy a Češky.</td></tr><tr><td class=\"cz-i\">Zpívají čeští zpěváci.</td><td class=\"cz-i\">Posloucháme české zpěváky.</td></tr><tr><td class=\"cz-i\">Byli tam čeští spisovatelé.</td><td class=\"cz-i\">Ještě nečteme české spisovatele.</td></tr><tr><td class=\"cz-i\">To jsou naši přátelé.</td><td class=\"cz-i\">Znáš naše přátele?</td></tr></tbody></table><p class=\"zh\">▲ 軟陽性有生（-ce, -tel）：<span class=\"hl\">單數第 4 格 = 複數第 4 格</span>：<span class=\"cz-i\">Mám jednoho bratrance. – Mám dva bratrance.</span>・<span class=\"cz-i\">Máme dobrého učitele. – Máme dobré učitele.</span>・<span class=\"cz-i\">Znám jednoho Francouze. – Znám dva Francouze.</span></p>",
+    "categories": [
+      "case-1",
+      "case-4"
+    ],
+    "relatedWordIds": [
+      "w_pritel"
+    ]
+  },
+  {
+    "id": "g110",
+    "number": 110,
+    "titleCz": "KAŽDÝ ČLOVĚK A VŠICHNI LIDI",
+    "titleZh": "每一個（každý）× 全部（všichni）",
+    "source": "L11p2",
+    "bodyHtml": "<table><thead><tr><th></th><th>單數第 1 格（To je…）</th><th>複數第 1 格（To jsou…）</th><th>複數第 4 格（Znám…）</th></tr></thead><tbody><tr><td class=\"zh\">M</td><td class=\"cz-i\">každý člověk, den</td><td class=\"cz-i\">všichni lidi・všechny dny</td><td class=\"cz-i\">všechny</td></tr><tr><td class=\"zh\">F</td><td class=\"cz-i\">každá minuta, žena</td><td class=\"cz-i\">všechny minuty, ženy</td><td class=\"cz-i\">všechny</td></tr><tr><td class=\"zh\">N</td><td class=\"cz-i\">každé ráno, auto</td><td class=\"cz-i\">všechna rána, auta</td><td class=\"cz-i\">všechna</td></tr></tbody></table><p class=\"callout zh\"><span class=\"cz-i\">každý, -á, -é</span>（<span class=\"hl\">單數</span>）變化像 dobrý、jaký、který；<span class=\"cz-i\">všichni, všechny, všechna</span>（<span class=\"hl\">複數</span>）變化像 ti, ty, ta。</p><p class=\"zh\"><span class=\"cz-i\">všechen</span>（M 單數）、<span class=\"cz-i\">vše(chno)</span>（N 單數，像 co 變化）、<span class=\"cz-i\">všechna</span>（F 單數）除了 všechno／vše 以外很少見，比較正式，只配抽象名詞（<span class=\"cz-i\">všechen čas, všechna pomoc</span>）。日常改用 <span class=\"cz-i\">celý</span>（整個）。</p><p class=\"zh\">問答：<span class=\"cz-i\">Jsou všichni studenti dobří? – Ne! Někteří jsou, někteří nejsou.</span></p><table><thead><tr><th>俗語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">Každý začátek je těžký.</td><td class=\"zh\">萬事起頭難</td></tr><tr><td class=\"cz-i\">Každá rada je dobrá.</td><td class=\"zh\">每個建議都是好的</td></tr><tr><td class=\"cz-i\">Není zlato všechno, co se třpytí.</td><td class=\"zh\">閃亮的不一定是金子</td></tr><tr><td class=\"cz-i\">Všechny cesty vedou do Říma.</td><td class=\"zh\">條條大路通羅馬</td></tr><tr><td class=\"cz-i\">Jeden za všechny, všichni za jednoho.</td><td class=\"zh\">我為人人，人人為我</td></tr><tr><td class=\"cz-i\">Vše zlé je pro něco dobré.</td><td class=\"zh\">塞翁失馬，焉知非福</td></tr><tr><td class=\"cz-i\">Všeho s mírou.</td><td class=\"zh\">凡事適可而止（všeho 是第 2 格）</td></tr><tr><td class=\"cz-i\">Konec dobrý, všechno dobré.</td><td class=\"zh\">結局好就一切都好</td></tr><tr><td class=\"cz-i\">Všechny šťastné rodiny jsou stejné, každá nešťastná rodina je nešťastná jinak.</td><td class=\"zh\">幸福的家庭都一樣，不幸的家庭各有不幸</td></tr></tbody></table>",
+    "categories": [
+      "pronoun"
+    ],
+    "relatedWordIds": [
+      "w_clovek",
+      "w_mira",
+      "w_zacatek",
+      "w_zlato",
+      "w_kazdy",
+      "w_vsichni",
+      "w_vsechno",
+      "w_vest"
+    ]
+  },
+  {
+    "id": "g111",
+    "number": 111,
+    "titleCz": "CO? VŠECHNO, NEBO NIC!",
+    "titleZh": "co / něco / nic / všechno 的變格",
+    "source": "L11p2",
+    "bodyHtml": "<table><thead><tr><th>格</th><th>CO</th><th>NĚCO</th><th>NIC</th><th>VŠECHNO</th></tr></thead><tbody><tr><td class=\"zh\">1</td><td class=\"cz-i\">co</td><td class=\"cz-i\">něco</td><td class=\"cz-i\">nic</td><td class=\"cz-i\">všechno</td></tr><tr><td class=\"zh\">2</td><td class=\"cz-i\">čeho</td><td class=\"cz-i\">něčeho</td><td class=\"cz-i\">ničeho</td><td class=\"cz-i\">všeho</td></tr><tr><td class=\"zh\">3</td><td class=\"cz-i\">čemu</td><td class=\"cz-i\">něčemu</td><td class=\"cz-i\">ničemu</td><td class=\"cz-i\">všemu</td></tr><tr><td class=\"zh\">4</td><td class=\"cz-i\">co</td><td class=\"cz-i\">něco</td><td class=\"cz-i\">nic</td><td class=\"cz-i\">všechno</td></tr><tr><td class=\"zh\">6</td><td class=\"cz-i\">o čem</td><td class=\"cz-i\">o něčem</td><td class=\"cz-i\">o ničem</td><td class=\"cz-i\">o všem</td></tr><tr><td class=\"zh\">7</td><td class=\"cz-i\">čím</td><td class=\"cz-i\">něčím</td><td class=\"cz-i\">ničím</td><td class=\"cz-i\">vším</td></tr></tbody></table><p class=\"callout zh\">記法：<span class=\"cz-i\">něco, nic</span> 就是 <span class=\"cz-i\">co</span> 加前綴 <span class=\"cz-i\">ně-, ni-</span>；變化和 co 一樣（čeho → něčeho → ničeho）。對照 <span class=\"cz-i\">to/kdo</span>：toho/koho, tomu/komu, o tom/o kom, tím/kým。</p><table><thead><tr><th>問題（動詞要求的格）</th><th>用 všechno možné 回答</th><th>用 nic 回答</th></tr></thead><tbody><tr><td class=\"cz-i\">Čeho se bojíš?（2 格）</td><td class=\"cz-i\">Všeho možného.</td><td class=\"cz-i\">Ničeho.</td></tr><tr><td class=\"cz-i\">O čem přemýšlíš?（6 格）</td><td class=\"cz-i\">O všem možném.</td><td class=\"cz-i\">O ničem.</td></tr><tr><td class=\"cz-i\">Po čem toužíš?（6 格）</td><td class=\"cz-i\">Po všem možném.</td><td class=\"cz-i\">Po ničem.</td></tr><tr><td class=\"cz-i\">S čím jsi spokojený?（7 格）</td><td class=\"cz-i\">Se vším možným.</td><td class=\"cz-i\">S ničím.</td></tr><tr><td class=\"cz-i\">Na čem ti záleží?（6 格）</td><td class=\"cz-i\">Na všem možném.</td><td class=\"cz-i\">Na ničem.</td></tr><tr><td class=\"cz-i\">Čemu rozumíš?（3 格）</td><td class=\"cz-i\">Všemu možnému.</td><td class=\"cz-i\">Ničemu.</td></tr><tr><td class=\"cz-i\">Na co se těšíš?（4 格）</td><td class=\"cz-i\">Na všechno možné.</td><td class=\"cz-i\">Na nic.</td></tr></tbody></table><p class=\"zh\">否定句要用雙重否定：<span class=\"cz-i\">Ničeho se nebojím.</span>・<span class=\"cz-i\">Nic mě nemrzí.</span>　俗語：<span class=\"cz-i\">Ten, kdo nic nechce, se ničeho nebojí.</span>（無欲則剛）</p>",
+    "categories": [
+      "pronoun"
+    ],
+    "relatedWordIds": [
+      "w_vsechno",
+      "w_nic",
+      "w_neco"
+    ]
+  },
+  {
+    "id": "g112",
+    "number": 112,
+    "titleCz": "TEN, KDO… × ČLOVĚK, KTERÝ…",
+    "titleZh": "關係子句：ten, kdo… / každý, kdo… / člověk, který…",
+    "source": "L11p2",
+    "bodyHtml": "<table><thead><tr><th>格</th><th>ten / to</th><th>jeden / jedno</th><th>kdo</th><th>který / které</th><th>ta / jedna</th><th>která</th></tr></thead><tbody><tr><td class=\"zh\">2</td><td class=\"cz-i\">toho</td><td class=\"cz-i\">jednoho</td><td class=\"cz-i\">koho</td><td class=\"cz-i\">kterého</td><td class=\"cz-i\">té jedné</td><td class=\"cz-i\">které</td></tr><tr><td class=\"zh\">3</td><td class=\"cz-i\">tomu</td><td class=\"cz-i\">jednomu</td><td class=\"cz-i\">komu</td><td class=\"cz-i\">kterému</td><td class=\"cz-i\">té jedné</td><td class=\"cz-i\">které</td></tr><tr><td class=\"zh\">4</td><td class=\"cz-i\">Mi.+N = 1 格；Ma. = 2 格</td><td class=\"cz-i\">Mi.+N = 1 格；Ma. = 2 格</td><td class=\"cz-i\">koho</td><td class=\"cz-i\">Mi.+N = 1 格；Ma. = 2 格</td><td class=\"cz-i\">tu jednu</td><td class=\"cz-i\">kterou</td></tr><tr><td class=\"zh\">6</td><td class=\"cz-i\">o tom</td><td class=\"cz-i\">o jednom</td><td class=\"cz-i\">o kom</td><td class=\"cz-i\">o kterém</td><td class=\"cz-i\">o té jedné</td><td class=\"cz-i\">o které</td></tr><tr><td class=\"zh\">7</td><td class=\"cz-i\">tím</td><td class=\"cz-i\">jedním</td><td class=\"cz-i\">kým</td><td class=\"cz-i\">kterým</td><td class=\"cz-i\">tou jednou</td><td class=\"cz-i\">kterou</td></tr></tbody></table><p class=\"callout zh\"><span class=\"hl\">配對規則</span>：<span class=\"cz-i\">TEN / KAŽDÝ / NĚKDO / NIKDO</span> → <span class=\"cz-i\">KDO / CO</span>；<span class=\"cz-i\">ČLOVĚK</span>（名詞）→ <span class=\"cz-i\">KTERÝ</span>；✗ <span class=\"cz-i\">každý, který</span> 不行。<br>主句和子句的格各自看自己的動詞。</p><table><thead><tr><th>主句</th><th>關係子句（格看自己的動詞）</th></tr></thead><tbody><tr><td class=\"cz-i\">Bojím se toho / každého,</td><td class=\"cz-i\">kdo je strašný.（1 格）</td></tr><tr><td class=\"cz-i\">Bojím se každého člověka,</td><td class=\"cz-i\">který je strašný.</td></tr><tr><td class=\"cz-i\">Věřím tomu / každému,</td><td class=\"cz-i\">komu věříš ty.（3 格）</td></tr><tr><td class=\"cz-i\">Věřím každému člověku,</td><td class=\"cz-i\">kterému věříš ty.</td></tr><tr><td class=\"cz-i\">Navštívím toho / každého,</td><td class=\"cz-i\">koho navštívíš ty.（4 格）</td></tr><tr><td class=\"cz-i\">Navštívím kamaráda,</td><td class=\"cz-i\">který mě pozve.</td></tr><tr><td class=\"cz-i\">Nemluvím o tom / nikom,</td><td class=\"cz-i\">o kom nechceš mluvit ty.（6 格）</td></tr><tr><td class=\"cz-i\">Nemluvím o žádném člověku,</td><td class=\"cz-i\">o kterém nechceš mluvit ty.</td></tr><tr><td class=\"cz-i\">Kamarádím se s tím / s každým,</td><td class=\"cz-i\">s kým se kamarádíš ty.（7 格）</td></tr><tr><td class=\"cz-i\">Kamarádím se s každým člověkem,</td><td class=\"cz-i\">s kterým se kamarádíš ty.</td></tr></tbody></table>",
+    "categories": [
+      "pronoun",
+      "syntax"
+    ],
+    "relatedWordIds": [
+      "w_kazdy",
+      "w_nikdo",
+      "w_nekdo",
+      "w_verit",
+      "w_kamaradit_se"
+    ]
+  },
+  {
+    "id": "g113",
+    "number": 113,
+    "titleCz": "Prepozice místa: KDE? KAM? ODKUD? KUDY?",
+    "titleZh": "地點介系詞總表（含 KUDY? 經過哪裡）",
+    "source": "L11p2",
+    "bodyHtml": "<table><thead><tr><th>格</th><th>介系詞</th><th>例（KDE? 在哪）</th></tr></thead><tbody><tr><td class=\"zh\">2</td><td class=\"cz-i\">blízko・vedle・u・kolem</td><td class=\"cz-i\">Bydlím blízko fakulty.・Sedím vedle Hany.・Sejdeme se u pokladny.・Sedíme kolem stolu.</td></tr><tr><td class=\"zh\">3</td><td class=\"cz-i\">(na)proti</td><td class=\"cz-i\">Naproti fakultě je tramvajová zastávka.</td></tr><tr><td class=\"zh\">4</td><td class=\"cz-i\">mimo</td><td class=\"cz-i\">Je mimo Prahu.</td></tr><tr><td class=\"zh\">6</td><td class=\"cz-i\">na・v</td><td class=\"cz-i\">Byl jsem na koncertě.・Bydlel jsem v Londýně.</td></tr><tr><td class=\"zh\">7</td><td class=\"cz-i\">před・za・nad・pod・mezi</td><td class=\"cz-i\">Sejdeme se před divadlem.・Bydlím za rohem.・Číslo domu je nad vchodem.・Garáže jsou pod obchodem.・Rudolfinum stojí mezi řekou a muzeem.</td></tr></tbody></table><table><thead><tr><th>問題</th><th>格</th><th>例</th></tr></thead><tbody><tr><td class=\"zh\">KAM? 去哪</td><td class=\"zh\">2 do・3 k・4 na・7 za（去找人）</td><td class=\"cz-i\">Jdu do školy.・Jdu k Haně.・Jdu na oběd.・Jdu za profesorem.</td></tr><tr><td class=\"zh\">ODKUD? 從哪</td><td class=\"zh\">2 z・2 od（從某人那裡）</td><td class=\"cz-i\">Jsem z Itálie.・Jdu z oběda.・Jdu od Hanny.</td></tr><tr><td class=\"zh\">KUDY? 經過哪裡</td><td class=\"zh\">2 podél・2 kolem・4 přes・6 po・7（不加介系詞）</td><td class=\"cz-i\">Jdu podél řeky.・Jdu kolem muzea.・Jdu přes most.・Chodím po městě.・Jděte tou ulicí.</td></tr></tbody></table><table><thead><tr><th>去（KAM?）</th><th>在（KDE?）</th><th>從（ODKUD?）</th></tr></thead><tbody><tr><td class=\"cz-i\">k Haně（k + 3 格）</td><td class=\"cz-i\">u Hany（u + 2 格）</td><td class=\"cz-i\">od Hany（od + 2 格）</td></tr></tbody></table><p class=\"callout zh\">! <span class=\"cz-i\">Jdu k Haně na návštěvu.</span>（去 Hana 家拜訪）・<span class=\"cz-i\">Jdu za panem profesorem na konzultaci.</span>（去找教授諮詢）<br><span class=\"cz-i\">proti</span> 反對：<span class=\"cz-i\">Jsem pro / proti.</span> 我贊成／反對・<span class=\"cz-i\">Nemám nic proti tobě.</span>・<span class=\"cz-i\">boj proti korupci</span>；<span class=\"cz-i\">naproti</span> 對面</p>",
+    "categories": [
+      "preposition"
+    ],
+    "relatedWordIds": [
+      "w_vedle",
+      "w_naproti",
+      "w_proti",
+      "w_od",
+      "w_u",
+      "w_kolem",
+      "w_kun",
+      "w_mimo",
+      "w_podel",
+      "w_pres",
+      "w_blizko",
+      "w_k_ke"
+    ]
+  },
+  {
+    "id": "g114",
+    "number": 114,
+    "titleCz": "Prepozice času: KDY?",
+    "titleZh": "時間介系詞總表（含不加介系詞的 letos, loni）",
+    "source": "L11p2",
+    "bodyHtml": "<table><thead><tr><th>格</th><th>介系詞</th><th>例</th></tr></thead><tbody><tr><td class=\"zh\">2</td><td class=\"cz-i\">od – do・do・během・kolem</td><td class=\"cz-i\">od rána do večera, od pondělí do pátku・do konce roku・během týdne・kolem poledne, kolem druhé hodiny</td></tr><tr><td class=\"zh\">2（日期）</td><td class=\"cz-i\">（不加）</td><td class=\"cz-i\">druhého dubna roku 2008・! jednoho dne</td></tr><tr><td class=\"zh\">4</td><td class=\"cz-i\">v・na・přes・za</td><td class=\"cz-i\">ve středu, v jednu hodinu・na podzim・přes den, přes noc・za minutu, za chvíli</td></tr><tr><td class=\"zh\">4（不加）</td><td class=\"cz-i\"></td><td class=\"cz-i\">tento rok = letos, minulý rok = loni, příští rok, každou minutu</td></tr><tr><td class=\"zh\">6</td><td class=\"cz-i\">na・v・po・o</td><td class=\"cz-i\">na jaře・v létě, v zimě, v lednu, v roce 2005・po obědě・o víkendu, o přestávce, o dovolené</td></tr><tr><td class=\"zh\">7</td><td class=\"cz-i\">před</td><td class=\"cz-i\">před měsícem, rokem, hodinou・!!! před dvěma, třemi, čtyřmi, pěti roky / lety</td></tr></tbody></table><table><thead><tr><th>對照</th><th>格</th></tr></thead><tbody><tr><td class=\"cz-i\">Piju kávu bez mléka × s mlékem.</td><td class=\"zh\">bez + 2 格 × s + 7 格</td></tr><tr><td class=\"cz-i\">Jdu na kávu (do kavárny) × Jdu pro kávu (do obchodu).</td><td class=\"zh\">na + 4 格（去喝）× pro + 4 格（去拿、去買）</td></tr><tr><td class=\"cz-i\">Za kolik jsou pomeranče? Kolik platíš za byt?</td><td class=\"zh\">za + 4 格（價錢、交換）</td></tr><tr><td class=\"cz-i\">Kromě literatury studuju taky jazyk.</td><td class=\"zh\">kromě + 2 格（除了…之外還）</td></tr><tr><td class=\"cz-i\">Udělám tu práci místo / za tebe.</td><td class=\"zh\">místo + 2 格・za + 4 格（代替）</td></tr><tr><td class=\"cz-i\">Při jídle nemluvíme.</td><td class=\"zh\">při + 6 格（在…的時候）</td></tr></tbody></table><p class=\"callout zh\"><span class=\"cz-i\">„Proč při jídle nemluvíte?\" diví se Juan, „ve Španělsku při jídle mluvíme!\" „Každý kraj, jiný mrav!\" vysvětluje mu Honza.</span><br>「各地有各地的習慣」＝ <span class=\"cz-i\">Všude jsou jiné zvyky!</span></p>",
+    "categories": [
+      "preposition",
+      "frequency-time"
+    ],
+    "relatedWordIds": [
+      "w_behem",
+      "w_krome",
+      "w_misto",
+      "w_kraj",
+      "w_zacatek",
+      "w_pres"
+    ]
+  },
+  {
+    "id": "g115",
+    "number": 115,
+    "titleCz": "NA JAK DLOUHO? × ZA JAK DLOUHO?",
+    "titleZh": "na / za / 不加介系詞：期間的三種說法；預約 objednat se",
+    "source": "L11p2",
+    "bodyHtml": "<table><thead><tr><th>問題</th><th>回答</th><th>意思</th></tr></thead><tbody><tr><td class=\"cz-i\">Na jak dlouho jsi přijel / přijedeš?</td><td class=\"cz-i\">Přijel jsem do Prahy na rok, semestr, měsíc.</td><td class=\"zh\">na + 4 格：預計待多久（計畫）</td></tr><tr><td class=\"cz-i\">Jak dlouho jsi tady byl / budeš?</td><td class=\"cz-i\">Budu tady rok, semestr, měsíc, hodinu.</td><td class=\"zh\">不加介系詞的 4 格：實際持續多久</td></tr><tr><td class=\"cz-i\">Za jak dlouho jedeš domů?</td><td class=\"cz-i\">Jedu domů za měsíc.（Budu tady ještě měsíc.）</td><td class=\"zh\">za + 4 格：多久之後</td></tr><tr><td class=\"cz-i\">Na kdy zarezervujeme stůl / se objednáš u doktora?</td><td class=\"cz-i\">Objednám se na středu večer, na druhou hodinu, na příští týden.</td><td class=\"zh\">na + 4 格：預約的時間</td></tr></tbody></table><p class=\"zh\">對話：<span class=\"cz-i\">Jak dlouho jsi v Praze? – Jsem tady od září, takže sedm měsíců. – Na jak dlouho jsi přijel? – Přijel jsem na dva semestry. – Takže tady budeš ještě dva, tři měsíce? – Ano. Domů jedu za dva měsíce.</span></p><p class=\"callout zh\">▲ 三個 objednat：<span class=\"cz-i\">objednat stůl v restauraci</span> 訂位・<span class=\"cz-i\">objednat se u doktora, kadeřníka</span> 掛號、預約・<span class=\"cz-i\">objednat si jídlo</span> 點餐（<span class=\"cz-i\">Přejete si objednat? – Ano, dám si…</span>）</p>",
+    "categories": [
+      "preposition",
+      "frequency-time",
+      "situation"
+    ],
+    "relatedWordIds": [
+      "w_dovolena",
+      "w_kadernik",
+      "w_objednat",
+      "w_setrit"
+    ]
+  },
+  {
+    "id": "g116",
+    "number": 116,
+    "titleCz": "PŘÍTEL A PŘÍTELKYNĚ",
+    "titleZh": "課文：男朋友和女朋友（potkat × setkat se）",
+    "source": "L11p2",
+    "bodyHtml": "<table><thead><tr><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">Hanna a Juan se potkali v Praze na fakultě. Předtím se neznali. Pak se potkávali skoro každý den.</td><td class=\"zh\">Hanna 和 Juan 在布拉格的學院遇見。之前他們不認識，後來幾乎每天都會碰到。</td></tr><tr><td class=\"cz-i\">Jednou Hanna řekla: „Ahoj!\" Juan odpověděl: „Ahoj!\" To už se znali, ale jen od vidění. Nebyli to ještě známí.</td><td class=\"zh\">有一次 Hanna 說「嗨！」，Juan 回「嗨！」。他們算認識了，但只是見過面，還不是熟人。</td></tr><tr><td class=\"cz-i\">„Ahoj. Já jsem Hanna. Jsem z Finska.\" „Já vím. Ahoj! Já jsem Juan. Z Madridu. Těší mě.\" Už to byli známí.</td><td class=\"zh\">「嗨，我是 Hanna，從芬蘭來。」「我知道。嗨！我是 Juan，從馬德里來，很高興認識你。」現在他們是熟人了。</td></tr><tr><td class=\"cz-i\">Hanna si všimla, že moc ráda potkává Juana. Proč asi? Nechtěla dlouho čekat.</td><td class=\"zh\">Hanna 發現她很喜歡遇到 Juan。為什麼呢？她不想等太久。</td></tr><tr><td class=\"cz-i\">„Já dnes večer jdu do kina.\" „Aha.\" „Chceš jít se mnou?\" „Co?\" „Ty nemáš čas?\" „Ne, ne, ne, vlastně ano, ano, mám čas.\"</td><td class=\"zh\">「我今晚要去看電影。」「喔。」「你要跟我去嗎？」「什麼？」「你沒空嗎？」「不不不，其實有，有，我有空。」</td></tr><tr><td class=\"cz-i\">A tak šli spolu do kina. Začali se kamarádit. Netrvalo to dlouho a… „Hanno, dnes večer tě zvu do vinárny na večeři.\"</td><td class=\"zh\">他們就一起去看電影，開始做朋友。沒過多久…「Hanna，今晚我請你去酒館吃晚餐。」</td></tr><tr><td class=\"cz-i\">Byl to moc příjemný večer. Vypili hodně vína. Dlouho spolu mluvili. Ve víně je pravda.</td><td class=\"zh\">那是很愉快的一晚。他們喝了很多酒，聊了很久。酒後吐真言。</td></tr><tr><td class=\"cz-i\">Do vinárny vcházeli kamarád a kamarádka. Když z vinárny vycházeli, chvíli mlčeli. Před vinárnou se poprvé políbili.</td><td class=\"zh\">走進酒館時他們是朋友；走出酒館時，沉默了一會兒。在酒館前他們第一次接吻。</td></tr><tr><td class=\"cz-i\">Začali spolu chodit. Stali se klukem a holkou (přítelem a přítelkyní). … Scházejí se každý den a tráví hodně času spolu.</td><td class=\"zh\">他們開始交往，成了男女朋友。…他們每天見面，花很多時間在一起。</td></tr></tbody></table><table><thead><tr><th>動詞</th><th>意思</th><th>例</th></tr></thead><tbody><tr><td class=\"cz-i\">potkávat / potkat někoho</td><td class=\"zh\">偶然遇到某人</td><td class=\"cz-i\">Hanna potkala Juana.</td></tr><tr><td class=\"cz-i\">potkávat se / potkat se s někým</td><td class=\"zh\">（彼此）偶然碰到</td><td class=\"cz-i\">Často se potkává s Juanem.</td></tr><tr><td class=\"cz-i\">setkávat se / setkat se s někým</td><td class=\"zh\">約好見面（domluvit se kdy, kde）</td><td class=\"cz-i\">Setkáme se dnes večer. Setkáváme se každý týden.</td></tr><tr><td class=\"cz-i\">znát někoho od vidění</td><td class=\"zh\">只是見過、面熟</td><td class=\"cz-i\"></td></tr><tr><td class=\"cz-i\">políbit někoho × políbit se</td><td class=\"zh\">親某人 × 互相親吻</td><td class=\"cz-i\"></td></tr><tr><td class=\"cz-i\">chodit spolu</td><td class=\"zh\">交往</td><td class=\"cz-i\"></td></tr></tbody></table><p class=\"callout zh\">討論：<span class=\"cz-i\">Kdo udělal první krok? Byla to láska na první pohled?</span>（誰先主動？是一見鍾情嗎？）</p>",
+    "categories": [
+      "situation"
+    ],
+    "relatedWordIds": [
+      "w_laska",
+      "w_vinarna",
+      "w_potkavat",
+      "w_setkavat_se",
+      "w_pritelkyne",
+      "w_pohled",
+      "w_spolu",
+      "w_libat"
+    ]
+  },
+  {
+    "id": "g117",
+    "number": 117,
+    "titleCz": "Koníčky – MÁM RÁD × BAVÍ MĚ",
+    "titleZh": "興趣嗜好：mám rád / rád + 動詞 / baví mě",
+    "source": "L11p2",
+    "bodyHtml": "<table><thead><tr><th>句型</th><th>接什麼</th><th>例</th></tr></thead><tbody><tr><td class=\"cz-i\">MÁM RÁD/A</td><td class=\"zh\">+ 第 4 格</td><td class=\"cz-i\">Mám rád/a literaturu, sport, procházky, filmy, divadlo, hudbu, kolo.</td></tr><tr><td class=\"cz-i\">RÁD/A + 動詞</td><td class=\"zh\">+ 變位動詞</td><td class=\"cz-i\">Ráda čtu, sportuju, chodím na procházky, dívám se na filmy, jezdím na kole.</td></tr><tr><td class=\"cz-i\">BAVÍ MĚ</td><td class=\"zh\">+ 第 1 格（主詞）</td><td class=\"cz-i\">Baví mě literatura, sport, procházky, filmy, hudba.</td></tr><tr><td class=\"cz-i\">BAVÍ MĚ</td><td class=\"zh\">+ 原形動詞</td><td class=\"cz-i\">Baví mě číst, sportovat, chodit na procházky, jezdit na kole.</td></tr></tbody></table><p class=\"callout zh\"><span class=\"hl\"><span class=\"cz-i\">baví mě</span></span> 的主詞是「東西」，喜歡的人用第 4 格：<span class=\"cz-i\">Baví ho historie.</span>（他喜歡歷史）・<span class=\"cz-i\">Sport ji moc nebaví.</span><br>▲ <span class=\"cz-i\">bavit se o + 6 格</span> 談論・<span class=\"cz-i\">bavit se s + 7 格</span> 跟…聊・<span class=\"cz-i\">bavím se dobře</span> 玩得開心 × <span class=\"cz-i\">nudím se</span> 我很無聊<br>* <span class=\"cz-i\">Mám mobila, koníčka</span>：口語單數第 4 格有時無生名詞也用有生字尾。</p><table><thead><tr><th>人物</th><th>興趣</th></tr></thead><tbody><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Sbírá známky, má velkou sbírku známek. Hraje na piano. Hraje tenis. Ráda lyžuje. Cvičí jógu. Baví ji číst.</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Rád tráví čas u moře. Rád se opaluje. Baví ho cizí jazyky. Rád tancuje. Hraje na kytaru.</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Rád chodí na ryby. Rád hraje hokej. Má rád hip hop. Baví ho historie.</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">Má ráda fotografii. Sbírá staré pohlednice. Ráda cestuje. Sport ji moc nebaví. Zajímá se o současnou literaturu.</td></tr></tbody></table><p class=\"zh\">▲ <span class=\"cz-i\">hrát na + 4 格</span> 彈奏樂器（hraje na piano, na kytaru）× <span class=\"cz-i\">hrát + 4 格</span> 玩運動（hraje tenis, hokej）。問題：<span class=\"cz-i\">Jaké máš koníčky? Co rád/a děláš? Co tě baví? Co tě nebaví? Co nesnášíš?</span></p>",
+    "categories": [
+      "situation",
+      "syntax"
+    ],
+    "relatedWordIds": [
+      "w_bavit_se",
+      "w_sbirka",
+      "w_konicek",
+      "w_sbirat",
+      "w_nudit_se",
+      "w_hrat",
+      "w_nesnaset",
+      "w_zajimat_se"
+    ]
+  },
+  {
+    "id": "g118",
+    "number": 118,
+    "titleCz": "Několik slov o mluvené češtině",
+    "titleZh": "口語捷克語：ty dobrý、dobrej、von、口語縮寫字",
+    "source": "L11p2",
+    "bodyHtml": "<table><thead><tr><th>性</th><th>書面複數第 1 格</th><th>口語</th></tr></thead><tbody><tr><td class=\"zh\">Ma.</td><td class=\"cz-i\">ti dobří kamarádi</td><td class=\"cz-i\">ty dobrý kamarádi</td></tr><tr><td class=\"zh\">Mi.</td><td class=\"cz-i\">ty dobré dorty</td><td class=\"cz-i\">ty dobrý dorty</td></tr><tr><td class=\"zh\">F</td><td class=\"cz-i\">ty dobré knihy</td><td class=\"cz-i\">ty dobrý knihy</td></tr><tr><td class=\"zh\">N</td><td class=\"cz-i\">ta dobrá auta</td><td class=\"cz-i\">ty dobrý auta</td></tr></tbody></table><p class=\"callout zh\">波希米亞地區的口語把複數第 1 格<span class=\"hl\">所有性別統一成一種</span>：<span class=\"cz-i\">ty dobrý</span>。只用在口說，書面不能這樣寫。</p><table><thead><tr><th>音變</th><th>書面</th><th>口語</th></tr></thead><tbody><tr><td class=\"zh\">ý → ej</td><td class=\"cz-i\">dobrý oběd</td><td class=\"cz-i\">dobrej oběd</td></tr><tr><td class=\"zh\">é → ý</td><td class=\"cz-i\">dobré pivo</td><td class=\"cz-i\">dobrý pivo</td></tr><tr><td class=\"zh\">o → vo</td><td class=\"cz-i\">on, ona, oni・okno</td><td class=\"cz-i\">von, vona, voni・vokno</td></tr></tbody></table><table><thead><tr><th>口語單字</th><th>書面</th></tr></thead><tbody><tr><td class=\"cz-i\">cestovka</td><td class=\"cz-i\">cestovní kancelář 旅行社</td></tr><tr><td class=\"cz-i\">obývák</td><td class=\"cz-i\">obývací pokoj 客廳</td></tr><tr><td class=\"cz-i\">řidičák</td><td class=\"cz-i\">řidičský průkaz 駕照</td></tr><tr><td class=\"cz-i\">občanka</td><td class=\"cz-i\">občanský průkaz 身分證</td></tr><tr><td class=\"cz-i\">foťák</td><td class=\"cz-i\">fotografický aparát 相機</td></tr><tr><td class=\"cz-i\">spacák</td><td class=\"cz-i\">spací pytel 睡袋</td></tr><tr><td class=\"cz-i\">Václavák</td><td class=\"cz-i\">Václavské náměstí 瓦茨拉夫廣場</td></tr></tbody></table>",
+    "categories": [
+      "pronunciation"
+    ],
+    "relatedWordIds": [
+      "w_obyvak",
+      "w_fotak",
+      "w_ridicak",
+      "w_cestovka",
+      "w_obcanka",
+      "w_vaclavak"
     ]
   }
 ]

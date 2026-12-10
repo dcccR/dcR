@@ -4727,5 +4727,631 @@
       10
     ],
     "verbGroup": "reflexive"
+  },
+  {
+    "id": "u_greet_12",
+    "topicId": "greet",
+    "index": 12,
+    "title": {
+      "cz": "Pozdravy a fráze 12",
+      "zh": "招呼・基本片語 ・ 第 12 節"
+    },
+    "subtitle": "Buď klidný! → Ve víně je pravda.",
+    "wordIds": [
+      "w_bud_klidny",
+      "w_do_toho",
+      "w_doufam_ze_to_vyjde",
+      "w_jsem_si_jisty",
+      "w_jiny_kraj_jiny_mrav",
+      "w_nedokazu_si_to_predstavit",
+      "w_nevim_co_driv",
+      "w_vseho_s_mirou",
+      "w_ve_vine_je_pravda"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "u_people_12",
+    "topicId": "people",
+    "index": 12,
+    "title": {
+      "cz": "Lidé a národnosti 12",
+      "zh": "人・國籍・職業 ・ 第 12 節"
+    },
+    "subtitle": "bratranec → švagr",
+    "wordIds": [
+      "w_bratranec",
+      "w_sestrenice",
+      "w_sourozenec",
+      "w_jedinacek",
+      "w_dvojce",
+      "w_stryc",
+      "w_strejda",
+      "w_synovec",
+      "w_neter",
+      "w_svagr"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "u_people_13",
+    "topicId": "people",
+    "index": 13,
+    "title": {
+      "cz": "Lidé a národnosti 13",
+      "zh": "人・國籍・職業 ・ 第 13 節"
+    },
+    "subtitle": "švagrová → vdovec",
+    "wordIds": [
+      "w_svagrova",
+      "w_tchan",
+      "w_tchyne",
+      "w_zet",
+      "w_snacha",
+      "w_dcera",
+      "w_manzelka",
+      "w_vnuk",
+      "w_vnucka",
+      "w_vdovec"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "u_people_14",
+    "topicId": "people",
+    "index": 14,
+    "title": {
+      "cz": "Lidé a národnosti 14",
+      "zh": "人・國籍・職業 ・ 第 14 節"
+    },
+    "subtitle": "vdova → předseda",
+    "wordIds": [
+      "w_vdova",
+      "w_miminko",
+      "w_hoch",
+      "w_pritelkyne",
+      "w_pribuzny",
+      "w_clen",
+      "w_obcan",
+      "w_parta",
+      "w_predseda"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "u_city_08",
+    "topicId": "city",
+    "index": 8,
+    "title": {
+      "cz": "Město 8",
+      "zh": "城市・場所・建築 ・ 第 8 節"
+    },
+    "subtitle": "soud → velvyslanectví",
+    "wordIds": [
+      "w_soud",
+      "w_velvyslanectvi"
+    ],
+    "checkpoints": [
+      2
+    ]
+  },
+  {
+    "id": "u_place_04",
+    "topicId": "place",
+    "index": 4,
+    "title": {
+      "cz": "Kde? Kdo? Co? 4",
+      "zh": "方位・疑問詞 ・ 第 4 節"
+    },
+    "subtitle": "kraj",
+    "wordIds": [
+      "w_kraj"
+    ],
+    "checkpoints": [
+      1
+    ]
+  },
+  {
+    "id": "u_thing_13",
+    "topicId": "thing",
+    "index": 13,
+    "title": {
+      "cz": "Věci 13",
+      "zh": "日常物品 ・ 第 13 節"
+    },
+    "subtitle": "kravata → občanka",
+    "wordIds": [
+      "w_kravata",
+      "w_ponozka",
+      "w_svetr",
+      "w_obcanka"
+    ],
+    "checkpoints": [
+      4
+    ]
+  },
+  {
+    "id": "u_room_07",
+    "topicId": "room",
+    "index": 7,
+    "title": {
+      "cz": "Pokoj a nábytek 7",
+      "zh": "房間・家具 ・ 第 7 節"
+    },
+    "subtitle": "domácnost → botník",
+    "wordIds": [
+      "w_domacnost",
+      "w_botnik"
+    ],
+    "checkpoints": [
+      2
+    ]
+  },
+  {
+    "id": "u_adj_16",
+    "topicId": "adj",
+    "index": 16,
+    "title": {
+      "cz": "Adjektiva 16",
+      "zh": "形容詞 ・ 第 16 節"
+    },
+    "subtitle": "legrační → společenský",
+    "wordIds": [
+      "w_legracni",
+      "w_srandovni",
+      "w_pohledny",
+      "w_rozvedeny",
+      "w_svobodny",
+      "w_bezdetny",
+      "w_nevlastni",
+      "w_soucasny",
+      "w_spolecensky"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "u_adj_17",
+    "topicId": "adj",
+    "index": 17,
+    "title": {
+      "cz": "Adjektiva 17",
+      "zh": "形容詞 ・ 第 17 節"
+    },
+    "subtitle": "stavební → vdaná",
+    "wordIds": [
+      "w_stavebni",
+      "w_tichy",
+      "w_zenaty",
+      "w_vdana"
+    ],
+    "checkpoints": [
+      4
+    ]
+  },
+  {
+    "id": "u_study_08",
+    "topicId": "study",
+    "index": 8,
+    "title": {
+      "cz": "Studium a práce 8",
+      "zh": "學習・工作・職業 ・ 第 8 節"
+    },
+    "subtitle": "manažer → firma",
+    "wordIds": [
+      "w_manazer",
+      "w_kadernik",
+      "w_redaktor",
+      "w_policista",
+      "w_diplomat",
+      "w_ekonom",
+      "w_prodekan",
+      "w_expert",
+      "w_firma"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "u_study_09",
+    "topicId": "study",
+    "index": 9,
+    "title": {
+      "cz": "Studium a práce 9",
+      "zh": "學習・工作・職業 ・ 第 9 節"
+    },
+    "subtitle": "plat → maturita",
+    "wordIds": [
+      "w_plat",
+      "w_duchod",
+      "w_penze",
+      "w_maturita"
+    ],
+    "checkpoints": [
+      4
+    ]
+  },
+  {
+    "id": "u_adverb_12",
+    "topicId": "adverb",
+    "index": 12,
+    "title": {
+      "cz": "Adverbia 12",
+      "zh": "副詞・頻率・程度 ・ 第 12 節"
+    },
+    "subtitle": "dřív(e) → spolu",
+    "wordIds": [
+      "w_driv_e",
+      "w_neustale",
+      "w_predem",
+      "w_tenkrat",
+      "w_zadarmo",
+      "w_tedy",
+      "w_spolu"
+    ],
+    "checkpoints": [
+      4,
+      7
+    ]
+  },
+  {
+    "id": "u_travel_10",
+    "topicId": "travel",
+    "index": 10,
+    "title": {
+      "cz": "Cesta a orientace 10",
+      "zh": "交通・方向・問路 ・ 第 10 節"
+    },
+    "subtitle": "cestovka",
+    "wordIds": [
+      "w_cestovka"
+    ],
+    "checkpoints": [
+      1
+    ]
+  },
+  {
+    "id": "u_routine_05",
+    "topicId": "routine",
+    "index": 5,
+    "title": {
+      "cz": "Denní režim 5",
+      "zh": "日常作息・身體 ・ 第 5 節"
+    },
+    "subtitle": "dioptrie",
+    "wordIds": [
+      "w_dioptrie"
+    ],
+    "checkpoints": [
+      1
+    ]
+  },
+  {
+    "id": "u_note_15",
+    "topicId": "note",
+    "index": 15,
+    "title": {
+      "cz": "Poznámky z hodiny 15",
+      "zh": "課堂補充・延伸詞 ・ 第 15 節"
+    },
+    "subtitle": "atmosféra → sbírka",
+    "wordIds": [
+      "w_atmosfera",
+      "w_kun",
+      "w_lev",
+      "w_slon",
+      "w_mira",
+      "w_novinka",
+      "w_pratelstvi",
+      "w_prekvapeni",
+      "w_prilezitost",
+      "w_sbirka"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "u_note_16",
+    "topicId": "note",
+    "index": 16,
+    "title": {
+      "cz": "Poznámky z hodiny 16",
+      "zh": "課堂補充・延伸詞 ・ 第 16 節"
+    },
+    "subtitle": "skandál → humor",
+    "wordIds": [
+      "w_skandal",
+      "w_skupina",
+      "w_svatba",
+      "w_vtip",
+      "w_zacatek",
+      "w_zaklad",
+      "w_zlato",
+      "w_konicek",
+      "w_pohled",
+      "w_humor"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "u_note_17",
+    "topicId": "note",
+    "index": 17,
+    "title": {
+      "cz": "Poznámky z hodiny 17",
+      "zh": "課堂補充・延伸詞 ・ 第 17 節"
+    },
+    "subtitle": "každý → láska na první pohled",
+    "wordIds": [
+      "w_kazdy",
+      "w_vsichni",
+      "w_vsechno",
+      "w_nic",
+      "w_neco",
+      "w_nikdo",
+      "w_nekdo",
+      "w_a_tak_dale",
+      "w_byt_ve_stresu",
+      "w_laska_na_prvni_pohled"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "u_note_18",
+    "topicId": "note",
+    "index": 18,
+    "title": {
+      "cz": "Poznámky z hodiny 18",
+      "zh": "課堂補充・延伸詞 ・ 第 18 節"
+    },
+    "subtitle": "podobat se jako vejce vejci → chodit spolu",
+    "wordIds": [
+      "w_podobat_se_jako_vejce_vejci",
+      "w_vazna_hudba",
+      "w_vsechno_mozne",
+      "w_znat_nekoho_od_videni",
+      "w_nechce_se_mi",
+      "w_chodit_spolu"
+    ],
+    "checkpoints": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "u_praha_03",
+    "topicId": "praha",
+    "index": 3,
+    "title": {
+      "cz": "Znáte Prahu? 3",
+      "zh": "布拉格地標 ・ 第 3 節"
+    },
+    "subtitle": "Václavák",
+    "wordIds": [
+      "w_vaclavak"
+    ],
+    "checkpoints": [
+      1
+    ]
+  },
+  {
+    "id": "u_prep_04",
+    "topicId": "prep",
+    "index": 4,
+    "title": {
+      "cz": "Předložky 4",
+      "zh": "介系詞・前置詞 ・ 第 4 節"
+    },
+    "subtitle": "mimo → k / ke",
+    "wordIds": [
+      "w_mimo",
+      "w_podel",
+      "w_pres",
+      "w_blizko",
+      "w_k_ke"
+    ],
+    "checkpoints": [
+      4,
+      5
+    ]
+  },
+  {
+    "id": "u_verb_class1_06",
+    "topicId": "verb",
+    "index": 6,
+    "title": {
+      "cz": "1. třída 6",
+      "zh": "第 1 類 -AT → -ÁM ・ 第 6 節"
+    },
+    "subtitle": "líbat → zajímat se",
+    "wordIds": [
+      "w_libat",
+      "w_mrkat",
+      "w_objednat",
+      "w_podnikat",
+      "w_poznavat",
+      "w_prekladat",
+      "w_sbirat",
+      "w_starat_se",
+      "w_vdavat_se",
+      "w_podobat_se",
+      "w_zajimat_se"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      11
+    ],
+    "verbGroup": "class1"
+  },
+  {
+    "id": "u_verb_class2_09",
+    "topicId": "verb",
+    "index": 9,
+    "title": {
+      "cz": "2. třída 9",
+      "zh": "第 2 類 -IT/-ET/-ĚT → -ÍM ・ 第 9 節"
+    },
+    "subtitle": "divit se → věřit",
+    "wordIds": [
+      "w_divit_se",
+      "w_fandit",
+      "w_mlcet",
+      "w_nosit",
+      "w_predstavit_se",
+      "w_predstavit_si",
+      "w_rozvadet_se",
+      "w_setrit",
+      "w_zenit_se",
+      "w_verit"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ],
+    "verbGroup": "class2"
+  },
+  {
+    "id": "u_verb_class2_10",
+    "topicId": "verb",
+    "index": 10,
+    "title": {
+      "cz": "2. třída 10",
+      "zh": "第 2 類 -IT/-ET/-ĚT → -ÍM ・ 第 10 節"
+    },
+    "subtitle": "zkusit → vyprávět",
+    "wordIds": [
+      "w_zkusit",
+      "w_nudit_se",
+      "w_kamaradit_se",
+      "w_zlobit_se",
+      "w_tocit_se",
+      "w_nesnaset",
+      "w_vypravet"
+    ],
+    "checkpoints": [
+      4,
+      7
+    ],
+    "verbGroup": "class2"
+  },
+  {
+    "id": "u_verb_class3_06",
+    "topicId": "verb",
+    "index": 6,
+    "title": {
+      "cz": "3. třída 6",
+      "zh": "第 3 類 -OVAT → -UJU ・ 第 6 節"
+    },
+    "subtitle": "terorizovat → vstupovat",
+    "wordIds": [
+      "w_terorizovat",
+      "w_vstupovat"
+    ],
+    "checkpoints": [
+      2
+    ],
+    "verbGroup": "class3"
+  },
+  {
+    "id": "u_verb_class4_09",
+    "topicId": "verb",
+    "index": 9,
+    "title": {
+      "cz": "4. třída 9",
+      "zh": "第 4 類 不規則 ・ 第 9 節"
+    },
+    "subtitle": "brát se → hrát",
+    "wordIds": [
+      "w_brat_se",
+      "w_vest",
+      "w_hrat"
+    ],
+    "checkpoints": [
+      3
+    ],
+    "verbGroup": "class4"
+  },
+  {
+    "id": "u_verb_reflexive_06",
+    "topicId": "verb",
+    "index": 6,
+    "title": {
+      "cz": "Zvratná slovesa 6",
+      "zh": "反身動詞 ・ 第 6 節"
+    },
+    "subtitle": "divit se → kamarádit se",
+    "wordIds": [
+      "w_divit_se",
+      "w_predstavit_se",
+      "w_predstavit_si",
+      "w_rozvadet_se",
+      "w_starat_se",
+      "w_vdavat_se",
+      "w_zenit_se",
+      "w_brat_se",
+      "w_nudit_se",
+      "w_kamaradit_se"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ],
+    "verbGroup": "reflexive"
+  },
+  {
+    "id": "u_verb_reflexive_07",
+    "topicId": "verb",
+    "index": 7,
+    "title": {
+      "cz": "Zvratná slovesa 7",
+      "zh": "反身動詞 ・ 第 7 節"
+    },
+    "subtitle": "podobat se → zajímat se",
+    "wordIds": [
+      "w_podobat_se",
+      "w_zlobit_se",
+      "w_tocit_se",
+      "w_zajimat_se"
+    ],
+    "checkpoints": [
+      4
+    ],
+    "verbGroup": "reflexive"
   }
 ]
