@@ -3463,5 +3463,648 @@
       11
     ],
     "verbGroup": "reflexive"
+  },
+  {
+    "id": "u_greet_10",
+    "topicId": "greet",
+    "index": 10,
+    "title": {
+      "cz": "Pozdravy a fráze 10",
+      "zh": "招呼・基本片語 ・ 第 10 節"
+    },
+    "subtitle": "Cože? → No právě!",
+    "wordIds": [
+      "w_coze",
+      "w_jezismarja",
+      "w_kolik_umis_jazyku_tolikrat_jsi_clovek",
+      "w_to_jsou_veci",
+      "w_neboj",
+      "w_no_prave"
+    ],
+    "checkpoints": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "u_people_10",
+    "topicId": "people",
+    "index": 10,
+    "title": {
+      "cz": "Lidé a národnosti 10",
+      "zh": "人・國籍・職業 ・ 第 10 節"
+    },
+    "subtitle": "chlapec → obyvatel",
+    "wordIds": [
+      "w_chlapec",
+      "w_chudak",
+      "w_obyvatel"
+    ],
+    "checkpoints": [
+      3
+    ]
+  },
+  {
+    "id": "u_city_06",
+    "topicId": "city",
+    "index": 6,
+    "title": {
+      "cz": "Město 6",
+      "zh": "城市・場所・建築 ・ 第 6 節"
+    },
+    "subtitle": "budka → síň",
+    "wordIds": [
+      "w_budka",
+      "w_cistirna",
+      "w_palac",
+      "w_pekarna",
+      "w_rybnik",
+      "w_sin"
+    ],
+    "checkpoints": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "u_thing_11",
+    "topicId": "thing",
+    "index": 11,
+    "title": {
+      "cz": "Věci 11",
+      "zh": "日常物品 ・ 第 11 節"
+    },
+    "subtitle": "kabát → oblečení",
+    "wordIds": [
+      "w_kabat",
+      "w_krabice",
+      "w_kytice",
+      "w_lzice",
+      "w_kosmetika",
+      "w_obleceni"
+    ],
+    "checkpoints": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "u_room_03",
+    "topicId": "room",
+    "index": 3,
+    "title": {
+      "cz": "Pokoj a nábytek 3",
+      "zh": "房間・家具 ・ 第 3 節"
+    },
+    "subtitle": "elektřina → obývák",
+    "wordIds": [
+      "w_elektrina",
+      "w_jidelna",
+      "w_koupelna",
+      "w_kuchyn",
+      "w_lednicka",
+      "w_loznice",
+      "w_mistnost",
+      "w_mycka",
+      "w_neporadek",
+      "w_obyvak"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "u_room_04",
+    "topicId": "room",
+    "index": 4,
+    "title": {
+      "cz": "Pokoj a nábytek 4",
+      "zh": "房間・家具 ・ 第 4 節"
+    },
+    "subtitle": "plánek → vana",
+    "wordIds": [
+      "w_planek",
+      "w_plyn",
+      "w_polstar",
+      "w_pracovna",
+      "w_pracka",
+      "w_predsin",
+      "w_sporak",
+      "w_trouba",
+      "w_vana"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      9
+    ]
+  },
+  {
+    "id": "u_room_05",
+    "topicId": "room",
+    "index": 5,
+    "title": {
+      "cz": "Pokoj a nábytek 5",
+      "zh": "房間・家具 ・ 第 5 節"
+    },
+    "subtitle": "terasa → zařízený",
+    "wordIds": [
+      "w_terasa",
+      "w_schody",
+      "w_obyvaci",
+      "w_zarizeny"
+    ],
+    "checkpoints": [
+      4
+    ]
+  },
+  {
+    "id": "u_adj_12",
+    "topicId": "adj",
+    "index": 12,
+    "title": {
+      "cz": "Adjektiva 12",
+      "zh": "形容詞 ・ 第 12 節"
+    },
+    "subtitle": "hluk → směšný",
+    "wordIds": [
+      "w_hluk",
+      "w_detsky",
+      "w_divny",
+      "w_chudy",
+      "w_narocny",
+      "w_odpocaty",
+      "w_prazdny",
+      "w_ruzny",
+      "w_skromny",
+      "w_smesny"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "u_adj_13",
+    "topicId": "adj",
+    "index": 13,
+    "title": {
+      "cz": "Adjektiva 13",
+      "zh": "形容詞 ・ 第 13 節"
+    },
+    "subtitle": "správný → železný",
+    "wordIds": [
+      "w_spravny",
+      "w_siroky",
+      "w_uzky",
+      "w_vazny",
+      "w_zvlastni",
+      "w_zvykly",
+      "w_zelezny"
+    ],
+    "checkpoints": [
+      4,
+      7
+    ]
+  },
+  {
+    "id": "u_food_10",
+    "topicId": "food",
+    "index": 10,
+    "title": {
+      "cz": "Jídlo a ovoce 10",
+      "zh": "食物・水果・飲料 ・ 第 10 節"
+    },
+    "subtitle": "chlebíček",
+    "wordIds": [
+      "w_chlebicek"
+    ],
+    "checkpoints": [
+      1
+    ]
+  },
+  {
+    "id": "u_num_09",
+    "topicId": "num",
+    "index": 9,
+    "title": {
+      "cz": "Čísla, čas, peníze 9",
+      "zh": "數字・時間・金錢 ・ 第 9 節"
+    },
+    "subtitle": "pár",
+    "wordIds": [
+      "w_par"
+    ],
+    "checkpoints": [
+      1
+    ]
+  },
+  {
+    "id": "u_shop_05",
+    "topicId": "shop",
+    "index": 5,
+    "title": {
+      "cz": "V obchodě 5",
+      "zh": "商店・購物 ・ 第 5 節"
+    },
+    "subtitle": "fronta",
+    "wordIds": [
+      "w_fronta"
+    ],
+    "checkpoints": [
+      1
+    ]
+  },
+  {
+    "id": "u_study_06",
+    "topicId": "study",
+    "index": 6,
+    "title": {
+      "cz": "Studium a práce 6",
+      "zh": "學習・工作・職業 ・ 第 6 節"
+    },
+    "subtitle": "dramatik → skladatel",
+    "wordIds": [
+      "w_dramatik",
+      "w_konzervator",
+      "w_reziser",
+      "w_rozvrh",
+      "w_skladatel"
+    ],
+    "checkpoints": [
+      4,
+      5
+    ]
+  },
+  {
+    "id": "u_adverb_10",
+    "topicId": "adverb",
+    "index": 10,
+    "title": {
+      "cz": "Adverbia 10",
+      "zh": "副詞・頻率・程度 ・ 第 10 節"
+    },
+    "subtitle": "ať → správně",
+    "wordIds": [
+      "w_at",
+      "w_aspon",
+      "w_bud_anebo",
+      "w_hlasite",
+      "w_nez",
+      "w_pryc",
+      "w_prilis",
+      "w_pritom",
+      "w_spis",
+      "w_spousta",
+      "w_spravne"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      11
+    ]
+  },
+  {
+    "id": "u_travel_06",
+    "topicId": "travel",
+    "index": 6,
+    "title": {
+      "cz": "Cesta a orientace 6",
+      "zh": "交通・方向・問路 ・ 第 6 節"
+    },
+    "subtitle": "průchod → stát",
+    "wordIds": [
+      "w_pruchod",
+      "w_spojeni",
+      "w_tlacenice",
+      "w_zapad",
+      "w_zastavka",
+      "w_zpozdeni",
+      "w_prijezd",
+      "w_odjezd",
+      "w_prechod",
+      "w_kontinent",
+      "w_stat_statni"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      11
+    ]
+  },
+  {
+    "id": "u_routine_03",
+    "topicId": "routine",
+    "index": 3,
+    "title": {
+      "cz": "Denní režim 3",
+      "zh": "日常作息・身體 ・ 第 3 節"
+    },
+    "subtitle": "nemoc → smetí",
+    "wordIds": [
+      "w_nemoc",
+      "w_noha",
+      "w_smeti"
+    ],
+    "checkpoints": [
+      3
+    ]
+  },
+  {
+    "id": "u_note_07",
+    "topicId": "note",
+    "index": 7,
+    "title": {
+      "cz": "Poznámky z hodiny 7",
+      "zh": "課堂補充・延伸詞 ・ 第 7 節"
+    },
+    "subtitle": "hrůza → slavnost",
+    "wordIds": [
+      "w_hruza",
+      "w_inzerat",
+      "w_klid",
+      "w_nabidka",
+      "w_oslava",
+      "w_osud",
+      "w_pozvani",
+      "w_predstava",
+      "w_samota",
+      "w_slavnost"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "u_note_08",
+    "topicId": "note",
+    "index": 8,
+    "title": {
+      "cz": "Poznámky z hodiny 8",
+      "zh": "課堂補充・延伸詞 ・ 第 8 節"
+    },
+    "subtitle": "soukromí → kroužek",
+    "wordIds": [
+      "w_soukromi",
+      "w_strana",
+      "w_ticho",
+      "w_zvyk",
+      "w_schuzka",
+      "w_carka",
+      "w_otaznik",
+      "w_vykricnik",
+      "w_hacek",
+      "w_krouzek"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "u_note_09",
+    "topicId": "note",
+    "index": 9,
+    "title": {
+      "cz": "Poznámky z hodiny 9",
+      "zh": "課堂補充・延伸詞 ・ 第 9 節"
+    },
+    "subtitle": "délka → Zvyk je železná košile.",
+    "wordIds": [
+      "w_delka",
+      "w_byt_mimo",
+      "w_ustredni_topeni",
+      "w_at_zije",
+      "w_klobouk_dolu",
+      "w_nic_zvlastniho",
+      "w_mam_toho_dost",
+      "w_paneboze",
+      "w_to_me_bavi",
+      "w_zvyk_je_zelezna_kosile"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ]
+  },
+  {
+    "id": "u_note_10",
+    "topicId": "note",
+    "index": 10,
+    "title": {
+      "cz": "Poznámky z hodiny 10",
+      "zh": "課堂補充・延伸詞 ・ 第 10 節"
+    },
+    "subtitle": "Za málo peněz málo muziky. → Kdo hledá, ten najde.",
+    "wordIds": [
+      "w_za_malo_penez_malo_muziky",
+      "w_to_nevadi_to_chce_cas",
+      "w_za_prve_za_druhe",
+      "w_delat_si_legraci_z",
+      "w_mit_ve_zvyku",
+      "w_kdo_hleda_ten_najde"
+    ],
+    "checkpoints": [
+      4,
+      6
+    ]
+  },
+  {
+    "id": "u_prep_02",
+    "topicId": "prep",
+    "index": 2,
+    "title": {
+      "cz": "Předložky 2",
+      "zh": "介系詞・前置詞 ・ 第 2 節"
+    },
+    "subtitle": "místo",
+    "wordIds": [
+      "w_misto"
+    ],
+    "checkpoints": [
+      1
+    ]
+  },
+  {
+    "id": "u_verb_class1_04",
+    "topicId": "verb",
+    "index": 4,
+    "title": {
+      "cz": "1. třída 4",
+      "zh": "第 1 類 -AT → -ÁM ・ 第 4 節"
+    },
+    "subtitle": "získat → zvykat si",
+    "wordIds": [
+      "w_ziskat",
+      "w_domlouvat_se",
+      "w_potkavat",
+      "w_prestavat",
+      "w_skladat",
+      "w_usmivat_se",
+      "w_chutnat",
+      "w_posilat",
+      "w_pouzivat",
+      "w_zustavat",
+      "w_zvykat_si"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      11
+    ],
+    "verbGroup": "class1"
+  },
+  {
+    "id": "u_verb_class2_06",
+    "topicId": "verb",
+    "index": 6,
+    "title": {
+      "cz": "2. třída 6",
+      "zh": "第 2 類 -IT/-ET/-ĚT → -ÍM ・ 第 6 節"
+    },
+    "subtitle": "bavit se → vcházet",
+    "wordIds": [
+      "w_bavit_se",
+      "w_snazit_se",
+      "w_soustredit_se",
+      "w_prochazet_se",
+      "w_tocit",
+      "w_vynaset",
+      "w_prohlizet_si",
+      "w_prichazet",
+      "w_odjizdet",
+      "w_vchazet"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      10
+    ],
+    "verbGroup": "class2"
+  },
+  {
+    "id": "u_verb_class2_07",
+    "topicId": "verb",
+    "index": 7,
+    "title": {
+      "cz": "2. třída 7",
+      "zh": "第 2 類 -IT/-ET/-ĚT → -ÍM ・ 第 7 節"
+    },
+    "subtitle": "vycházet → rozcházet se",
+    "wordIds": [
+      "w_vychazet",
+      "w_prechazet",
+      "w_prochazet",
+      "w_zachazet",
+      "w_rozchazet_se"
+    ],
+    "checkpoints": [
+      4,
+      5
+    ],
+    "verbGroup": "class2"
+  },
+  {
+    "id": "u_verb_class3_04",
+    "topicId": "verb",
+    "index": 4,
+    "title": {
+      "cz": "3. třída 4",
+      "zh": "第 3 類 -OVAT → -UJU ・ 第 4 節"
+    },
+    "subtitle": "improvizovat → vysvětlovat",
+    "wordIds": [
+      "w_improvizovat",
+      "w_luxovat",
+      "w_pozdravovat",
+      "w_stehovat_se",
+      "w_pamatovat_si",
+      "w_ukazovat",
+      "w_vysvetlovat"
+    ],
+    "checkpoints": [
+      4,
+      7
+    ],
+    "verbGroup": "class3"
+  },
+  {
+    "id": "u_verb_class4_07",
+    "topicId": "verb",
+    "index": 7,
+    "title": {
+      "cz": "4. třída 7",
+      "zh": "第 4 類 不規則 ・ 第 7 節"
+    },
+    "subtitle": "plavat → mýt se",
+    "wordIds": [
+      "w_plavat",
+      "w_smat_se",
+      "w_zbyt",
+      "w_zemrit",
+      "w_kaslat",
+      "w_pect",
+      "w_prat",
+      "w_myt_se_2"
+    ],
+    "checkpoints": [
+      4,
+      8
+    ],
+    "verbGroup": "class4"
+  },
+  {
+    "id": "u_verb_reflexive_03",
+    "topicId": "verb",
+    "index": 3,
+    "title": {
+      "cz": "Zvratná slovesa 3",
+      "zh": "反身動詞 ・ 第 3 節"
+    },
+    "subtitle": "bavit se → pamatovat si",
+    "wordIds": [
+      "w_bavit_se",
+      "w_smat_se",
+      "w_snazit_se",
+      "w_soustredit_se",
+      "w_domlouvat_se",
+      "w_prochazet_se",
+      "w_stehovat_se",
+      "w_usmivat_se",
+      "w_pamatovat_si"
+    ],
+    "checkpoints": [
+      4,
+      8,
+      9
+    ],
+    "verbGroup": "reflexive"
+  },
+  {
+    "id": "u_verb_reflexive_04",
+    "topicId": "verb",
+    "index": 4,
+    "title": {
+      "cz": "Zvratná slovesa 4",
+      "zh": "反身動詞 ・ 第 4 節"
+    },
+    "subtitle": "prohlížet si → mýt se",
+    "wordIds": [
+      "w_prohlizet_si",
+      "w_zvykat_si",
+      "w_rozchazet_se",
+      "w_myt_se_2"
+    ],
+    "checkpoints": [
+      4
+    ],
+    "verbGroup": "reflexive"
   }
 ]

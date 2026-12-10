@@ -2776,5 +2776,472 @@
       "situation"
     ],
     "relatedWordIds": []
+  },
+  {
+    "id": "g74",
+    "number": 74,
+    "titleCz": "MÁLO ČASU, HODNĚ PRÁCE…?",
+    "titleZh": "課文：時間少、工作多（生日派對之後）",
+    "source": "L9p1",
+    "bodyHtml": "<p class=\"zh\">第 9 課課文：Honza 沒去 Hanna 的生日派對，帶了一瓶酒來。整段對話充滿「數量詞 + 複數第 2 格」：<span class=\"cz-i\">hodně kamarádů</span>、<span class=\"cz-i\">několik knih</span>、<span class=\"cz-i\">pár cédéček</span>、<span class=\"cz-i\">kolik salátů</span>，這就是本課的主題。</p><table><thead><tr><th>人物</th><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Ahoj, Hanno! Všechno nejlepší! Tady mám pro tebe dárek.</td><td class=\"zh\">嗨 Hanna！生日快樂！這是給你的禮物。</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Ó, děkuju! Vypijeme ho spolu.</td><td class=\"zh\">喔，謝謝！我們一起把它喝掉。</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Jaká byla oslava?</td><td class=\"zh\">派對怎麼樣？</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Výborná… Ale ty jsi tam nebyl. Proč jsi nepřišel?</td><td class=\"zh\">很棒…可是你沒來。你為什麼沒來？</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Bohužel jsem nemohl. Měl jsem hodně práce. A nebylo mi moc dobře.</td><td class=\"zh\">可惜我沒辦法。我有很多工作，而且身體不太舒服。</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">To mě mrzí!</td><td class=\"zh\">真遺憾！</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Mě taky. Ale zajímá mě, jestli tam bylo hodně kamarádů a kamarádek?</td><td class=\"zh\">我也是。不過我想知道，去了很多朋友嗎？</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Bylo jich hodně. Hodně lidí. Jen ty a Hana jste nebyli.</td><td class=\"zh\">很多，很多人。只有你和 Hana 沒來。</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Dostala jsi hodně dárků?</td><td class=\"zh\">你收到很多禮物嗎？</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Ano, dostala! Několik knih, pár cédéček…</td><td class=\"zh\">有啊！幾本書、幾張 CD…</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Juan taky dostal hodně dárků: několik lahví vína…</td><td class=\"zh\">Juan 也收到很多禮物：好幾瓶酒…</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Kolik jsi udělala chlebíčků, kolik salátů, kolik dortů, kolik jste vypili piv…</td><td class=\"zh\">你做了多少三明治、多少沙拉、多少蛋糕，你們喝了多少啤酒…</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Neboj! Neudělala jsem toho tolik, kolik jsem chtěla. Na koleji není trouba, musela jsem hodně improvizovat… Ale bavili jsme se dobře.</td><td class=\"zh\">別擔心！我沒做到我想做的那麼多。宿舍沒有烤箱，我得一直臨機應變…不過我們玩得很開心。</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Máme několik nabídek…, ale nemáme dost peněz. Ani dost času.</td><td class=\"zh\">我們有幾個（房屋）選擇…可是錢不夠，時間也不夠。</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Chtěla bych pět pokojů, několik koupelen, několik teras…</td><td class=\"zh\">我想要五個房間、好幾間浴室、好幾個露台…</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">No, nejsi moc skromná. („Chudák Juan!\")</td><td class=\"zh\">嗯，你不太謙虛耶。（「可憐的 Juan！」）</td></tr></tbody></table><table><thead><tr><th>片語</th><th>中文</th><th>說明</th></tr></thead><tbody><tr><td class=\"cz-i\">Vypijeme ho spolu.</td><td class=\"zh\">我們一起喝掉它。</td><td class=\"zh\">vypít (4) 完成體：喝完</td></tr><tr><td class=\"cz-i\">Proč jsi nepřišel?</td><td class=\"zh\">你為什麼沒來？</td><td class=\"zh\">přijít (4)</td></tr><tr><td class=\"cz-i\">Není / Nebylo mi dobře.</td><td class=\"zh\">我不舒服／當時不舒服。</td><td class=\"zh\">3 格 + být</td></tr><tr><td class=\"cz-i\">To jsou věci!</td><td class=\"zh\">真有這種事！（你在開玩笑吧）</td><td class=\"zh\"></td></tr><tr><td class=\"cz-i\">spíš</td><td class=\"zh\">比較是、寧可</td><td class=\"zh\"></td></tr><tr><td class=\"cz-i\">dělat × udělat</td><td class=\"zh\">做（過程）× 做完（結果）</td><td class=\"zh\">見第 79 節</td></tr><tr><td class=\"cz-i\">tolik – kolik</td><td class=\"zh\">和…一樣多</td><td class=\"zh\"></td></tr><tr><td class=\"cz-i\">No právě!</td><td class=\"zh\">就是說嘛！</td><td class=\"zh\"></td></tr><tr><td class=\"cz-i\">Neboj!</td><td class=\"zh\">別擔心！</td><td class=\"zh\"></td></tr><tr><td class=\"cz-i\">Už odjeli.</td><td class=\"zh\">他們已經走了。</td><td class=\"zh\">odjet (4)</td></tr></tbody></table><p class=\"callout zh\">課堂補充：<span class=\"cz-i\">Jsem rád, že jsem udělal zkoušku.</span> 我很高興考試通過了・<span class=\"cz-i\">Každý pátý Čech pije alkohol denně.</span> 每五個捷克人就有一個每天喝酒・<span class=\"cz-i\">Přišla v pravý čas.</span> 她來得正是時候。</p>",
+    "categories": [
+      "situation"
+    ],
+    "relatedWordIds": [
+      "w_chlebicek",
+      "w_chudak",
+      "w_inzerat",
+      "w_nabidka",
+      "w_oslava",
+      "w_par",
+      "w_skromny",
+      "w_spis",
+      "w_improvizovat",
+      "w_to_jsou_veci",
+      "w_neboj",
+      "w_no_prave"
+    ]
+  },
+  {
+    "id": "g75",
+    "number": 75,
+    "titleCz": "Genitiv plurálu – podstatná jména",
+    "titleZh": "第 2 格複數：名詞",
+    "source": "L9p1",
+    "bodyHtml": "<p class=\"zh\">句型：<span class=\"cz-i\">Tady je několik… / Mám několik…</span>（這裡有幾個…／我有幾個…）。規則看名詞的性與詞尾：</p><table><thead><tr><th>類別</th><th>第 1 格單數</th><th>第 2 格複數</th><th>規則</th></tr></thead><tbody><tr><td class=\"zh\">M 硬・軟（有／無生命）</td><td class=\"cz-i\">kamarád, problém, dům, učitel, chlapec, počítač</td><td class=\"cz-i\">kamarádů, problémů, domů, učitelů, chlapců, počítačů</td><td class=\"zh\"><span class=\"hl\">+ů</span></td></tr><tr><td class=\"zh\">F 硬 -a</td><td class=\"cz-i\">žena, kniha, dívka, knížka</td><td class=\"cz-i\">žen, knih, dívek, knížek</td><td class=\"zh\">去掉 -a（零字尾）</td></tr><tr><td class=\"zh\">N 硬 -o</td><td class=\"cz-i\">pivo, místo, číslo, jablko</td><td class=\"cz-i\">piv, míst, čísel, jablek</td><td class=\"zh\">去掉 -o（零字尾）</td></tr><tr><td class=\"zh\">F 軟 -ice, -ile</td><td class=\"cz-i\">sklenice, košile</td><td class=\"cz-i\">sklenic, košil</td><td class=\"zh\">去掉 -e</td></tr><tr><td class=\"zh\">F 軟 -e／子音結尾</td><td class=\"cz-i\">restaurace, kuchyň, věc</td><td class=\"cz-i\">restaurací, kuchyní, věcí</td><td class=\"zh\">+ í</td></tr><tr><td class=\"zh\">N 軟 -e, -í</td><td class=\"cz-i\">moře, náměstí</td><td class=\"cz-i\">moří, náměstí</td><td class=\"zh\">+ í（-í 不變）</td></tr></tbody></table><table><thead><tr><th>要注意的變化</th><th>例</th></tr></thead><tbody><tr><td class=\"zh\">M：-ů- 變回 -o-</td><td class=\"cz-i\">dům, stůl → domů, stolů</td></tr><tr><td class=\"zh\">M：去掉 -e-</td><td class=\"cz-i\">zámek, týden, cizinec → zámků, týdnů, cizinců</td></tr><tr><td class=\"zh\">F/N：兩個子音之間加 -e-</td><td class=\"cz-i\">holka, dívka, tužka, knížka, fotka → holek, dívek, tužek, knížek, fotek・okno, jablko, číslo, křeslo, patro → oken, jablek, čísel, křesel, pater</td></tr><tr><td class=\"zh\">例外：不加 -e-</td><td class=\"cz-i\">palma → palm（不是 palem）・banka → bank</td></tr></tbody></table><table><thead><tr><th>!!! 不規則</th><th>單數</th><th>複數第 2 格</th></tr></thead><tbody><tr><td class=\"zh\">přítel 朋友</td><td class=\"cz-i\">Mám jednoho přítele.</td><td class=\"cz-i\">Mám několik přátel.</td></tr><tr><td class=\"zh\">obyvatel 居民</td><td class=\"cz-i\"></td><td class=\"cz-i\">Kolik obyvatel má Praha?</td></tr><tr><td class=\"zh\">peníze 錢（只有複數）</td><td class=\"cz-i\">Mám nějaké peníze.</td><td class=\"cz-i\">Mám málo peněz.</td></tr><tr><td class=\"zh\">tisíc 千</td><td class=\"cz-i\">Mám dva tisíce.</td><td class=\"cz-i\">Mám několik tisíc.</td></tr><tr><td class=\"zh\">člověk 人</td><td class=\"cz-i\">Znám jednoho člověka.</td><td class=\"cz-i\">Znám hodně lidí.</td></tr><tr><td class=\"zh\">dítě 小孩</td><td class=\"cz-i\">Znám jedno dítě.</td><td class=\"cz-i\">Znám hodně dětí.</td></tr><tr><td class=\"zh\">den 天</td><td class=\"cz-i\"></td><td class=\"cz-i\">Kolik dní / dnů jsi tady?</td></tr></tbody></table><p class=\"zh\">課堂補充：<span class=\"cz-i\">lidé / lidí / lidem / lidi / lidech / lidmi</span>（lidé 的各格）・<span class=\"cz-i\">Tchajwanců</span> 台灣人（男）・<span class=\"cz-i\">Tchajwanek</span> 台灣人（女）。</p>",
+    "categories": [
+      "case-2"
+    ],
+    "relatedWordIds": [
+      "w_dite",
+      "w_pritel",
+      "w_clovek",
+      "w_penize",
+      "w_tresen",
+      "w_tisic",
+      "w_darek"
+    ]
+  },
+  {
+    "id": "g76",
+    "number": 76,
+    "titleCz": "Genitiv plurálu – přídavná jména a zájmena",
+    "titleZh": "第 2 格複數：形容詞、指示詞、所有格",
+    "source": "L9p1",
+    "bodyHtml": "<p class=\"zh\">複數第 2 格的形容詞與代名詞<span class=\"hl\">三性同形</span>：<span class=\"cz-i\">těch dobrých kluků / holek / piv</span>。</p><table><thead><tr><th>第 1 格單數</th><th>第 2 格複數（M + F + N）</th><th>字尾</th></tr></thead><tbody><tr><td class=\"cz-i\">ten dobrý kluk</td><td class=\"cz-i\">těch dobrých kluků</td><td class=\"zh\">-ých（硬）</td></tr><tr><td class=\"cz-i\">ta dobrá holka</td><td class=\"cz-i\">těch dobrých holek</td><td class=\"zh\">-ých</td></tr><tr><td class=\"cz-i\">to dobré pivo</td><td class=\"cz-i\">těch dobrých piv</td><td class=\"zh\">-ých</td></tr><tr><td class=\"cz-i\">cizí (M/F/N)</td><td class=\"cz-i\">cizích</td><td class=\"zh\">-ích（軟）</td></tr></tbody></table><table><thead><tr><th>人稱</th><th>第 1 格單數</th><th>第 2 格複數</th><th>例</th></tr></thead><tbody><tr><td class=\"zh\">já</td><td class=\"cz-i\">můj kluk・moje holka, pivo</td><td class=\"cz-i\">mých</td><td class=\"cz-i\">mých kluků, holek, piv</td></tr><tr><td class=\"zh\">ty</td><td class=\"cz-i\">tvůj problém・tvoje kniha, auto</td><td class=\"cz-i\">tvých</td><td class=\"cz-i\">tvých problémů, knih, aut</td></tr><tr><td class=\"zh\">ona</td><td class=\"cz-i\">její počítač, tužka, kolo</td><td class=\"cz-i\">jejích</td><td class=\"cz-i\">jejích počítačů, tužek, kol</td></tr><tr><td class=\"zh\">my</td><td class=\"cz-i\">náš dům・naše kolej, okno</td><td class=\"cz-i\">našich</td><td class=\"cz-i\">našich domů, kolejí, oken</td></tr><tr><td class=\"zh\">vy</td><td class=\"cz-i\">váš kamarád・vaše zahrada, místo</td><td class=\"cz-i\">vašich</td><td class=\"cz-i\">vašich kamarádů, zahrad, míst</td></tr></tbody></table><p class=\"callout zh\"><span class=\"cz-i\">můj, tvůj</span> → <span class=\"cz-i\">mých, tvých</span>（-ých），<span class=\"cz-i\">její</span> → <span class=\"cz-i\">jejích</span>（-ích），<span class=\"cz-i\">náš, váš</span> → <span class=\"cz-i\">našich, vašich</span>（-ich 短音）。<br><span class=\"cz-i\">jejich</span> × <span class=\"cz-i\">jejích</span>：<span class=\"cz-i\">několik jejich přátel</span> 他們的幾個朋友 × <span class=\"cz-i\">několik jejích přátel</span> 她的幾個朋友。</p><p class=\"zh\">課堂補充：以 -ce 結尾的陽性名詞：<span class=\"cz-i\">soudce</span> 法官・<span class=\"cz-i\">výrobce</span> 製造商・<span class=\"cz-i\">zástupce</span> 代表。</p>",
+    "categories": [
+      "case-2",
+      "adjective",
+      "pronoun"
+    ],
+    "relatedWordIds": [
+      "w_laskavy"
+    ]
+  },
+  {
+    "id": "g77",
+    "number": 77,
+    "titleCz": "Kdy používáme genitiv plurálu?",
+    "titleZh": "什麼時候用複數第 2 格（含只有複數的地名）",
+    "source": "L9p1",
+    "bodyHtml": "<table><thead><tr><th>用法</th><th>例句</th></tr></thead><tbody><tr><td class=\"zh\">1. 接第 2 格的前置詞之後</td><td class=\"cz-i\">Jsme z / Jedeme do … různých kontinentů, států, zemí, měst.</td></tr><tr><td class=\"zh\">2. HODNĚ – MOC – DOST – MÁLO + 可數名詞</td><td class=\"cz-i\">Mám hodně kamarádů, kamarádek × hodně práce, vody, piva（不可數 → 單數第 2 格）</td></tr><tr><td class=\"zh\">3. KOLIK, TOLIK, NĚKOLIK / PÁR</td><td class=\"cz-i\">Kolik máš roků? Kolik je hodin? Kolik máš peněz? Znám jen několik / pár lidí…</td></tr><tr><td class=\"zh\">4. 數字 5 以上</td><td class=\"cz-i\">Mám pět sešitů, šest knih, sedm, sto, tisíc piv…</td></tr><tr><td class=\"zh\">5. 部分第 2 格（partitive）</td><td class=\"cz-i\">rozvrh hodin 課表・kytice růží 玫瑰花束・krabice džusu 一盒果汁</td></tr><tr><td class=\"zh\">6. 某些動詞之後</td><td class=\"cz-i\">見 L8（bát se, ptát se, všimnout si…）</td></tr></tbody></table><p class=\"callout zh\">▲ <span class=\"cz-i\">stát</span> 國家（政治）× <span class=\"cz-i\">země</span> 國家、土地（moje země 我的祖國）・<span class=\"cz-i\">místnost</span> 房間（任何空間）× <span class=\"cz-i\">pokoj</span> 房間（můj pokoj 我的房間）</p><p class=\"zh\"><span class=\"hl\">只有複數形的名詞</span>，第 2 格複數常是「零字尾」，陽性也一樣：<span class=\"cz-i\">Kam pojedeme? Pojedeme do…</span></p><table><thead><tr><th>第 1 格</th><th>do + 第 2 格</th></tr></thead><tbody><tr><td class=\"cz-i\">Čechy</td><td class=\"cz-i\">do Čech</td></tr><tr><td class=\"cz-i\">Domažlice, Litoměřice, Teplice, Prachatice</td><td class=\"cz-i\">do Domažlic, Litoměřic, Teplic, Prachatic</td></tr><tr><td class=\"cz-i\">České / Moravské Budějovice</td><td class=\"cz-i\">do Českých / Moravských Budějovic</td></tr><tr><td class=\"cz-i\">Karlovy Vary</td><td class=\"cz-i\">do Karlových Varů</td></tr><tr><td class=\"cz-i\">Vysoké / Nízké Tatry</td><td class=\"cz-i\">do Vysokých / Nízkých Tater</td></tr><tr><td class=\"cz-i\">Lužické / Jizerské hory</td><td class=\"cz-i\">do Lužických / Jizerských hor</td></tr><tr><td class=\"cz-i\">Bílé Karpaty</td><td class=\"cz-i\">do Bílých Karpat</td></tr><tr><td class=\"cz-i\">Západní / Východní Alpy</td><td class=\"cz-i\">do Západních / Východních Alp</td></tr><tr><td class=\"cz-i\">Krkonoše</td><td class=\"cz-i\">do Krkonoš</td></tr><tr><td class=\"cz-i\">Helsinky</td><td class=\"cz-i\">do Helsinek</td></tr><tr><td class=\"cz-i\">Atény</td><td class=\"cz-i\">do Atén</td></tr><tr><td class=\"cz-i\">Benátky（威尼斯）</td><td class=\"cz-i\">do Benátek</td></tr><tr><td class=\"cz-i\">Benátky nad Jizerou</td><td class=\"cz-i\">do Benátek nad Jizerou</td></tr></tbody></table><p class=\"zh\">練習句：<span class=\"cz-i\">Jestli chceš jen tak cestovat / chodit na procházky / rád lyžuješ / rád plaveš / navštívit muzea…, můžeme jet do…</span>・<span class=\"cz-i\">Jestli nechceš potkat hodně turistů, pak je lepší jet do…</span></p>",
+    "categories": [
+      "case-2",
+      "preposition"
+    ],
+    "relatedWordIds": [
+      "w_obchodni_dum",
+      "w_zeme",
+      "w_stat_statni"
+    ]
+  },
+  {
+    "id": "g78",
+    "number": 78,
+    "titleCz": "Ještě něco o genitivu plurálu – číslovky a sloveso",
+    "titleZh": "數字 1／2–4／5+ 與動詞的搭配",
+    "source": "L9p1",
+    "bodyHtml": "<p class=\"zh\">問句 <span class=\"cz-i\">Kolik je hodin?</span>、<span class=\"cz-i\">Kolik tady žije cizinců?</span> 的回答，動詞和名詞要跟著數字變：</p><table><thead><tr><th>數字</th><th>動詞</th><th>名詞</th><th>例</th></tr></thead><tbody><tr><td class=\"zh\">1</td><td class=\"zh\">單數（跟名詞的性）</td><td class=\"zh\">第 1 格單數</td><td class=\"cz-i\">Je / Byla / Bude 1 hodina.・Žije / Žil / Bude žít 1 cizinec.</td></tr><tr><td class=\"zh\">2, 3, 4</td><td class=\"zh\">複數</td><td class=\"zh\">第 1 格複數</td><td class=\"cz-i\">Jsou / Byly / Budou 2, 3, 4 hodiny.・Žijou / Žili / Budou žít 2, 3, 4 cizinci.</td></tr><tr><td class=\"zh\">5, 6, 7… několik, pár, málo, hodně, moc</td><td class=\"zh\"><span class=\"hl\">中性單數</span></td><td class=\"zh\">第 2 格複數</td><td class=\"cz-i\">Je / Bylo / Bude 5 hodin!・Žije / Žilo / Bude žít pět cizinců.</td></tr></tbody></table><p class=\"zh\"><span class=\"cz-i\">Kolik je nás? – Bylo nás osm, přijde ještě pět studentů a bude nás třináct!</span>（我們有幾個人？——原本八個，還有五個學生會來，就會有十三個！）</p><table><thead><tr><th>數量</th><th>例</th></tr></thead><tbody><tr><td class=\"zh\">1</td><td class=\"cz-i\">Tady je jedna láhev francouzského vína.</td></tr><tr><td class=\"zh\">2–4</td><td class=\"cz-i\">Tady jsou dvě / tři / čtyři lahve francouzského vína.</td></tr><tr><td class=\"zh\">5+</td><td class=\"cz-i\">Tady je pět / několik lahví francouzského vína.</td></tr></tbody></table><table><thead><tr><th>jeden／žádný 的形式</th><th>1</th><th>0（ani jeden / žádný）</th><th>2–4</th><th>5+</th></tr></thead><tbody><tr><td class=\"zh\">M 有生命</td><td class=\"cz-i\">Znám jen jednoho Američana.</td><td class=\"cz-i\">Neznám ani jednoho / žádného Američana.</td><td class=\"cz-i\">Znám dva Američany.</td><td class=\"cz-i\">Znám pět Američanů.</td></tr><tr><td class=\"zh\">F</td><td class=\"cz-i\">Mám jen jednu českou knihu.</td><td class=\"cz-i\">Nemám ani jednu / žádnou českou knihu.</td><td class=\"cz-i\">Mám dvě české knihy.</td><td class=\"cz-i\">Mám pět českých knih.</td></tr><tr><td class=\"zh\">N</td><td class=\"cz-i\">Mám jen jedno cédéčko.</td><td class=\"cz-i\">Nemám ani jedno / žádné cédéčko.</td><td class=\"cz-i\">Mám dvě cédéčka.</td><td class=\"cz-i\">Mám pět cédéček.</td></tr></tbody></table><p class=\"zh\">過去式也一樣用中性單數：<span class=\"cz-i\">Na Karlově univerzitě studovalo mnoho studentů.</span>・<span class=\"cz-i\">V Praze bylo mnoho dobrých pekáren.</span>・<span class=\"cz-i\">Ve filmu hrálo několik známých herců a hereček.</span>・<span class=\"cz-i\">V lednu bylo hodně studených dní.</span></p>",
+    "categories": [
+      "case-2",
+      "number-date",
+      "syntax"
+    ],
+    "relatedWordIds": [
+      "w_lahev"
+    ]
+  },
+  {
+    "id": "g79",
+    "number": 79,
+    "titleCz": "Imperfektivní a perfektivní slovesa",
+    "titleZh": "動詞的體：未完成體 × 完成體",
+    "source": "L9p1",
+    "bodyHtml": "<table><thead><tr><th></th><th>未完成體（過程 A PROCESS）</th><th>完成體（結果 THE RESULT）</th></tr></thead><tbody><tr><td class=\"zh\">現在</td><td class=\"cz-i\">「真正的」現在：píšu</td><td class=\"cz-i\"><span class=\"hl\">沒有現在式！</span></td></tr><tr><td class=\"zh\">次數</td><td class=\"cz-i\">多次、反覆的動作</td><td class=\"cz-i\">單次、完成的動作</td></tr><tr><td class=\"zh\">未來</td><td class=\"cz-i\">「計畫中」的未來：budu psát</td><td class=\"cz-i\">「確定」的未來：napíšu（現在式的形＝未來）</td></tr><tr><td class=\"zh\">過去</td><td class=\"cz-i\">「持續一段時間」的過去：psal jsem</td><td class=\"cz-i\">「做完了」的過去：napsal jsem</td></tr></tbody></table><div class=\"grid2\"><div><table><thead><tr><th>psát（未完成）</th><th>意思</th></tr></thead><tbody><tr><td class=\"cz-i\">budu psát</td><td class=\"zh\">我將會寫（過程）</td></tr><tr><td class=\"cz-i\">píšu</td><td class=\"zh\">我正在寫</td></tr><tr><td class=\"cz-i\">psal/a jsem</td><td class=\"zh\">我（那時）在寫</td></tr></tbody></table></div><div><table><thead><tr><th>napsat（完成）</th><th>意思</th></tr></thead><tbody><tr><td class=\"cz-i\">napíšu dopis</td><td class=\"zh\">我會寫完一封信</td></tr><tr><td class=\"cz-i\">—</td><td class=\"zh\">（沒有現在）</td></tr><tr><td class=\"cz-i\">napsal/a jsem dopis</td><td class=\"zh\">我寫完了一封信</td></tr></tbody></table></div></div><p class=\"callout zh\">情態動詞和少數動詞<span class=\"cz-i\">只有未完成體</span>：<span class=\"cz-i\">můžu – budu moct, mohl/a jsem</span>・<span class=\"cz-i\">musím – budu muset, musel/a jsem</span>・<span class=\"cz-i\">chci – budu chtít, chtěl/a jsem</span>・<span class=\"cz-i\">smím – budu smět, směl/a jsem</span>・<span class=\"cz-i\">mám – budu mít, měl/a jsem</span>・<span class=\"cz-i\">chodím – budu chodit</span>・<span class=\"cz-i\">jezdím – budu jezdit</span>。</p><table><thead><tr><th>三種配對方式</th><th>例</th></tr></thead><tbody><tr><td class=\"zh\">A) 前綴 + 同一個現在式（意思不變）</td><td class=\"cz-i\">PÍŠU I write → NA+PÍŠU I'll write・PLATÍM I pay → ZA+PLATÍM I'll pay</td></tr><tr><td class=\"zh\">B) 形式不同但很像</td><td class=\"cz-i\">KUPUJU I buy → KOUPÍM I'll buy・POUŽÍVÁM I use → POUŽIJU I'll use</td></tr><tr><td class=\"zh\">C) 移動動詞 + 前綴（得到新意思的完成體，再造出未完成體）</td><td class=\"cz-i\">PŘI+JDU I'll come ↔ PŘICHÁZÍM I'm coming・ODE+JDU I'll leave ↔ ODCHÁZÍM I'm leaving</td></tr></tbody></table><p class=\"zh\">課堂整理：未完成體＝現在式（現在）／budu + 原形（未來）／-l jsem（過去）；完成體＝沒有現在／現在式的形（未來）／-l jsem（過去）。</p>",
+    "categories": [
+      "verb-type",
+      "person-tense"
+    ],
+    "relatedWordIds": [
+      "w_dekovat",
+      "w_rikat",
+      "w_psat",
+      "w_cist",
+      "w_jist",
+      "w_pit",
+      "w_platit",
+      "w_cekat",
+      "w_videt",
+      "w_delat",
+      "w_davat",
+      "w_volat",
+      "w_vstavat",
+      "w_zacinat",
+      "w_divat_se_na",
+      "w_ptat_se_na",
+      "w_koncit",
+      "w_ucit_se",
+      "w_varit",
+      "w_spat",
+      "w_kupovat",
+      "w_telefonovat",
+      "w_brat",
+      "w_navstivit",
+      "w_holit_se",
+      "w_sprchovat_se",
+      "w_poradit",
+      "w_pomoct",
+      "w_travit",
+      "w_pripravovat",
+      "w_odpovedet",
+      "w_odejit",
+      "w_dostat",
+      "w_sejit_se",
+      "w_vratit_se",
+      "w_zapomenout",
+      "w_pozvat",
+      "w_prijet",
+      "w_domlouvat_se",
+      "w_luxovat",
+      "w_pect",
+      "w_potkavat",
+      "w_pozdravovat",
+      "w_prat",
+      "w_prochazet_se",
+      "w_prestavat",
+      "w_skladat",
+      "w_stehovat_se",
+      "w_tocit",
+      "w_usmivat_se",
+      "w_vynaset",
+      "w_chutnat",
+      "w_pamatovat_si",
+      "w_posilat",
+      "w_pouzivat",
+      "w_prohlizet_si",
+      "w_ukazovat",
+      "w_vysvetlovat",
+      "w_zustavat",
+      "w_zvykat_si",
+      "w_prichazet",
+      "w_odjizdet",
+      "w_vchazet",
+      "w_vychazet",
+      "w_prechazet",
+      "w_prochazet",
+      "w_zachazet",
+      "w_rozchazet_se",
+      "w_myt_se_2"
+    ]
+  },
+  {
+    "id": "g80",
+    "number": 80,
+    "titleCz": "Vidové dvojice s předponou",
+    "titleZh": "加前綴的體對（NA-, O-, PO-, PŘE-, S-, U-, VY-, ZA-, ZE-）",
+    "source": "L9p1",
+    "bodyHtml": "<table><thead><tr><th>前綴</th><th>未完成 / 完成</th><th>現在式</th><th>中文</th></tr></thead><tbody><tr><td class=\"zh\">NA-</td><td class=\"cz-i\">jíst (2) / najíst se + sníst</td><td class=\"cz-i\">jím → najím se, sním</td><td class=\"zh\">吃（吃飽／吃完）</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">snídat (1) / nasnídat se</td><td class=\"cz-i\">snídám</td><td class=\"zh\">吃早餐</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">obědvat (1) / naobědvat se</td><td class=\"cz-i\">obědvám</td><td class=\"zh\">吃午餐</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">večeřet (2) / navečeřet se</td><td class=\"cz-i\">večeřím</td><td class=\"zh\">吃晚餐</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">pít (4) / napít se + vypít</td><td class=\"cz-i\">piju</td><td class=\"zh\">喝（喝一點／喝完）</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">psát (4) / napsat</td><td class=\"cz-i\">píšu</td><td class=\"zh\">寫</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">učit se (2) / naučit se</td><td class=\"cz-i\">učím se</td><td class=\"zh\">學（學會）</td></tr><tr><td class=\"zh\">O-</td><td class=\"cz-i\">chutnat (1) / ochutnat</td><td class=\"cz-i\">chutná mi / ochutnám</td><td class=\"zh\">好吃／嚐嚐看</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">holit se (2) / oholit se</td><td class=\"cz-i\">holím se</td><td class=\"zh\">刮鬍子</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">sprchovat se (3) / osprchovat se</td><td class=\"cz-i\">sprchuju se</td><td class=\"zh\">淋浴</td></tr><tr><td class=\"zh\">PO-</td><td class=\"cz-i\">čekat (1) / počkat !!!</td><td class=\"cz-i\">čekám / počkám</td><td class=\"zh\">等</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">děkovat (3) / poděkovat</td><td class=\"cz-i\">děkuju</td><td class=\"zh\">謝謝</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">dívat se (1) / podívat se</td><td class=\"cz-i\">dívám se</td><td class=\"zh\">看</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">radit (2) / poradit</td><td class=\"cz-i\">radím</td><td class=\"zh\">建議</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">zvát (4) / pozvat</td><td class=\"cz-i\">zvu / pozvu</td><td class=\"zh\">邀請</td></tr><tr><td class=\"zh\">PŘE-</td><td class=\"cz-i\">číst (4) / přečíst</td><td class=\"cz-i\">čtu / přečtu</td><td class=\"zh\">讀（讀完）</td></tr><tr><td class=\"zh\">S-</td><td class=\"cz-i\">končit (2) / skončit</td><td class=\"cz-i\">končím</td><td class=\"zh\">結束</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">trávit (2) / strávit</td><td class=\"cz-i\">trávím</td><td class=\"zh\">度過（時間）</td></tr><tr><td class=\"zh\">U-</td><td class=\"cz-i\">dělat (1) / udělat</td><td class=\"cz-i\">dělám</td><td class=\"zh\">做</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">mýt se (4) / umýt se</td><td class=\"cz-i\">myju se</td><td class=\"zh\">洗（自己）</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">vidět (2) / uvidět</td><td class=\"cz-i\">vidím</td><td class=\"zh\">看見</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">vařit (2) / uvařit</td><td class=\"cz-i\">vařím</td><td class=\"zh\">煮</td></tr><tr><td class=\"zh\">VY-</td><td class=\"cz-i\">luxovat (3) / vyluxovat</td><td class=\"cz-i\">luxuju</td><td class=\"zh\">吸地</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">spát (2) / vyspat se</td><td class=\"cz-i\">spím</td><td class=\"zh\">睡（睡飽）</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">prát (4) / vyprat</td><td class=\"cz-i\">peru</td><td class=\"zh\">洗（衣服）</td></tr><tr><td class=\"zh\">ZA-</td><td class=\"cz-i\">pamatovat si (3) / zapamatovat si</td><td class=\"cz-i\">pamatuju si</td><td class=\"zh\">記得／記住</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">platit (2) / zaplatit</td><td class=\"cz-i\">platím</td><td class=\"zh\">付錢</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">telefonovat (3) / zatelefonovat</td><td class=\"cz-i\">telefonuju</td><td class=\"zh\">打電話</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">volat (1) / zavolat</td><td class=\"cz-i\">volám</td><td class=\"zh\">打電話、叫</td></tr><tr><td class=\"zh\">ZE-</td><td class=\"cz-i\">ptát se (1) / zeptat se</td><td class=\"cz-i\">ptám se</td><td class=\"zh\">問</td></tr></tbody></table><table><thead><tr><th>對比</th><th>例句</th></tr></thead><tbody><tr><td class=\"zh\">najíst se × sníst</td><td class=\"cz-i\">Najedl/a jsem se dost/dobře.（吃飽）× Snědl/a jsem všechno. → Talíř je prázdný!（盤子空了）</td></tr><tr><td class=\"zh\">napít se × vypít</td><td class=\"cz-i\">Napil jsem se trochu džusu.（喝一點）× Vypil jsem celý džus. → Sklenice je prázdná!</td></tr><tr><td class=\"zh\">chutnat × ochutnat</td><td class=\"cz-i\">Pivo mi chutná, vždy mi chutnalo a vždy mi bude chutnat! × Chceš ochutnat ten dort? – Ochutnám. Fuj, nechutná mi!</td></tr><tr><td class=\"zh\">čekat × počkat</td><td class=\"cz-i\">Jak dlouho budeš čekat? – Nebudu čekat dlouho, počkám jen pět minut.</td></tr><tr><td class=\"zh\">děkovat × poděkovat</td><td class=\"cz-i\">Děkuju za všechno. – Chci poděkovat za všechno!</td></tr><tr><td class=\"zh\">zvát × pozvat</td><td class=\"cz-i\">Zvu tě na mejdan! – Chci tě pozvat na mejdan!</td></tr><tr><td class=\"zh\">číst × přečíst</td><td class=\"cz-i\">Budeš je číst ještě dlouho? – Budu je číst tak dlouho, než je přečtu.（讀到讀完為止）</td></tr></tbody></table><p class=\"callout zh\"><span class=\"cz-i\">chutnat</span> 的主詞是食物：<span class=\"cz-i\">Dort mi chutná – chutnal.</span>・<span class=\"cz-i\">Káva mi chutnala.</span>・<span class=\"cz-i\">Pivo mi chutnalo.</span>・<span class=\"cz-i\">Knedlíky / Špagety mi chutnaly.</span>・<span class=\"cz-i\">Vejce mi chutnala.</span></p><table><thead><tr><th>相關句型</th><th>例句</th></tr></thead><tbody><tr><td class=\"zh\">končit + 4 格 × 主詞 + končit</td><td class=\"cz-i\">Končím práci. 我結束工作 × Film / přednáška končí. 電影／講課結束</td></tr><tr><td class=\"zh\">přestat + 原形</td><td class=\"cz-i\">Přestal kouřit. 他戒菸了・Přestalo pršet. 雨停了</td></tr><tr><td class=\"zh\">začínat + 原形</td><td class=\"cz-i\">Začíná rozumět. 他開始懂了</td></tr><tr><td class=\"zh\">pamatovat se na + 4 格</td><td class=\"cz-i\">Pamatuješ se na toho kluka? – Nepamatuju se.</td></tr><tr><td class=\"zh\">pamatovat si + 4 格</td><td class=\"cz-i\">Pamatuješ si jeho jméno? – Nemůžu si ho zapamatovat!</td></tr><tr><td class=\"zh\">zeptat se</td><td class=\"cz-i\">Můžu se vás na něco zeptat?</td></tr></tbody></table><p class=\"zh\">課堂補充：<span class=\"cz-i\">Udělal jsem zkoušku.</span> 我考試過了・<span class=\"cz-i\">Konference skončila v sedm hodin.</span>・<span class=\"cz-i\">Trávili víkend spolu.</span>・<span class=\"cz-i\">Zavolám ti zítra.</span> 明天一定打給你・<span class=\"cz-i\">Nevyspal se už několik dní.</span> 好幾天沒睡飽・<span class=\"cz-i\">V neděli rád dlouho vyspává.</span> 週日喜歡補眠・<span class=\"cz-i\">Musíme se prát s problémem.</span> 我們得跟問題搏鬥。</p>",
+    "categories": [
+      "verb-type"
+    ],
+    "relatedWordIds": [
+      "w_dekovat",
+      "w_psat",
+      "w_cist",
+      "w_jist",
+      "w_pit",
+      "w_platit",
+      "w_cekat",
+      "w_videt",
+      "w_delat",
+      "w_volat",
+      "w_divat_se_na",
+      "w_ptat_se_na",
+      "w_koncit",
+      "w_ucit_se",
+      "w_varit",
+      "w_spat",
+      "w_telefonovat",
+      "w_holit_se",
+      "w_sprchovat_se",
+      "w_poradit",
+      "w_travit",
+      "w_pozvat",
+      "w_luxovat",
+      "w_pect",
+      "w_prat",
+      "w_stehovat_se",
+      "w_tocit",
+      "w_chutnat",
+      "w_pamatovat_si",
+      "w_myt_se_2"
+    ]
+  },
+  {
+    "id": "g81",
+    "number": 81,
+    "titleCz": "Vidové dvojice – odlišný tvar",
+    "titleZh": "形式不同的體對（brát/vzít、dávat/dát…）",
+    "source": "L9p1",
+    "bodyHtml": "<table><thead><tr><th>未完成 / 完成</th><th>現在式</th><th>完成體未來</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">brát (4) / vzít (4) !!!</td><td class=\"cz-i\">beru</td><td class=\"cz-i\">vezmu, vezmeš… vezmou（過去 vzal）</td><td class=\"zh\">拿</td></tr><tr><td class=\"cz-i\">dávat (1) / dát (1)</td><td class=\"cz-i\">dávám</td><td class=\"cz-i\">dám</td><td class=\"zh\">給</td></tr><tr><td class=\"cz-i\">domlouvat se (1) / domluvit se (2)</td><td class=\"cz-i\">domlouvám se</td><td class=\"cz-i\">domluvím se</td><td class=\"zh\">約好、達成協議</td></tr><tr><td class=\"cz-i\">dostávat (1) / dostat (4)</td><td class=\"cz-i\">dostávám</td><td class=\"cz-i\">dostanu</td><td class=\"zh\">得到、收到</td></tr><tr><td class=\"cz-i\">kupovat (3) / koupit (2)</td><td class=\"cz-i\">kupuju</td><td class=\"cz-i\">koupím</td><td class=\"zh\">買</td></tr><tr><td class=\"cz-i\">navštěvovat (3) / navštívit (2)</td><td class=\"cz-i\">navštěvuju</td><td class=\"cz-i\">navštívím</td><td class=\"zh\">拜訪</td></tr><tr><td class=\"cz-i\">pomáhat (1) / pomoct (4)</td><td class=\"cz-i\">pomáhám</td><td class=\"cz-i\">pomůžu（過去 pomohl）</td><td class=\"zh\">幫忙</td></tr><tr><td class=\"cz-i\">posílat (1) / poslat (4)</td><td class=\"cz-i\">posílám</td><td class=\"cz-i\">pošlu</td><td class=\"zh\">寄、送</td></tr><tr><td class=\"cz-i\">používat (1) / použít (4)</td><td class=\"cz-i\">používám</td><td class=\"cz-i\">použiju</td><td class=\"zh\">使用</td></tr><tr><td class=\"cz-i\">prohlížet si (2) / prohlédnout si (4)</td><td class=\"cz-i\">prohlížím si</td><td class=\"cz-i\">prohlédnu si</td><td class=\"zh\">參觀、仔細看</td></tr><tr><td class=\"cz-i\">připravovat (3) / připravit (2)</td><td class=\"cz-i\">připravuju</td><td class=\"cz-i\">připravím</td><td class=\"zh\">準備</td></tr><tr><td class=\"cz-i\">říkat (1) / říct (4)</td><td class=\"cz-i\">říkám</td><td class=\"cz-i\">řeknu（過去 řekl）</td><td class=\"zh\">說</td></tr><tr><td class=\"cz-i\">ukazovat (3) / ukázat (4)</td><td class=\"cz-i\">ukazuju</td><td class=\"cz-i\">ukážu</td><td class=\"zh\">給…看、指</td></tr><tr><td class=\"cz-i\">vracet se (2) / vrátit se (2)</td><td class=\"cz-i\">vracím se</td><td class=\"cz-i\">vrátím se</td><td class=\"zh\">回來（不加 se＝歸還）</td></tr><tr><td class=\"cz-i\">vstávat (1) / vstát (4)</td><td class=\"cz-i\">vstávám</td><td class=\"cz-i\">vstanu</td><td class=\"zh\">起床</td></tr><tr><td class=\"cz-i\">vysvětlovat (3) / vysvětlit (2)</td><td class=\"cz-i\">vysvětluju</td><td class=\"cz-i\">vysvětlím</td><td class=\"zh\">解釋</td></tr><tr><td class=\"cz-i\">začínat (1) / začít (4)</td><td class=\"cz-i\">začínám</td><td class=\"cz-i\">začnu</td><td class=\"zh\">開始</td></tr><tr><td class=\"cz-i\">zapomínat (1) / zapomenout (4)</td><td class=\"cz-i\">zapomínám</td><td class=\"cz-i\">zapomenu（過去 zapomněl）</td><td class=\"zh\">忘記</td></tr><tr><td class=\"cz-i\">zůstávat (1) / zůstat (4)</td><td class=\"cz-i\">zůstávám</td><td class=\"cz-i\">zůstanu</td><td class=\"zh\">留下</td></tr><tr><td class=\"cz-i\">zvykat si (1) / zvyknout si (4)</td><td class=\"cz-i\">zvykám si</td><td class=\"cz-i\">zvyknu si（過去 zvykl）</td><td class=\"zh\">習慣</td></tr></tbody></table><p class=\"callout zh\"><span class=\"hl\">zapomenout na + 4 格</span>（抽象）× <span class=\"cz-i\">zapomenout + 4 格</span>（具體，把東西忘在某處）：<span class=\"cz-i\">Zapomněla jsem na tvoje narozeniny. Na babičku jsme zapomněli.</span> × <span class=\"cz-i\">Zapomněla jsem doma brýle. Babičku jsme zapomněli doma.</span></p><table><thead><tr><th>把過去改成未來（完成體的現在式形）</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">Co sis dal/a k obědu? → Co si dáš k obědu?</td><td class=\"zh\">你午餐要吃什麼？</td></tr><tr><td class=\"cz-i\">Kde sis koupil/a slovník? → Kde si koupíš…?</td><td class=\"zh\">你要在哪買字典？</td></tr><tr><td class=\"cz-i\">Domluvili jsme se na neděli. → Domluvíme se na neděli v 6 hodin večer.</td><td class=\"zh\">我們約週日晚上六點。</td></tr><tr><td class=\"cz-i\">Juan jí přitom trochu pomohl. → …pomůže.</td><td class=\"zh\">Juan 同時會幫她一點。</td></tr><tr><td class=\"cz-i\">Zvykl si na česká jídla. → Zvykne si na česká jídla.</td><td class=\"zh\">他會習慣捷克菜。</td></tr><tr><td class=\"cz-i\">Dostal jsem dopis od kamaráda. → Dostanu dopis…</td><td class=\"zh\">我會收到朋友的信。</td></tr></tbody></table><p class=\"zh\">課堂例句：<span class=\"cz-i\">Semestr už dávno začal.</span> 學期已經開始很久了・<span class=\"cz-i\">Letní prázdniny začnou za dva měsíce.</span>・<span class=\"cz-i\">Musíme si pomáhat.</span> 我們必須互相幫忙・<span class=\"cz-i\">Jak se dostanu na nádraží?</span> 我要怎麼到車站？・<span class=\"cz-i\">Vůbec to nebereš vážně.</span> 你一點都不當一回事・<span class=\"cz-i\">Podle zvyklosti rozdáváme červené obálky při lunárním Novém roce.</span> 依習俗我們在農曆新年發紅包。</p>",
+    "categories": [
+      "verb-type"
+    ],
+    "relatedWordIds": [
+      "w_rikat",
+      "w_davat",
+      "w_vstavat",
+      "w_zacinat",
+      "w_kupovat",
+      "w_brat",
+      "w_navstivit",
+      "w_pomoct",
+      "w_pripravovat",
+      "w_odpovedet",
+      "w_dostat",
+      "w_vratit_se",
+      "w_zapomenout",
+      "w_domlouvat_se",
+      "w_potkavat",
+      "w_pozdravovat",
+      "w_prestavat",
+      "w_skladat",
+      "w_usmivat_se",
+      "w_vynaset",
+      "w_posilat",
+      "w_pouzivat",
+      "w_prohlizet_si",
+      "w_ukazovat",
+      "w_vysvetlovat",
+      "w_zustavat",
+      "w_zvykat_si"
+    ]
+  },
+  {
+    "id": "g82",
+    "number": 82,
+    "titleCz": "Modální slovesa a perfektivní slovesa",
+    "titleZh": "情態動詞 + 完成體；「Už nechci čekat!」",
+    "source": "L9p1",
+    "bodyHtml": "<p class=\"zh\">情態動詞（chtít, moct, muset…）後面的原形，表示單次、要做完的事時，<span class=\"hl\">通常用完成體</span>：</p><table><thead><tr><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">Co si chcete koupit? – Chci si koupit…</td><td class=\"zh\">您想買什麼？——我想買…</td></tr><tr><td class=\"cz-i\">Kdy se chcete vrátit? – Chci se vrátit…</td><td class=\"zh\">您想什麼時候回來？</td></tr><tr><td class=\"cz-i\">Co mi chceš říct? – Chci ti říct…</td><td class=\"zh\">你想跟我說什麼？</td></tr><tr><td class=\"cz-i\">Můžu se tě / vás na něco zeptat?</td><td class=\"zh\">我可以問你／您一件事嗎？</td></tr><tr><td class=\"cz-i\">Můžu ti pomoct? Můžu tě navštívit? Můžu něco říct?</td><td class=\"zh\">我可以幫你嗎？可以去看你嗎？可以說句話嗎？</td></tr><tr><td class=\"cz-i\">Chci vás pozvat na návštěvu. Chci vám poděkovat za všechno!</td><td class=\"zh\">我想邀請您來作客。我想謝謝您的一切！</td></tr><tr><td class=\"cz-i\">Nemůžu si zvyknout na pivo! Nemůžu si zapamatovat to slovo!</td><td class=\"zh\">我沒辦法習慣啤酒！我記不住這個字！</td></tr><tr><td class=\"cz-i\">Nemůžu zapomenout na tu dovolenou! Nemůžu se naučit tu lekci!</td><td class=\"zh\">我忘不了那次假期！我學不會這一課！</td></tr><tr><td class=\"cz-i\">Nemůžu sníst celý oběd! Můžeš počkat?</td><td class=\"zh\">我吃不完整份午餐！你可以等一下嗎？</td></tr><tr><td class=\"cz-i\">Chci ti to vysvětlit! Musíš mi říct pravdu!</td><td class=\"zh\">我想跟你解釋！你一定要跟我說實話！</td></tr></tbody></table><p class=\"callout zh\">! <span class=\"cz-i\">Už nechci čekat! Nemusíš mi nic vysvětlovat! Nemusíš mi nic říkat!</span><br>我不等了！你什麼都不用解釋！什麼都不用說！——否定＋<span class=\"cz-i\">未完成體</span>是一種否定命令（第 12 課詳談），帶有「生氣」的語氣。</p><table><thead><tr><th>同一句換三種說法</th><th>過去</th><th>未來（完成體）</th><th>現在（未完成體）</th></tr></thead><tbody><tr><td class=\"cz-i\">Chci si koupit nový kabát.</td><td class=\"cz-i\">Chtěl jsem si koupit nový kabát.</td><td class=\"cz-i\">Koupím si nový kabát.</td><td class=\"cz-i\">Kupuju si nový kabát.</td></tr><tr><td class=\"cz-i\">Nemůžu si zvyknout na pražské počasí.</td><td class=\"cz-i\">Nemohl/a jsem si zvyknout.</td><td class=\"cz-i\">(Ne)zvyknu si.</td><td class=\"cz-i\">Zvykám si.</td></tr><tr><td class=\"cz-i\">Nechci se vrátit domů pozdě.</td><td class=\"cz-i\">Nechtěl/a jsem se vrátit.</td><td class=\"cz-i\">(Ne)vrátím se.</td><td class=\"cz-i\">(Ne)vracím se.</td></tr><tr><td class=\"cz-i\">Nesmím nic říct.</td><td class=\"cz-i\">Nesměl/a jsem nic říct.</td><td class=\"cz-i\">Neřeknu.</td><td class=\"cz-i\">Neříkám.</td></tr><tr><td class=\"cz-i\">Zítra musím vstát brzo!</td><td class=\"cz-i\">Včera jsem musel/a vstávat.</td><td class=\"cz-i\">Vstanu.</td><td class=\"cz-i\">Vstávám.</td></tr><tr><td class=\"cz-i\">Promiň! Asi ti nemůžu pomoct.</td><td class=\"cz-i\">Nemohl/a jsem ti pomoct.</td><td class=\"cz-i\">Nepomůžu.</td><td class=\"cz-i\">Nepomáhám.</td></tr></tbody></table><p class=\"zh\">反身動詞過去式的第 2 人稱：<span class=\"cz-i\">jsi + se = ses</span>、<span class=\"cz-i\">jsi + si = sis</span>。<span class=\"cz-i\">Bál/a ses zkoušky? – Ne, nebál/a jsem se zkoušky.</span>・<span class=\"cz-i\">Umyl/a sis vlasy? – Ne, neumyl/a jsem si vlasy.</span>・<span class=\"cz-i\">Všiml/a sis mého nového mobilu?</span>・<span class=\"cz-i\">Zamiloval/a ses do Honzy?</span>・<span class=\"cz-i\">Možná ses spletl/a?</span></p><p class=\"zh\">諺語：<span class=\"cz-i\">Musíš se snažit: Kolik umíš jazyků, tolikrát jsi člověk!</span> 你會幾種語言，就是幾倍的人。</p>",
+    "categories": [
+      "verb-type",
+      "syntax"
+    ],
+    "relatedWordIds": [
+      "w_snazit_se",
+      "w_kolik_umis_jazyku_tolikrat_jsi_clovek"
+    ]
+  },
+  {
+    "id": "g83",
+    "number": 83,
+    "titleCz": "Slovesa pohybu s předponou",
+    "titleZh": "移動動詞加前綴：přijdu × přicházím",
+    "source": "L9p1",
+    "bodyHtml": "<table><thead><tr><th>前綴</th><th>完成體（jít）</th><th>中文</th></tr></thead><tbody><tr><td class=\"zh\">PŘI-</td><td class=\"cz-i\">přijít</td><td class=\"zh\">來、到</td></tr><tr><td class=\"zh\">OD(E)-</td><td class=\"cz-i\">odejít</td><td class=\"zh\">離開</td></tr><tr><td class=\"zh\">V(E)-</td><td class=\"cz-i\">vejít</td><td class=\"zh\">進去</td></tr><tr><td class=\"zh\">VY-</td><td class=\"cz-i\">vyjít</td><td class=\"zh\">出去；往上走</td></tr><tr><td class=\"zh\">PRO-</td><td class=\"cz-i\">projít / projít se</td><td class=\"zh\">穿過／散步</td></tr><tr><td class=\"zh\">PŘE-</td><td class=\"cz-i\">přejít</td><td class=\"zh\">越過（過馬路）</td></tr><tr><td class=\"zh\">ZA-</td><td class=\"cz-i\">zajít</td><td class=\"zh\">走到後面看不見；順道去</td></tr><tr><td class=\"zh\">S(E)-</td><td class=\"cz-i\">sejít / sejít se</td><td class=\"zh\">往下走／碰面</td></tr><tr><td class=\"zh\">ROZ-</td><td class=\"cz-i\">rozejít se</td><td class=\"zh\">分開、分手</td></tr></tbody></table><table><thead><tr><th></th><th>JÍT / JET（單趟）</th><th>CHODIT / JEZDIT（來回、頻率）</th></tr></thead><tbody><tr><td class=\"zh\">沒有前綴</td><td class=\"cz-i\">未完成：jdu, půjdu, šel jsem</td><td class=\"cz-i\">未完成：chodím, budu chodit, chodil jsem</td></tr><tr><td class=\"zh\">加前綴</td><td class=\"cz-i\">完成體（現在式形＝未來）：přijdu – I'll come・přijedu – I'll arrive・odejdu – I'll go away・odjedu – I'll leave</td><td class=\"cz-i\">未完成體（現在）：přicházím – I'm coming・vlak přijíždí – the train is arriving・odcházím – I'm leaving・vlak odjíždí – the train's leaving</td></tr></tbody></table><p class=\"callout zh\"><span class=\"hl\">單趟動詞加前綴 → 完成體</span>；其餘（-cházet, -jíždět）都是未完成體。<br><span class=\"cz-i\">Kdy? – Teď, večer, zítra, včera…</span> 用 jít 系・<span class=\"cz-i\">Kdy? – Často, vždy… + Jak často / dlouho?</span> 用 chodit 系。</p><table><thead><tr><th>人稱</th><th>přijít（完成）</th><th>過去</th><th>přicházet（未完成）</th><th>未來</th></tr></thead><tbody><tr><td class=\"zh\">já</td><td class=\"cz-i\">přijdu</td><td class=\"cz-i\">přišel/šla jsem</td><td class=\"cz-i\">přicházím</td><td class=\"cz-i\">budu přicházet</td></tr><tr><td class=\"zh\">ty</td><td class=\"cz-i\">přijdeš</td><td class=\"cz-i\">přišel/šla jsi</td><td class=\"cz-i\">přicházíš</td><td class=\"cz-i\">budeš přicházet</td></tr><tr><td class=\"zh\">on/ona</td><td class=\"cz-i\">přijde</td><td class=\"cz-i\">přišel/šla</td><td class=\"cz-i\">přichází</td><td class=\"cz-i\">bude přicházet</td></tr></tbody></table><p class=\"zh\"><span class=\"cz-i\">Nikdy nechodil / nepřicházel pozdě, včera přišel pozdě. Doufám, že nebude vždy přicházet pozdě / že už nikdy nepřijde pozdě!</span>（他從不遲到，昨天卻遲到了。希望他不會老是遲到／不會再遲到！）</p><table><thead><tr><th>改成未來（完成）</th><th>改成現在（未完成）</th></tr></thead><tbody><tr><td class=\"cz-i\">Včera přijela teta z Ameriky. → Zítra přijede.</td><td class=\"cz-i\">Asi přijdu pozdě. → Asi přicházím pozdě.</td></tr><tr><td class=\"cz-i\">Sešli jsme se u kina. → Sejdeme se u kina.</td><td class=\"cz-i\">Sejdeme se v pátek. → Scházíme se v pátek.</td></tr><tr><td class=\"cz-i\">Proč jste včera nešli do kina? → Proč zítra nepůjdete?</td><td class=\"cz-i\">Projdeme se po Praze. → Procházíme se po Praze.</td></tr><tr><td class=\"cz-i\">Kdy dnes vyšlo slunce? → Kdy dnes vyjde slunce?</td><td class=\"cz-i\">Kdy vyjde slunce? → Kdy vychází slunce?</td></tr><tr><td class=\"cz-i\">Vyšli do pátého patra. → Vyjdou do pátého patra.</td><td class=\"cz-i\">Vlak vjede do stanice. → Vlak vjíždí do stanice.</td></tr><tr><td class=\"cz-i\">Proč do pátého patra nevyjeli? → …nevyjedou?</td><td class=\"cz-i\">Na olympiádu se sjedou lidé z celého světa. → …se sjíždějí.</td></tr><tr><td class=\"cz-i\">Jedeš do Ameriky? → Pojedeš do Ameriky?</td><td class=\"cz-i\">V létě nikam nepojedu. → V létě nikam nejedu.</td></tr></tbody></table><p class=\"zh\"><span class=\"cz-i\">ven</span> 往外（方向）× <span class=\"cz-i\">venku</span> 在外面（地點）・<span class=\"cz-i\">Buď tam nebyl, anebo nefungoval výtah!</span> 要嘛他不在那，不然就是電梯壞了！</p>",
+    "categories": [
+      "motion-verbs",
+      "verb-type"
+    ],
+    "relatedWordIds": [
+      "w_odejit",
+      "w_sejit_se",
+      "w_prijet",
+      "w_prochazet_se",
+      "w_prichazet",
+      "w_odjizdet",
+      "w_vchazet",
+      "w_vychazet",
+      "w_prechazet",
+      "w_prochazet",
+      "w_zachazet",
+      "w_rozchazet_se"
+    ]
+  },
+  {
+    "id": "g84",
+    "number": 84,
+    "titleCz": "Pohyb ve slovech: příjezd, vchod, přechod…",
+    "titleZh": "跟移動有關的名詞；mýt × prát",
+    "source": "L9p1",
+    "bodyHtml": "<table><thead><tr><th>名詞</th><th>中文</th><th>對應動詞</th></tr></thead><tbody><tr><td class=\"cz-i\">příjezd vlaků</td><td class=\"zh\">（火車）到站</td><td class=\"cz-i\">přijet・přílet 飛機抵達</td></tr><tr><td class=\"cz-i\">odjezd vlaků</td><td class=\"zh\">（火車）發車</td><td class=\"cz-i\">odjet・odlet 飛機起飛</td></tr><tr><td class=\"cz-i\">vchod</td><td class=\"zh\">入口</td><td class=\"cz-i\">vejít</td></tr><tr><td class=\"cz-i\">východ</td><td class=\"zh\">出口；東方</td><td class=\"cz-i\">vyjít</td></tr><tr><td class=\"cz-i\">přechod</td><td class=\"zh\">行人穿越道、斑馬線</td><td class=\"cz-i\">přejít</td></tr><tr><td class=\"cz-i\">průchod</td><td class=\"zh\">通道</td><td class=\"cz-i\">projít</td></tr><tr><td class=\"cz-i\">procházka</td><td class=\"zh\">散步</td><td class=\"cz-i\">projít se</td></tr><tr><td class=\"cz-i\">záchod</td><td class=\"zh\">廁所</td><td class=\"cz-i\">zajít</td></tr><tr><td class=\"cz-i\">schody</td><td class=\"zh\">樓梯</td><td class=\"cz-i\"></td></tr><tr><td class=\"cz-i\">schůzka</td><td class=\"zh\">約會、會面</td><td class=\"cz-i\">sejít se</td></tr><tr><td class=\"cz-i\">západ slunce</td><td class=\"zh\">日落；západ 西方</td><td class=\"cz-i\">slunce zapadá</td></tr><tr><td class=\"cz-i\">východ slunce</td><td class=\"zh\">日出</td><td class=\"cz-i\">slunce vychází</td></tr></tbody></table><table><thead><tr><th>přejít / projít 的延伸用法</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">přešel k nepříteli</td><td class=\"zh\">投靠敵人</td></tr><tr><td class=\"cz-i\">přešel od slov k činům</td><td class=\"zh\">把話化為行動</td></tr><tr><td class=\"cz-i\">přešel do důchodu</td><td class=\"zh\">退休</td></tr><tr><td class=\"cz-i\">Bouře přešla.</td><td class=\"zh\">暴風雨過去了</td></tr><tr><td class=\"cz-i\">Tento fakt nemůžeme přejít.</td><td class=\"zh\">這件事我們不能忽略</td></tr><tr><td class=\"cz-i\">Dovolená prošla.</td><td class=\"zh\">假期結束了</td></tr><tr><td class=\"cz-i\">prošel utrpením</td><td class=\"zh\">走過磨難</td></tr></tbody></table><p class=\"callout zh\">▲ <span class=\"cz-i\">myju</span>：nádobí, okno, auto, dítě, psa + <span class=\"cz-i\">myju se</span>・<span class=\"cz-i\">Nemyju nádobí, mám myčku!!!</span><br><span class=\"cz-i\">peru</span>：prádlo (oblečení)・<span class=\"cz-i\">Neperu prádlo v ruce, mám pračku!!!</span></p><table><thead><tr><th>家事</th><th>過去（完成）</th></tr></thead><tbody><tr><td class=\"cz-i\">myju nádobí / okna</td><td class=\"cz-i\">Umyl/a jsem nádobí.</td></tr><tr><td class=\"cz-i\">vynáším smetí 倒垃圾</td><td class=\"cz-i\">Vynesl/a jsem smetí.</td></tr><tr><td class=\"cz-i\">uklízím byt</td><td class=\"cz-i\">Uklidil/a jsem byt.</td></tr><tr><td class=\"cz-i\">vařím oběd</td><td class=\"cz-i\">Uvařil/a jsem oběd.</td></tr><tr><td class=\"cz-i\">luxuju pokoj</td><td class=\"cz-i\">Vyluxoval/a jsem pokoj.</td></tr><tr><td class=\"cz-i\">nakupuju jídlo</td><td class=\"cz-i\">Nakoupil/a jsem jídlo.</td></tr><tr><td class=\"cz-i\">peru oblečení</td><td class=\"cz-i\">Vypral/a jsem oblečení.</td></tr></tbody></table><p class=\"zh\">課堂補充：<span class=\"cz-i\">Jak trávíš volný čas?</span> 你怎麼過休閒時間？・<span class=\"cz-i\">nicnedělání</span> 無所事事・<span class=\"cz-i\">Nepoužívám žádnou kosmetiku.</span> 我不用任何化妝品（rtěnka 口紅・řasenka 睫毛膏）・<span class=\"cz-i\">smažená rýže s kuřecím masem</span> 雞肉炒飯。</p>",
+    "categories": [
+      "motion-verbs",
+      "situation"
+    ],
+    "relatedWordIds": [
+      "w_vchod",
+      "w_vychod",
+      "w_zachod",
+      "w_nadobi",
+      "w_prochazka"
+    ]
+  },
+  {
+    "id": "g85",
+    "number": 85,
+    "titleCz": "Posíláme esemesky. Kdo je kdo?",
+    "titleZh": "傳簡訊（標點與變音符）；捷克名人",
+    "source": "L9p2",
+    "bodyHtml": "<table><thead><tr><th>符號</th><th>捷克語名稱</th></tr></thead><tbody><tr><td class=\"cz-i\">á</td><td class=\"cz-i\">délka（長音符）</td></tr><tr><td class=\"cz-i\">č</td><td class=\"cz-i\">háček</td></tr><tr><td class=\"cz-i\">ů</td><td class=\"cz-i\">kroužek</td></tr><tr><td class=\"cz-i\">A</td><td class=\"cz-i\">velké písmeno</td></tr><tr><td class=\"cz-i\">.</td><td class=\"cz-i\">tečka</td></tr><tr><td class=\"cz-i\">,</td><td class=\"cz-i\">čárka</td></tr><tr><td class=\"cz-i\">;</td><td class=\"cz-i\">středník</td></tr><tr><td class=\"cz-i\">–</td><td class=\"cz-i\">pomlčka</td></tr><tr><td class=\"cz-i\">?</td><td class=\"cz-i\">otazník</td></tr><tr><td class=\"cz-i\">!</td><td class=\"cz-i\">vykřičník</td></tr></tbody></table><table><thead><tr><th>簡訊（原文沒有變音符）</th><th>改正後</th></tr></thead><tbody><tr><td class=\"zh\">mila hanno jeste nevim jestli prijdu…</td><td class=\"cz-i\">Milá Hanno, ještě nevím, jestli přijdu. S tetou na letišti. Letadlo má zpoždění. Ještě ti napíšu. H.</td></tr><tr><td class=\"zh\">hanicko moc me to mrzi…</td><td class=\"cz-i\">Haničko, moc mě to mrzí. Můžeš přijít pozdě. Do rána určitě neskončíme! H.</td></tr><tr><td class=\"zh\">ahoj juane, dik za pozvani…</td><td class=\"cz-i\">Ahoj Juane, dík za pozvání. Není mi nějak dobře. Asi nepřijdu. Pozdravuj Hannu. Přeju všechno nejlepší! Honza</td></tr><tr><td class=\"zh\">Honzo to je skoda!…</td><td class=\"cz-i\">Honzo, to je škoda! Nejsi nemocný? Čekáme na tebe! Atmosféra je bezvadná! Doufám, že ještě přijdeš! Juan</td></tr></tbody></table><p class=\"zh\">Kdo je kdo? 猜人物（敘述照課本，是出版當時的時間點）：</p><table><thead><tr><th>線索</th><th>人物</th><th>作品</th></tr></thead><tbody><tr><td class=\"zh\">1890 生，作家、記者，劇本 Bílá nemoc，1938 過世</td><td class=\"cz-i\">Karel Čapek</td><td class=\"cz-i\">Válka s Mloky《山椒魚戰爭》</td></tr><tr><td class=\"zh\">1936 生，劇作家，第一任捷克總統（1993–2003），Zahradní slavnost</td><td class=\"cz-i\">Václav Havel（2011 年過世）</td><td class=\"cz-i\">Audience</td></tr><tr><td class=\"zh\">1929 生，作家，1975 年起住巴黎，小說 Žert《玩笑》</td><td class=\"cz-i\">Milan Kundera（2023 年過世）</td><td class=\"cz-i\">Směšné lásky《可笑的愛》</td></tr><tr><td class=\"zh\">1932 生，電影導演，1968 年起住美國，Lásky jedné plavovlásky</td><td class=\"cz-i\">Miloš Forman（2018 年過世）</td><td class=\"cz-i\">Amadeus</td></tr><tr><td class=\"zh\">1938 生，導演、編劇、演員，改編 Hrabal 的 Ostře sledované vlaky 得奧斯卡</td><td class=\"cz-i\">Jiří Menzel</td><td class=\"cz-i\">Postřižiny</td></tr><tr><td class=\"zh\">1914 生，作家，Příliš hlučná samota《過於喧囂的孤獨》，1997 過世</td><td class=\"cz-i\">Bohumil Hrabal</td><td class=\"cz-i\">Ostře sledované vlaky</td></tr><tr><td class=\"zh\">1841 生，作曲家，紐約國家音樂學院院長三年，交響曲 Z Nového světa</td><td class=\"cz-i\">Antonín Dvořák</td><td class=\"cz-i\">Slovanské tance《斯拉夫舞曲》</td></tr></tbody></table><p class=\"callout zh\">▲ <span class=\"cz-i\">spisovatel píše knihu a napsal knihy</span>・<span class=\"cz-i\">režisér točí film a natočil filmy</span>・<span class=\"cz-i\">skladatel skládá skladbu (symfonie…) a složil skladby</span>。年份讀法：1841 = osmnáct set čtyřicet jedna。</p>",
+    "categories": [
+      "situation",
+      "pronunciation"
+    ],
+    "relatedWordIds": [
+      "w_dramatik",
+      "w_konzervator",
+      "w_nemoc",
+      "w_reziser",
+      "w_samota",
+      "w_skladatel",
+      "w_slavnost",
+      "w_carka",
+      "w_otaznik",
+      "w_vykricnik",
+      "w_hacek",
+      "w_krouzek",
+      "w_delka",
+      "w_zemrit",
+      "w_ziskat",
+      "w_skladat",
+      "w_tocit"
+    ]
+  },
+  {
+    "id": "g86",
+    "number": 86,
+    "titleCz": "ZVYK JE ŽELEZNÁ KOŠILE",
+    "titleZh": "習慣是鐵做的襯衫：zvyknout si na…",
+    "source": "L9p2",
+    "bodyHtml": "<table><thead><tr><th>句型</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\"><span class=\"hl\">zvyknout si na + 4 格</span></td><td class=\"zh\">習慣某事（Zvykl/a jsem si na…）</td></tr><tr><td class=\"cz-i\">mít ve zvyku + 原形 = být zvyklý/á + 原形</td><td class=\"zh\">有…的習慣</td></tr><tr><td class=\"cz-i\">Co máš ve zvyku? / Na co jsi zvyklý/á?</td><td class=\"zh\">你有什麼習慣？</td></tr></tbody></table><table><thead><tr><th>習慣</th><th>中文</th><th>習慣</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">vstávat pozdě</td><td class=\"zh\">晚起</td><td class=\"cz-i\">chodit pozdě</td><td class=\"zh\">遲到</td></tr><tr><td class=\"cz-i\">pít příliš moc piva</td><td class=\"zh\">喝太多啤酒</td><td class=\"cz-i\">spát dlouho</td><td class=\"zh\">睡很久</td></tr><tr><td class=\"cz-i\">dělat nepořádek</td><td class=\"zh\">弄得亂七八糟</td><td class=\"cz-i\">nic nedělat</td><td class=\"zh\">什麼都不做</td></tr><tr><td class=\"cz-i\">jezdit rychle</td><td class=\"zh\">開快車</td><td class=\"cz-i\">hodně jíst</td><td class=\"zh\">吃很多</td></tr><tr><td class=\"cz-i\">moc mluvit</td><td class=\"zh\">話很多</td><td class=\"cz-i\">hodně kouřit</td><td class=\"zh\">抽很多菸</td></tr><tr><td class=\"cz-i\">číst v posteli</td><td class=\"zh\">在床上看書</td><td class=\"cz-i\">studovat v noci</td><td class=\"zh\">晚上讀書</td></tr><tr><td class=\"cz-i\">cvičit ráno</td><td class=\"zh\">早上運動</td><td class=\"cz-i\">zpívat v koupelně</td><td class=\"zh\">在浴室唱歌</td></tr><tr><td class=\"cz-i\">hodně se smát</td><td class=\"zh\">很愛笑</td><td class=\"cz-i\">hlasitě poslouchat hudbu</td><td class=\"zh\">大聲聽音樂</td></tr><tr><td class=\"cz-i\">neposlouchat, když někdo na mě mluví</td><td class=\"zh\">別人說話時不聽</td><td class=\"cz-i\">dívat se pořád na televizi</td><td class=\"zh\">一直看電視</td></tr></tbody></table><table><thead><tr><th>Nemůžu si zvyknout na…</th><th>protože…</th></tr></thead><tbody><tr><td class=\"cz-i\">pivo</td><td class=\"cz-i\">je hořké. 很苦</td></tr><tr><td class=\"cz-i\">knedlíky</td><td class=\"cz-i\">jsou bez chuti. 沒味道</td></tr><tr><td class=\"cz-i\">češtinu</td><td class=\"cz-i\">má moc konsonantů. 子音太多</td></tr><tr><td class=\"cz-i\">metro / české pošty</td><td class=\"cz-i\">je tam moc lidí – je tlačenice / fronta. 很擠／要排隊</td></tr><tr><td class=\"cz-i\">české jídlo</td><td class=\"cz-i\">je tučné. 很油</td></tr><tr><td class=\"cz-i\">české prodavačky</td><td class=\"cz-i\">neumí cizí jazyky a neusmívají se. 不會外語也不笑</td></tr></tbody></table><p class=\"zh\"><span class=\"cz-i\">To nevadí! To chce čas! Člověk si nakonec zvykne na všechno!</span> 沒關係！需要時間！人終究什麼都會習慣的！（<span class=\"cz-i\">Všechno chce svůj čas.</span> 一切都需要時間。）</p><p class=\"zh\">課文（有音檔）<span class=\"cz-i\">Proč si nemůžeš zvyknout na život na koleji? Co se ti nelíbí? = Co ti vadí?</span></p><table><thead><tr><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">Protože jsou pokoje příliš malé, nemám dost místa na věci a v pokoji je nepořádek.</td><td class=\"zh\">因為房間太小，我放東西的空間不夠，房間很亂。</td></tr><tr><td class=\"cz-i\">Protože je tam málo místa, nemůžu pozvat na návštěvu hodně lidí.</td><td class=\"zh\">因為那裡空間太少，我不能請很多人來玩。</td></tr><tr><td class=\"cz-i\">Protože výtah často nejezdí / nefunguje, musím chodit do schodů pěšky a bolí mě nohy.</td><td class=\"zh\">因為電梯常常壞掉，我得走樓梯，腳很痛。</td></tr><tr><td class=\"cz-i\">Protože je tam příliš moc studentů a příliš málo koupelen, je tam vždy fronta.</td><td class=\"zh\">因為學生太多、浴室太少，總是要排隊。</td></tr><tr><td class=\"cz-i\">Protože studenti často dělají v noci mejdany, nemůžu spát a potom jsem unavený/á.</td><td class=\"zh\">因為學生常在晚上開派對，我睡不著，然後就很累。</td></tr><tr><td class=\"cz-i\">Protože nikdy není ticho a pořád je hluk, já se nemůžu soustředit na práci.</td><td class=\"zh\">因為從來不安靜、一直很吵，我沒辦法專心工作。</td></tr><tr><td class=\"cz-i\">Protože tam není trouba, nemůžu dělat dorty a mám na ně chuť!</td><td class=\"zh\">因為沒有烤箱，我不能做蛋糕，可是我很想吃！</td></tr><tr><td class=\"cz-i\">Protože pořád někdo přichází a odchází…, já jsem jako na nádraží a nemám žádné soukromí.</td><td class=\"zh\">因為一直有人進進出出…我像在火車站，完全沒有隱私。</td></tr><tr><td class=\"cz-i\">Proto si nemůžu na kolej zvyknout a ani si nechci zvykat! Budu hledat byt!</td><td class=\"zh\">所以我沒辦法習慣宿舍，也不想習慣！我要找公寓！</td></tr><tr><td class=\"cz-i\">To je extrémní názor! Koleje jsou romantické! Můžeš tam potkat nové lidi…</td><td class=\"zh\">這太極端了！宿舍很浪漫！你可以在那裡認識新朋友…</td></tr></tbody></table><p class=\"zh\">課堂補充：<span class=\"cz-i\">Kdo hledá, ten najde.</span> 有志者事竟成・<span class=\"cz-i\">Nic není věčné.</span> 沒有什麼是永恆的・<span class=\"cz-i\">Čin mluví sám za tebe.</span> 行動說明一切・<span class=\"cz-i\">mluvit do větru</span> 白費口舌。</p>",
+    "categories": [
+      "situation",
+      "verb-type"
+    ],
+    "relatedWordIds": [
+      "w_fronta",
+      "w_hluk",
+      "w_neporadek",
+      "w_soukromi",
+      "w_ticho",
+      "w_tlacenice",
+      "w_zvyk",
+      "w_zvykly",
+      "w_hlasite",
+      "w_soustredit_se",
+      "w_zvykat_si",
+      "w_zvyk_je_zelezna_kosile",
+      "w_to_nevadi_to_chce_cas",
+      "w_mit_ve_zvyku"
+    ]
+  },
+  {
+    "id": "g87",
+    "number": 87,
+    "titleCz": "JE TO TEN SPRÁVNÝ BYT…?",
+    "titleZh": "課文：這是對的公寓嗎？（房間與家具）",
+    "source": "L9p2",
+    "bodyHtml": "<table><thead><tr><th>房間</th><th>中文</th><th>家具・設備</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">předsíň</td><td class=\"zh\">玄關</td><td class=\"cz-i\">lednice, lednička</td><td class=\"zh\">冰箱</td></tr><tr><td class=\"cz-i\">kuchyň</td><td class=\"zh\">廚房</td><td class=\"cz-i\">sporák</td><td class=\"zh\">爐子</td></tr><tr><td class=\"cz-i\">jídelna</td><td class=\"zh\">餐廳</td><td class=\"cz-i\">trouba</td><td class=\"zh\">烤箱</td></tr><tr><td class=\"cz-i\">obývací pokoj / obývák</td><td class=\"zh\">客廳</td><td class=\"cz-i\">myčka</td><td class=\"zh\">洗碗機</td></tr><tr><td class=\"cz-i\">ložnice</td><td class=\"zh\">臥室</td><td class=\"cz-i\">pračka</td><td class=\"zh\">洗衣機</td></tr><tr><td class=\"cz-i\">dětský pokoj</td><td class=\"zh\">兒童房</td><td class=\"cz-i\">vana</td><td class=\"zh\">浴缸</td></tr><tr><td class=\"cz-i\">pracovna</td><td class=\"zh\">書房、工作室</td><td class=\"cz-i\">postel・židle・křeslo・stůl</td><td class=\"zh\">床・椅子・扶手椅・桌子</td></tr><tr><td class=\"cz-i\">koupelna</td><td class=\"zh\">浴室</td><td class=\"cz-i\">polštář</td><td class=\"zh\">枕頭、靠墊</td></tr><tr><td class=\"cz-i\">místnost</td><td class=\"zh\">房間（泛指）</td><td class=\"cz-i\">nábytek</td><td class=\"zh\">家具（集合名詞）</td></tr></tbody></table><table><thead><tr><th>人物</th><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Juane, Juane, máme novou dobrou nabídku! Na byt! Je docela velký a není moc drahý.</td><td class=\"zh\">Juan！我們有個好物件！一間公寓！蠻大又不太貴。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Kolik stojí, jak je velký?</td><td class=\"zh\">多少錢？多大？</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Je jen za 10 000 korun měsíčně. Bez plynu a elektřiny.</td><td class=\"zh\">每月只要一萬克朗，不含瓦斯和電。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Cože? To není málo. Budeme mít na první měsíc, a co potom?</td><td class=\"zh\">什麼？這可不少。第一個月付得出來，之後呢？</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">4+1. … čtyři pokoje a kuchyň, nebo čtyřpokojový byt.</td><td class=\"zh\">4+1，就是四個房間加廚房，或說四房公寓。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Prosím tě, na co potřebujeme čtyři pokoje? Chtěli jsme dva, to stačí…</td><td class=\"zh\">拜託，我們要四個房間幹嘛？我們想要兩間，就夠了…</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Za prvé není drahý. Za druhé, víš, že mám ráda velké byty…</td><td class=\"zh\">第一，它不貴。第二，你知道我喜歡大公寓…</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Panebože!</td><td class=\"zh\">天啊！</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Je tam dětský pokoj, děti nemáme, tak tam budeme mít pracovnu, tj. studovnu…</td><td class=\"zh\">有兒童房，我們沒小孩，所以那就當書房…</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">…sice jen malá kuchyň, ale hlavně: je tam lednička, sporák a trouba, budu moct nejen vařit, ale také péct maso a dorty…</td><td class=\"zh\">…廚房雖然小，但重點是有冰箱、爐子和烤箱，我不只能煮飯，還能烤肉、烤蛋糕…</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Je to opravdu ideální byt pro dva lidi! A je aspoň zařízený? Je tam nábytek?</td><td class=\"zh\">真是兩個人的理想公寓！至少有附家具嗎？</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Samozřejmě že není. Za málo peněz málo muziky! Pojedeme do Ikey…</td><td class=\"zh\">當然沒有。一分錢一分貨！我們去 IKEA…</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Ježíšmarjá, Hanno, my nic nemáme! Ty jsi nějak moc náročná…</td><td class=\"zh\">天哪，Hanna，我們什麼都沒有！你也太難搞了…</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Ale vůbec ne! Nic zvláštního. Dvě postele, jeden stůl, několik židlí, polštáře místo křesel…</td><td class=\"zh\">才不呢！沒什麼特別的。兩張床、一張桌子、幾張椅子、用靠墊代替扶手椅…</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Je trochu daleko od centra… Ale spojení do centra je dobré a rychlé.</td><td class=\"zh\">離市中心有點遠…不過到市中心的交通又好又快。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Kdy se stěhujeme? – Hanna: Hned!!!!</td><td class=\"zh\">我們什麼時候搬？——馬上！</td></tr></tbody></table><table><thead><tr><th>片語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">za prvé / za druhé</td><td class=\"zh\">第一／第二</td></tr><tr><td class=\"cz-i\">Podívej!</td><td class=\"zh\">你看！</td></tr><tr><td class=\"cz-i\">tj. (to jest)</td><td class=\"zh\">也就是</td></tr><tr><td class=\"cz-i\">sice…, ale…</td><td class=\"zh\">雖然…但是…</td></tr><tr><td class=\"cz-i\">Za málo peněz málo muziky.</td><td class=\"zh\">一分錢一分貨</td></tr><tr><td class=\"cz-i\">zvlášť × dohromady (platíme)</td><td class=\"zh\">分開付 × 一起付</td></tr><tr><td class=\"cz-i\">zvláštní = divný</td><td class=\"zh\">奇怪的：To je zvláštní! 好奇怪！</td></tr><tr><td class=\"cz-i\">zvláštní = speciální</td><td class=\"zh\">特別的：Nic zvláštního! 沒什麼特別的</td></tr><tr><td class=\"cz-i\">náročný</td><td class=\"zh\">要求高的、難搞的（náročná práce / zkouška 吃力的工作／很難的考試）</td></tr></tbody></table><p class=\"zh\">判斷對錯：<span class=\"cz-i\">Ano, je to tak. Je to pravda.</span> × <span class=\"cz-i\">Ne, není to tak. Je to jinak.</span>・不知道時：<span class=\"cz-i\">To těžko říct. / V textu to není uvedeno.</span> 文中沒提到。</p>",
+    "categories": [
+      "situation"
+    ],
+    "relatedWordIds": [
+      "w_elektrina",
+      "w_jidelna",
+      "w_koupelna",
+      "w_kuchyn",
+      "w_lednicka",
+      "w_loznice",
+      "w_mycka",
+      "w_obyvak",
+      "w_planek",
+      "w_plyn",
+      "w_polstar",
+      "w_pracovna",
+      "w_pracka",
+      "w_predsin",
+      "w_spojeni",
+      "w_sporak",
+      "w_trouba",
+      "w_vana",
+      "w_detsky",
+      "w_narocny",
+      "w_obyvaci",
+      "w_zarizeny",
+      "w_zvlastni",
+      "w_coze",
+      "w_jezismarja",
+      "w_stehovat_se",
+      "w_ustredni_topeni",
+      "w_paneboze",
+      "w_za_malo_penez_malo_muziky",
+      "w_za_prve_za_druhe"
+    ]
+  },
+  {
+    "id": "g88",
+    "number": 88,
+    "titleCz": "Ty naše holky, to je hrůza!",
+    "titleZh": "課文：我們家那兩個女生，真受不了！",
+    "source": "L9p2",
+    "bodyHtml": "<table><thead><tr><th>人物</th><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Honzo, potřebuju pomoc!</td><td class=\"zh\">Honza，我需要幫忙！</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Já taky!</td><td class=\"zh\">我也是！</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Ty taky? Co se stalo?</td><td class=\"zh\">你也是？發生什麼事？</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Nevíš náhodou, proč Hana nebyla u vás na oslavě?</td><td class=\"zh\">你知道為什麼 Hana 沒去你們的派對嗎？</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">To opravdu nevím. Ale to je jedno. Nebyla a co! Není to nic vážného. Ale já mám problém.</td><td class=\"zh\">我真的不知道。不過無所謂。她沒去又怎樣！沒什麼大不了。可是我有麻煩了。</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Není to jedno. Ona je taková divná. Jeden den mě má ráda, druhý den ne, asi si dělá ze mě legraci.</td><td class=\"zh\">這可不是無所謂。她很奇怪，一天喜歡我，隔天又不喜歡，大概在耍我。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Ne, ne, ne! Hanna si ze mě dělá legraci.</td><td class=\"zh\">不不不！是 Hanna 在耍我。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Proč se směješ? To není nic směšného! Je náročná, nestačí jí dva pokoje, chce čtyřpokojový byt, já jsem jen student… Chudý student ze Španělska!</td><td class=\"zh\">你笑什麼？一點都不好笑！她很難搞，兩個房間不夠，要四房公寓，我只是個學生…來自西班牙的窮學生！</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Tvoje situace není tak vážná. Ty aspoň víš, co ona chce. Já nevím nic!</td><td class=\"zh\">你的情況沒那麼糟，你至少知道她要什麼。我什麼都不知道！</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Já nejsem bohatý, dnes je dvacátého a já už jsem bez peněz… Ona je úplně mimo!</td><td class=\"zh\">我不有錢，今天才二十號我就沒錢了…她完全狀況外！</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Juane, víš co? Už toho mám dost! Jdeme do hospody na pivo, pak se podíváme na hokej…</td><td class=\"zh\">Juan，你知道嗎？我受夠了！我們去酒館喝啤酒，然後看冰球…</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Dobrý nápad. Jdeme! Kašleme na ty holky!</td><td class=\"zh\">好主意。走吧！管她們的！</td></tr></tbody></table><table><thead><tr><th>片語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">To je jedno.</td><td class=\"zh\">無所謂。</td></tr><tr><td class=\"cz-i\">Nebyla a co!</td><td class=\"zh\">她沒來又怎樣！</td></tr><tr><td class=\"cz-i\">dělat si legraci z + 2 格</td><td class=\"zh\">開某人玩笑、耍某人</td></tr><tr><td class=\"cz-i\">smát se</td><td class=\"zh\">笑（Proč se směješ?）</td></tr><tr><td class=\"cz-i\">To není nic směšného!</td><td class=\"zh\">這一點都不好笑！</td></tr><tr><td class=\"cz-i\">být úplně mimo</td><td class=\"zh\">完全狀況外</td></tr><tr><td class=\"cz-i\">Už toho mám dost!</td><td class=\"zh\">我受夠了！</td></tr><tr><td class=\"cz-i\">kašlat na něco / někoho</td><td class=\"zh\">（口語）不管、不在乎</td></tr><tr><td class=\"cz-i\">Klobouk dolů!</td><td class=\"zh\">佩服！（脫帽致敬）</td></tr><tr><td class=\"cz-i\">Ať žije…!</td><td class=\"zh\">…萬歲！</td></tr></tbody></table>",
+    "categories": [
+      "situation"
+    ],
+    "relatedWordIds": [
+      "w_to_je_jedno",
+      "w_hruza",
+      "w_divny",
+      "w_chudy",
+      "w_smesny",
+      "w_vazny",
+      "w_aspon",
+      "w_smat_se",
+      "w_kaslat",
+      "w_byt_mimo",
+      "w_at_zije",
+      "w_klobouk_dolu",
+      "w_mam_toho_dost",
+      "w_delat_si_legraci_z"
+    ]
+  },
+  {
+    "id": "g89",
+    "number": 89,
+    "titleCz": "Jak vyjádřit kvantitu",
+    "titleZh": "怎麼表達數量：moc, hodně, mnoho, dost, příliš, málo, trochu, spousta, několik, velmi",
+    "source": "L9p2",
+    "bodyHtml": "<table><thead><tr><th></th><th>MOC</th><th>HODNĚ</th><th>MNOHO</th><th>DOST</th><th>PŘÍLIŠ</th></tr></thead><tbody><tr><td class=\"zh\">名詞（不可數）čas, pivo</td><td class=\"cz-i\">času, piva</td><td class=\"cz-i\">času, piva</td><td class=\"cz-i\">času, piva</td><td class=\"cz-i\">času, piva</td><td class=\"cz-i\">—</td></tr><tr><td class=\"zh\">名詞（可數）lidé, problémy</td><td class=\"cz-i\">lidí, problémů</td><td class=\"cz-i\">lidí, problémů</td><td class=\"cz-i\">lidí, problémů</td><td class=\"cz-i\">lidí, problémů</td><td class=\"cz-i\">—</td></tr><tr><td class=\"zh\">動詞 mluvit, pracovat</td><td class=\"cz-i\">✓</td><td class=\"cz-i\">✓</td><td class=\"cz-i\">✓</td><td class=\"cz-i\">✓</td><td class=\"cz-i\">✓</td></tr><tr><td class=\"zh\">形容詞 velký, malý</td><td class=\"cz-i\">✓</td><td class=\"cz-i\">✓</td><td class=\"cz-i\">—</td><td class=\"cz-i\">✓</td><td class=\"cz-i\">✓</td></tr><tr><td class=\"zh\">副詞 dobře, špatně</td><td class=\"cz-i\">✓</td><td class=\"cz-i\">✓</td><td class=\"cz-i\">—</td><td class=\"cz-i\">✓</td><td class=\"cz-i\">✓</td></tr></tbody></table><table><thead><tr><th></th><th>MÁLO</th><th>TROCHU（a little bit）</th></tr></thead><tbody><tr><td class=\"zh\">不可數名詞 práce, pivo → 單數第 2 格</td><td class=\"cz-i\">práce, piva</td><td class=\"cz-i\">práce, piva</td></tr><tr><td class=\"zh\">可數名詞 banány, lidé → 複數第 2 格</td><td class=\"cz-i\">banánů, lidí</td><td class=\"cz-i\">—</td></tr><tr><td class=\"zh\">動詞 spát, studovat</td><td class=\"cz-i\">✓</td><td class=\"cz-i\">✓</td></tr></tbody></table><table><thead><tr><th></th><th>SPOUSTA 一大堆</th><th>NĚKOLIK 幾個</th><th>VELMI 非常</th></tr></thead><tbody><tr><td class=\"zh\">不可數 čas, práce</td><td class=\"cz-i\">času, práce</td><td class=\"cz-i\">—</td><td class=\"cz-i\">—</td></tr><tr><td class=\"zh\">可數 přátelé, peníze, piva（杯）</td><td class=\"cz-i\">přátel, peněz</td><td class=\"cz-i\">přátel, piv</td><td class=\"cz-i\">—</td></tr><tr><td class=\"zh\">動詞 mluvit, pracovat</td><td class=\"cz-i\">—</td><td class=\"cz-i\">—</td><td class=\"cz-i\">—</td></tr><tr><td class=\"zh\">形容詞 dobrý, špatný</td><td class=\"cz-i\">—</td><td class=\"cz-i\">—</td><td class=\"cz-i\">✓</td></tr><tr><td class=\"zh\">副詞 mnoho, málo</td><td class=\"cz-i\">—</td><td class=\"cz-i\">—</td><td class=\"cz-i\">✓</td></tr></tbody></table><p class=\"callout zh\"><span class=\"hl\">VELMI 只修飾形容詞和副詞</span>，不能接名詞或動詞；<span class=\"cz-i\">MNOHO</span> 不修飾形容詞、副詞；<span class=\"cz-i\">TROCHU</span> 只接不可數名詞；<span class=\"cz-i\">PŘÍLIŠ</span> 不直接接名詞（要說 příliš moc / příliš málo）。<br>例：<span class=\"cz-i\">Mám spoustu času.</span>・<span class=\"cz-i\">Je velmi dobrý.</span>・<span class=\"cz-i\">Pracuje příliš.</span>・<span class=\"cz-i\">Spím málo.</span></p>",
+    "categories": [
+      "case-2",
+      "syntax"
+    ],
+    "relatedWordIds": [
+      "w_trochu",
+      "w_prilis",
+      "w_spousta"
+    ]
   }
 ]
