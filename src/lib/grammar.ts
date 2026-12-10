@@ -11,6 +11,7 @@ export const CATEGORY_LABELS: { id: GrammarCategory; zh: string }[] = [
   { id: "case-2", zh: "第 2 格（屬格）" },
   { id: "case-4", zh: "第 4 格（賓格）" },
   { id: "case-6", zh: "第 6 格（位格）" },
+  { id: "case-7", zh: "第 7 格（工具格）" },
   { id: "adjective", zh: "形容詞與副詞" },
   { id: "pronoun", zh: "代名詞與所有格" },
   { id: "verb-type", zh: "動詞特殊用法" },

@@ -374,6 +374,7 @@ const CATEGORY_MAP: Record<GrammarCategory, number[]> = {
   "case-2": [3, 20, 27],
   "case-4": [13, 15, 23, 51, 54, 55],
   "case-6": [39, 41],
+  "case-7": [],
   adjective: [6, 17, 18, 29],
   pronoun: [8, 51, 54, 57],
   "verb-type": [14, 19, 36, 43, 46, 47],

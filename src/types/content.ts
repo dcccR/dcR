@@ -112,7 +112,7 @@ export interface Unit {
 }
 
 export type GrammarCategory =
-  | "pronunciation" | "person-tense" | "case-1" | "case-2" | "case-4" | "case-6"
+  | "pronunciation" | "person-tense" | "case-1" | "case-2" | "case-4" | "case-6" | "case-7"
   | "adjective" | "pronoun" | "verb-type" | "motion-verbs" | "frequency-time"
   | "number-date" | "preposition" | "syntax" | "situation";
 

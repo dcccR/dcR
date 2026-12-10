@@ -3243,5 +3243,343 @@
       "w_prilis",
       "w_spousta"
     ]
+  },
+  {
+    "id": "g90",
+    "number": 90,
+    "titleCz": "KDE BYLI NAKONEC JUAN A HANNA?",
+    "titleZh": "課文：Juan 和 Hanna 最後去了哪裡？（旅行計畫）",
+    "source": "L10p1",
+    "bodyHtml": "<p class=\"zh\">第 10 課課文：週五下午 Juan 在 Celetná 街的咖啡館等 Hanna，討論長週末去哪旅行。這段話大量用到<span class=\"hl\">第 6 格</span>（na penězích, v něm, na jaře）和接第 6 格的動詞（záviset na, záležet na, toužit po, stýskat se po）。</p><table><thead><tr><th>人物</th><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"zh\"></td><td class=\"cz-i\">Je pátek odpoledne a Juan po škole čeká na Hannu v kavárně v Celetné ulici. Přemýšlí o příštím víkendu. Bude dlouhý, protože další pondělí je svátek.</td><td class=\"zh\">週五下午，Juan 放學後在 Celetná 街的咖啡館等 Hanna。他在想下個週末的事，會是個長週末，因為接下來的週一是假日。</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">Juan při čaji začíná mluvit o tom, co ho napadlo.</td><td class=\"zh\">Juan 邊喝茶邊說起他想到的點子。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Už jsi myslela na příští víkend? Chtěl bych s tebou jet na nějaký velký výlet! Co si o tom myslíš?</td><td class=\"zh\">你想過下週末了嗎？我想跟你去一趟大旅行！你覺得呢？</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">To je perfektní nápad! Ale napřed musíme nakoupit jídlo, před mejdanem byla lednice plná a teď je úplně prázdná… A já mám hrozný hlad.</td><td class=\"zh\">好主意！可是我們得先買吃的，派對前冰箱是滿的，現在全空了…而且我餓死了。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Už je pozdě. Najíme se v nějaké restauraci cestou domů.</td><td class=\"zh\">已經很晚了。我們回家路上找家餐廳吃吧。</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Další skvělý nápad! A kam pojedeme? A čím?</td><td class=\"zh\">又一個好主意！那我們去哪？搭什麼？</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">To závisí na penězích, na počasí a na tobě!</td><td class=\"zh\">那要看錢、天氣，還有你！</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Toužím po slunci a po teplu. Chci jet na jih! A ty?</td><td class=\"zh\">我渴望陽光和溫暖。我想去南方！你呢？</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">V zimě já nemůžu na sever, je mi zima. Mně se stýská po moři, chci se v něm koupat, ležet na pláži a opalovat se, ale teď na jaře chci na sever!</td><td class=\"zh\">冬天我不能去北方，我會冷。我想念大海，想在海裡游泳、躺在沙灘上曬太陽，不過現在是春天，我想去北方！</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Samozřejmě! Jestli řeknu, že chci na východ, tak ty řekneš, že chceš na západ!</td><td class=\"zh\">當然！如果我說想去東邊，你就會說想去西邊！</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">To není pravda! Záleží mi na tvé radosti a spokojenosti! … Podívám se na nabídku levných letenek na internetu a potom se na něčem domluvíme, ano?</td><td class=\"zh\">才不是！我在乎你開不開心、滿不滿意！…我上網看看便宜機票，然後我們再商量，好嗎？</td></tr><tr><td class=\"zh\">Hanna</td><td class=\"cz-i\">Dobře, takže pojedeme letadlem?</td><td class=\"zh\">好，所以我們搭飛機？</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Určitě poletíme! Autobusem nebo vlakem můžeme cestovat po České republice.</td><td class=\"zh\">一定搭飛機！搭巴士或火車可以在捷克境內玩。</td></tr></tbody></table><table><thead><tr><th>時間前置詞</th><th>地點前置詞</th></tr></thead><tbody><tr><td class=\"cz-i\">na jaře</td><td class=\"cz-i\">na ulici</td></tr><tr><td class=\"cz-i\">v zimě</td><td class=\"cz-i\">v Celetné ulici</td></tr><tr><td class=\"cz-i\">po škole</td><td class=\"cz-i\">po České republice</td></tr></tbody></table><table><thead><tr><th>片語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">mám nápad → napadlo mě</td><td class=\"zh\">我有個點子 → 我想到</td></tr><tr><td class=\"cz-i\">cestou domů</td><td class=\"zh\">回家路上</td></tr><tr><td class=\"cz-i\">let / odlet / přílet</td><td class=\"zh\">飛行／起飛／抵達</td></tr><tr><td class=\"cz-i\">letět → letím = jedu letadlem → poletím = pojedu letadlem</td><td class=\"zh\">搭飛機（現在／未來）</td></tr><tr><td class=\"cz-i\">letadlo, letiště, letenka, letec, letuška</td><td class=\"zh\">飛機、機場、機票、飛行員、空服員</td></tr><tr><td class=\"cz-i\">příští × další</td><td class=\"zh\">příští týden, zastávka（下一個）× další týden, nápad, pivo（再一個）</td></tr></tbody></table>",
+    "categories": [
+      "situation",
+      "case-6"
+    ],
+    "relatedWordIds": [
+      "w_napad",
+      "w_svatek",
+      "w_letet",
+      "w_plaz",
+      "w_radost",
+      "w_spokojenost",
+      "w_letenka",
+      "w_letuska",
+      "w_dlouhy",
+      "w_plny",
+      "w_skvely",
+      "w_napred",
+      "w_koupat_se",
+      "w_lezet",
+      "w_opalovat_se",
+      "w_premyslet",
+      "w_cestou_domu"
+    ]
+  },
+  {
+    "id": "g91",
+    "number": 91,
+    "titleCz": "Lokál singuláru – podstatná jména",
+    "titleZh": "第 6 格單數：名詞（KDO – O KOM? CO – O ČEM?）",
+    "source": "L10p1",
+    "bodyHtml": "<table><thead><tr><th>類別</th><th>第 1 格</th><th>第 6 格</th><th>字尾</th></tr></thead><tbody><tr><td class=\"zh\">Mi. 硬（無生命）</td><td class=\"cz-i\">hrad, stůl</td><td class=\"cz-i\">na hradě, na stole</td><td class=\"zh\">+ -e / -ě</td></tr><tr><td class=\"zh\">F -a</td><td class=\"cz-i\">škola</td><td class=\"cz-i\">ve škole</td><td class=\"zh\">-a → -e / -ě</td></tr><tr><td class=\"zh\">N -o</td><td class=\"cz-i\">město</td><td class=\"cz-i\">ve městě</td><td class=\"zh\">-o → -e / -ě</td></tr></tbody></table><table><thead><tr><th>-ě 出現在</th><th>例</th></tr></thead><tbody><tr><td class=\"zh\">d, t, n</td><td class=\"cz-i\">na hradě, ve třídě, na západě・na koncertě, na fakultě, ve městě・v Berlíně, na okně, v kině</td></tr><tr><td class=\"zh\">b, p, m, v</td><td class=\"cz-i\">na chodbě・na mapě・v domě・v kávě, na ostrově</td></tr></tbody></table><table><thead><tr><th>子音交替</th><th>例</th></tr></thead><tbody><tr><td class=\"zh\">r → ř（-ře）</td><td class=\"cz-i\">na katedře, v klášteře, na jaře, v patře</td></tr><tr><td class=\"zh\">k → c（-ce）</td><td class=\"cz-i\">v tašce, v bance, v roce, v jazyce</td></tr><tr><td class=\"zh\">h, g → z（-ze）</td><td class=\"cz-i\">v Praze, v mlze, v Rize</td></tr><tr><td class=\"zh\">ch → š（-še）</td><td class=\"cz-i\">ve sprše, v břiše</td></tr></tbody></table><p class=\"zh\"><span class=\"hl\">Mi. 與 N 很多字用 -u</span>：</p><table><thead><tr><th>結尾</th><th>第 1 格</th><th>第 6 格</th></tr></thead><tbody><tr><td class=\"zh\">-k</td><td class=\"cz-i\">vlak, park, jazyk</td><td class=\"cz-i\">ve vlaku, v parku, o jazyku</td></tr><tr><td class=\"zh\">-r</td><td class=\"cz-i\">sever</td><td class=\"cz-i\">na severu</td></tr><tr><td class=\"zh\">-h, -ch</td><td class=\"cz-i\">jih, roh</td><td class=\"cz-i\">na jihu, na rohu</td></tr><tr><td class=\"zh\">-v</td><td class=\"cz-i\">stav, ústav</td><td class=\"cz-i\">ve stavu, v ústavu</td></tr><tr><td class=\"zh\">外來字</td><td class=\"cz-i\">kontakt, film, hotel, bar, internet, Madrid, Brusel</td><td class=\"cz-i\">v kontaktu, ve filmu, v hotelu, v baru, na internetu, v Madridu, v Bruselu</td></tr><tr><td class=\"zh\">月份</td><td class=\"cz-i\">leden, únor</td><td class=\"cz-i\">v lednu, v únoru</td></tr><tr><td class=\"zh\">N -ko, -cho, -go, -vo</td><td class=\"cz-i\">Německo, sucho, Kongo, ministerstvo</td><td class=\"cz-i\">v Německu, v suchu, v Kongu, na ministerstvu</td></tr><tr><td class=\"zh\">N -um</td><td class=\"cz-i\">centrum, muzeum</td><td class=\"cz-i\">v centru, v muzeu（去掉 -um）</td></tr><tr><td class=\"zh\">N 外來字</td><td class=\"cz-i\">metro</td><td class=\"cz-i\">v metru</td></tr></tbody></table><table><thead><tr><th>軟變化 → -i</th><th>第 1 格</th><th>第 6 格</th></tr></thead><tbody><tr><td class=\"zh\">Mi., Ma.</td><td class=\"cz-i\">pokoj, muž, učitel</td><td class=\"cz-i\">v pokoji, o muži, o učiteli</td></tr><tr><td class=\"zh\">F</td><td class=\"cz-i\">restaurace, kolej, věž</td><td class=\"cz-i\">v restauraci, na koleji, na věži</td></tr><tr><td class=\"zh\">N</td><td class=\"cz-i\">letiště</td><td class=\"cz-i\">na letišti</td></tr><tr><td class=\"zh\">N -í</td><td class=\"cz-i\">nádraží</td><td class=\"cz-i\">na nádraží（不變）</td></tr></tbody></table><table><thead><tr><th>人（Ma.）</th><th>第 1 格</th><th>第 6 格</th></tr></thead><tbody><tr><td class=\"zh\">-ovi</td><td class=\"cz-i\">kamarád, Pavel, Tomáš</td><td class=\"cz-i\">o kamarádovi, o Pavlovi, o Tomášovi</td></tr><tr><td class=\"zh\">名＋姓／頭銜</td><td class=\"cz-i\">pan prezident</td><td class=\"cz-i\">o panu prezidentovi（前面 -u，最後 -ovi）</td></tr></tbody></table><p class=\"callout zh\">▲ <span class=\"cz-i\">stůl, dům</span>：-ů- → -o- → <span class=\"cz-i\">na stole, v domě</span>・<span class=\"cz-i\">vítr</span>：-í- → -ě- → <span class=\"cz-i\">ve větru</span>・<span class=\"cz-i\">Pavel, leden</span>：去 -e- → <span class=\"cz-i\">o Pavlovi, v lednu</span>・<span class=\"cz-i\">den</span> → <span class=\"cz-i\">ve dne</span>・<span class=\"cz-i\">rok</span> → <span class=\"cz-i\">v roce</span><br>第 6 格是 -ře / -ce / -ě 的陽性無生命字，第 2 格是 -a：<span class=\"cz-i\">do kláštera – v klášteře, učebnice jazyka – v jazyce, kolem ostrova – na ostrově, kolem světa – ve světě</span></p><p class=\"zh\">同類地名也會分成 -u 和 -ě：<span class=\"cz-i\">na internetu, v Madridu, v Íránu, v Bernu ve Švýcarsku</span> × <span class=\"cz-i\">na koncertě, v Bělehradě, v Londýně, v Brně na Moravě</span>。</p>",
+    "categories": [
+      "case-6"
+    ],
+    "relatedWordIds": [
+      "w_chodba",
+      "w_roh"
+    ]
+  },
+  {
+    "id": "g92",
+    "number": 92,
+    "titleCz": "Lokál singuláru – přídavná jména a zájmena",
+    "titleZh": "第 6 格單數：形容詞、指示詞、所有格",
+    "source": "L10p1",
+    "bodyHtml": "<table><thead><tr><th>性</th><th>第 1 格</th><th>第 6 格</th><th>字尾</th></tr></thead><tbody><tr><td class=\"zh\">M + N</td><td class=\"cz-i\">ten film, to pivo</td><td class=\"cz-i\">o tom dobrém filmu / pivu</td><td class=\"zh\">TOM, -ÉM</td></tr><tr><td class=\"zh\">M + N 軟</td><td class=\"cz-i\">cizí</td><td class=\"cz-i\">cizím</td><td class=\"zh\">-ÍM</td></tr><tr><td class=\"zh\">F</td><td class=\"cz-i\">ta hudba, dobrá</td><td class=\"cz-i\">o té dobré hudbě</td><td class=\"zh\">TÉ, -É</td></tr><tr><td class=\"zh\">F 軟</td><td class=\"cz-i\">cizí</td><td class=\"cz-i\">cizí</td><td class=\"zh\">-Í（不變）</td></tr></tbody></table><table><thead><tr><th>人稱</th><th>第 1 格（To je…）</th><th>第 6 格（Záleží mi na…）</th></tr></thead><tbody><tr><td class=\"zh\">já</td><td class=\"cz-i\">můj kluk・moje (má) sestra</td><td class=\"cz-i\">mém klukovi・mojí (mé) sestře</td></tr><tr><td class=\"zh\">ty</td><td class=\"cz-i\">tvůj přítel・tvoje (tvá) přítelkyně</td><td class=\"cz-i\">tvém příteli・tvojí (tvé) přítelkyni</td></tr><tr><td class=\"zh\">ona</td><td class=\"cz-i\">její štěstí・její kamarádka</td><td class=\"cz-i\">jejím štěstí・její kamarádce</td></tr><tr><td class=\"zh\">my</td><td class=\"cz-i\">náš učitel・naše učitelka</td><td class=\"cz-i\">našem učiteli・naší učitelce</td></tr><tr><td class=\"zh\">vy</td><td class=\"cz-i\">váš názor・vaše nálada</td><td class=\"cz-i\">vašem názoru・vaší náladě</td></tr></tbody></table><p class=\"callout zh\"><span class=\"cz-i\">můj, tvůj</span> 變化像 dobrý／jaký／který；<span class=\"cz-i\">má, tvá</span> 像 dobrá；<span class=\"cz-i\">náš, váš</span> 有自己的變化；<span class=\"cz-i\">její</span> 像 moderní（軟形容詞）；<span class=\"cz-i\">jeden</span> 像 ten。<br><span class=\"hl\">第 6 格只會出現在前置詞後面</span>（o, v, na, po, při）。</p>",
+    "categories": [
+      "case-6",
+      "adjective",
+      "pronoun"
+    ],
+    "relatedWordIds": []
+  },
+  {
+    "id": "g93",
+    "number": 93,
+    "titleCz": "Kdy používáme lokál?",
+    "titleZh": "什麼時候用第 6 格：o, v, na, po, při + 第 6 格動詞",
+    "source": "L10p1",
+    "bodyHtml": "<table><thead><tr><th>問題</th><th>前置詞</th><th>例句</th></tr></thead><tbody><tr><td class=\"zh\">談論、想</td><td class=\"cz-i\">O – about</td><td class=\"cz-i\">O kom mluvíte? Co si o tom myslíte? Přemýšlím o tom filmu.</td></tr><tr><td class=\"zh\">KDE?</td><td class=\"cz-i\">V – in</td><td class=\"cz-i\">ve stole, v ruce; v Praze</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">NA – on</td><td class=\"cz-i\">na stole, na ruce; na univerzitě</td></tr><tr><td class=\"zh\">KDY?</td><td class=\"cz-i\">PO – after</td><td class=\"cz-i\">Po obědě půjdu na procházku. → potom – after that!</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">V – in</td><td class=\"cz-i\">V létě jezdím k moři, v zimě na hory. Pracuje ve dne v noci.（沒日沒夜）</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">NA – in</td><td class=\"cz-i\">Na jaře budu chodit na tenis.</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">O – during, at</td><td class=\"cz-i\">O víkendu a o přestávce mám volno. Chodím spát o půlnoci.</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">PŘI – during</td><td class=\"cz-i\">Při práci si zpívá.（工作時唱歌）→ přitom – at the same time!</td></tr><tr><td class=\"zh\">KUDY?</td><td class=\"cz-i\">PO – across, around</td><td class=\"cz-i\">Cestuju po České republice a po Evropě. Turisti chodí po městě.</td></tr></tbody></table><table><thead><tr><th>動詞 + 第 6 格</th><th>中文</th><th>例句</th></tr></thead><tbody><tr><td class=\"cz-i\">domlouvat se / domluvit se na něčem</td><td class=\"zh\">約定、商量好</td><td class=\"cz-i\">Domluvili se na schůzce ve čtvrtek.</td></tr><tr><td class=\"cz-i\">pochybovat o někom/něčem</td><td class=\"zh\">懷疑</td><td class=\"cz-i\">Já o tom nepochybuju!</td></tr><tr><td class=\"cz-i\">přemýšlet o někom/něčem</td><td class=\"zh\">思考</td><td class=\"cz-i\">Přemýšlím o tom filmu.</td></tr><tr><td class=\"cz-i\"><span class=\"hl\">stýská se mi po</span> někom/něčem</td><td class=\"zh\">我想念…（3 格表示「誰」想念）</td><td class=\"cz-i\">Juanovi se stýská po moři.</td></tr><tr><td class=\"cz-i\">toužit po něčem/někom</td><td class=\"zh\">渴望</td><td class=\"cz-i\">Hanna touží po novém bytě.</td></tr><tr><td class=\"cz-i\">záležet na něčem/někom</td><td class=\"zh\">取決於</td><td class=\"cz-i\">Záleží jen na vás.</td></tr><tr><td class=\"cz-i\">záleží mi na tom</td><td class=\"zh\">我在乎</td><td class=\"cz-i\">Záleží mi na testu.・Na tom nezáleží! 無所謂！</td></tr><tr><td class=\"cz-i\">záviset na něčem/někom</td><td class=\"zh\">取決於、依賴</td><td class=\"cz-i\">Moje nálada závisí na počasí.・Je závislý/á na rodičích.</td></tr></tbody></table><p class=\"zh\">練習句：<span class=\"cz-i\">Můžeš kouřit o přestávce.</span>・<span class=\"cz-i\">Stockholm je na severu Evropy.</span>・<span class=\"cz-i\">Při nudném filmu spal.</span>・<span class=\"cz-i\">V březnu budou prázdniny.</span>・<span class=\"cz-i\">Taky toužíš po velkém bytě?</span>・<span class=\"cz-i\">A po čem / kom se stýská vám?</span></p>",
+    "categories": [
+      "case-6",
+      "preposition"
+    ],
+    "relatedWordIds": [
+      "w_po",
+      "w_zalezet",
+      "w_domlouvat_se",
+      "w_zavisly",
+      "w_v_ve",
+      "w_na",
+      "w_o",
+      "w_pri",
+      "w_premyslet",
+      "w_pochybovat",
+      "w_touzit",
+      "w_zaviset",
+      "w_styskat_se"
+    ]
+  },
+  {
+    "id": "g94",
+    "number": 94,
+    "titleCz": "Několik slov o předložkách: KAM? × KDE? × ODKUD?",
+    "titleZh": "KAM／KDE／ODKUD 前置詞總表；星期、月份、年",
+    "source": "L10p1",
+    "bodyHtml": "<table><thead><tr><th>KAM?（目的地）</th><th>KDE?（在哪）</th><th>ODKUD?（從哪）</th></tr></thead><tbody><tr><td class=\"cz-i\">DO + 2 格：do restaurace</td><td class=\"cz-i\">V + 6 格：v restauraci</td><td class=\"cz-i\">Z + 2 格：z restaurace</td></tr><tr><td class=\"cz-i\">NA + 4 格：na oběd, na fakultu, na přednášku</td><td class=\"cz-i\">NA + 6 格：na obědě, na fakultě, na přednášce</td><td class=\"cz-i\">Z + 2 格：z oběda, z fakulty, z přednášky</td></tr></tbody></table><table><thead><tr><th>šli / jeli do + 2 格</th><th>byli v + 6 格</th></tr></thead><tbody><tr><td class=\"cz-i\">do školy, do kavárny, do kina, do divadla</td><td class=\"cz-i\">ve škole, v kavárně, v kině, v divadle</td></tr><tr><td class=\"cz-i\">do Madridu, do Londýna, do Barcelony</td><td class=\"cz-i\">v Madridu, v Londýně, v Barceloně</td></tr><tr><td class=\"cz-i\">do Vídně, do Paříže, do Itálie, do Dánska</td><td class=\"cz-i\">ve Vídni, v Paříži, v Itálii, v Dánsku</td></tr></tbody></table><table><thead><tr><th>šli / jeli na + 4 格</th><th>byli na + 6 格</th></tr></thead><tbody><tr><td class=\"cz-i\">na koncert, na oběd, na kávu, na procházku</td><td class=\"cz-i\">na koncertě, na obědě, na kávě, na procházce</td></tr><tr><td class=\"cz-i\">na fakultu, na poštu, na kolej, na nádraží, na výlet</td><td class=\"cz-i\">na fakultě, na poště, na koleji, na nádraží, na výletě</td></tr><tr><td class=\"cz-i\">na sever, na jih, na východ, na západ Evropy</td><td class=\"cz-i\">na severu, na jihu, na východě, na západě Evropy</td></tr><tr><td class=\"cz-i\">na Island, na Ukrajinu, na Malorku, na Krétu</td><td class=\"cz-i\">na Islandu, na Ukrajině, na Malorce, na Krétě</td></tr><tr><td class=\"cz-i\">! domů</td><td class=\"cz-i\">! doma</td></tr></tbody></table><table><thead><tr><th>KDY?</th><th>例</th></tr></thead><tbody><tr><td class=\"zh\">V + 4 格（星期）</td><td class=\"cz-i\">v pondělí, v úterý, ve středu, ve čtvrtek, v pátek, v sobotu, v neděli</td></tr><tr><td class=\"zh\">V + 6 格（月份）</td><td class=\"cz-i\">v lednu, v únoru, v březnu, v dubnu, v květnu, v červnu, v červenci, v srpnu, v září, v říjnu, v listopadu, v prosinci</td></tr><tr><td class=\"zh\">V + 6 格（年）</td><td class=\"cz-i\">v roce 2004 (dva tisíce čtyři)・v lednu roku 2004</td></tr></tbody></table><p class=\"callout zh\">有方向（KAM?）→ 第 4 格（na）或第 2 格（do）；定點（KDE?）→ 第 6 格。<br><span class=\"cz-i\">Večer jsme šli do kina na Čokoládu.</span> → <span class=\"cz-i\">Večer jsme byli v kině na Čokoládě.</span>・<span class=\"cz-i\">Ve středu jsme šli na stadion na fotbal.</span> → <span class=\"cz-i\">Ve středu jsme byli na stadionu na fotbale.</span></p>",
+    "categories": [
+      "preposition",
+      "case-6",
+      "number-date"
+    ],
+    "relatedWordIds": [
+      "w_dovolena",
+      "w_v_ve",
+      "w_na"
+    ]
+  },
+  {
+    "id": "g95",
+    "number": 95,
+    "titleCz": "Osobní zájmena v lokálu",
+    "titleZh": "人稱代名詞第 6 格；myslet na × myslet si o",
+    "source": "L10p1",
+    "bodyHtml": "<table><thead><tr><th>人稱</th><th>第 6 格</th><th>（對照）第 2 格</th><th>（對照）第 4 格</th></tr></thead><tbody><tr><td class=\"zh\">já</td><td class=\"cz-i\">o mně</td><td class=\"cz-i\">ode mě</td><td class=\"cz-i\">na mě</td></tr><tr><td class=\"zh\">ty</td><td class=\"cz-i\">o tobě</td><td class=\"cz-i\">od tebe</td><td class=\"cz-i\">na tebe</td></tr><tr><td class=\"zh\">on / ono</td><td class=\"cz-i\">o něm</td><td class=\"cz-i\">od něho</td><td class=\"cz-i\">na něj</td></tr><tr><td class=\"zh\">ona</td><td class=\"cz-i\">o ní</td><td class=\"cz-i\">od ní</td><td class=\"cz-i\">na ni</td></tr><tr><td class=\"zh\">my</td><td class=\"cz-i\">o nás</td><td class=\"cz-i\">od nás</td><td class=\"cz-i\">na nás</td></tr><tr><td class=\"zh\">vy</td><td class=\"cz-i\">o vás</td><td class=\"cz-i\">od vás</td><td class=\"cz-i\">na vás</td></tr><tr><td class=\"zh\">oni</td><td class=\"cz-i\">o nich</td><td class=\"cz-i\">od nich</td><td class=\"cz-i\">na ně</td></tr></tbody></table><p class=\"callout zh\"><span class=\"hl\">myslet na + 4 格</span>＝想著某人（to think of）× <span class=\"cz-i\">myslet si o + 6 格</span>＝對某人有什麼看法（to think about）</p><table><thead><tr><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">Má mě rád. Myslí na mě. Myslí si o mně, že jsem fajn.</td><td class=\"zh\">他喜歡我，想著我，覺得我很好。</td></tr><tr><td class=\"cz-i\">Mají nás rádi. Myslí na nás. Myslí si o nás, že jsme v pohodě.</td><td class=\"zh\">他們喜歡我們…覺得我們很不錯。</td></tr><tr><td class=\"cz-i\">Mluví o ní bez ní / o nás bez nás / o vás bez vás / o nich bez nich!</td><td class=\"zh\">背著她／我們／你們／他們談論她／我們…</td></tr><tr><td class=\"cz-i\">Oni půjdou první, my půjdeme až po nich.</td><td class=\"zh\">他們先走，我們在他們之後。</td></tr><tr><td class=\"cz-i\">Proč jsi na ni tak ošklivý, záleží ti vůbec na ní?</td><td class=\"zh\">你為什麼對她這麼壞，你到底在不在乎她？</td></tr><tr><td class=\"cz-i\">Stýská se mi po ní. Na kom ti záleží?</td><td class=\"zh\">我想念她。你在乎誰？</td></tr></tbody></table>",
+    "categories": [
+      "case-6",
+      "pronoun"
+    ],
+    "relatedWordIds": []
+  },
+  {
+    "id": "g96",
+    "number": 96,
+    "titleCz": "Světové strany",
+    "titleZh": "方位：sever, jih, východ, západ",
+    "source": "L10p2",
+    "bodyHtml": "<table><thead><tr><th>方位</th><th>中文</th><th>KDE?（na + 6 格）</th><th>KAM?（na + 4 格）</th><th>形容詞</th></tr></thead><tbody><tr><td class=\"cz-i\">sever</td><td class=\"zh\">北</td><td class=\"cz-i\">na severu</td><td class=\"cz-i\">na sever</td><td class=\"cz-i\">severní</td></tr><tr><td class=\"cz-i\">jih</td><td class=\"zh\">南</td><td class=\"cz-i\">na jihu</td><td class=\"cz-i\">na jih</td><td class=\"cz-i\">jižní</td></tr><tr><td class=\"cz-i\">východ</td><td class=\"zh\">東；出口</td><td class=\"cz-i\">na východě</td><td class=\"cz-i\">na východ</td><td class=\"cz-i\">východní</td></tr><tr><td class=\"cz-i\">západ</td><td class=\"zh\">西</td><td class=\"cz-i\">na západě</td><td class=\"cz-i\">na západ</td><td class=\"cz-i\">západní</td></tr><tr><td class=\"cz-i\">severozápad, severovýchod, jihozápad, jihovýchod</td><td class=\"zh\">西北、東北、西南、東南</td><td class=\"cz-i\"></td><td class=\"cz-i\"></td><td class=\"cz-i\"></td></tr></tbody></table><p class=\"callout zh\"><span class=\"cz-i\">Kde? – na jihu, na severu</span> × <span class=\"hl\">na jih / sever od Prahy</span>（在布拉格的南邊／北邊）</p><table><thead><tr><th>問句</th><th>回答</th></tr></thead><tbody><tr><td class=\"cz-i\">Které státy jsou na jihu Evropy?</td><td class=\"cz-i\">Řecko, Itálie, Španělsko, Portugalsko atd. (a tak dále)</td></tr><tr><td class=\"cz-i\">Které státy jsou na severu Evropy?</td><td class=\"cz-i\">Norsko, Finsko, Švédsko, Dánsko, Island</td></tr><tr><td class=\"cz-i\">Které státy jsou na východě Evropy?</td><td class=\"cz-i\">Estonsko, Litva, Lotyšsko, Ukrajina…</td></tr><tr><td class=\"cz-i\">Které státy jsou na západě Evropy?</td><td class=\"cz-i\">Irsko, Belgie, Francie…</td></tr><tr><td class=\"cz-i\">Které státy jsou ve střední Evropě?</td><td class=\"cz-i\">Česko, Rakousko, Polsko, Maďarsko…</td></tr><tr><td class=\"cz-i\">Byli jste v jižní Evropě? Kde?</td><td class=\"cz-i\">Ano, byla jsem v Itálii.</td></tr></tbody></table><p class=\"zh\">課堂例句：<span class=\"cz-i\">Byla jsem na Ukrajině.</span>（Ukrajina 用 na）・<span class=\"cz-i\">Byla jsem v Dánsku.</span>・<span class=\"cz-i\">Pije jako Dán.</span>（喝得像丹麥人）</p>",
+    "categories": [
+      "situation",
+      "case-6"
+    ],
+    "relatedWordIds": [
+      "w_vychod",
+      "w_jizni",
+      "w_zapad",
+      "w_sever",
+      "w_jih",
+      "w_severni",
+      "w_vychodni",
+      "w_zapadni"
+    ]
+  },
+  {
+    "id": "g97",
+    "number": 97,
+    "titleCz": "Roční období a počasí",
+    "titleZh": "四季與天氣：Jak je venku? × Jaký je den?",
+    "source": "L10p2",
+    "bodyHtml": "<table><thead><tr><th>季節</th><th>形容詞</th><th>KDY?</th></tr></thead><tbody><tr><td class=\"cz-i\">jaro</td><td class=\"cz-i\">jarní</td><td class=\"cz-i\"><span class=\"hl\">na jaře</span></td></tr><tr><td class=\"cz-i\">léto</td><td class=\"cz-i\">letní</td><td class=\"cz-i\">v létě</td></tr><tr><td class=\"cz-i\">podzim</td><td class=\"cz-i\">podzimní</td><td class=\"cz-i\">na podzim（第 4 格！）</td></tr><tr><td class=\"cz-i\">zima</td><td class=\"cz-i\">zimní</td><td class=\"cz-i\">v zimě</td></tr></tbody></table><p class=\"zh\"><span class=\"cz-i\">Kdy začíná jaro? – V březnu.</span>・<span class=\"cz-i\">Kdy končí zima? – V únoru.</span></p><table><thead><tr><th>JAK JE VENKU?（副詞）</th><th>JAKÝ JE DEN?（形容詞）</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">Slunce svítí / Je slunečno. Je jasno. Je krásně / pěkně.</td><td class=\"cz-i\">Je slunečný den. Je krásný / pěkný den.</td><td class=\"zh\">晴天</td></tr><tr><td class=\"cz-i\">Je polojasno.</td><td class=\"cz-i\"></td><td class=\"zh\">晴時多雲</td></tr><tr><td class=\"cz-i\">Je zataženo / oblačno / zamračeno. Je ošklivo.</td><td class=\"cz-i\">Je oblačný den. Je ošklivý den.</td><td class=\"zh\">陰天、多雲</td></tr><tr><td class=\"cz-i\">Je deštivo / Prší.</td><td class=\"cz-i\">Je deštivý den.</td><td class=\"zh\">下雨</td></tr><tr><td class=\"cz-i\">Blýská se + hřmí = Je bouřka.</td><td class=\"cz-i\"></td><td class=\"zh\">打雷閃電</td></tr><tr><td class=\"cz-i\">Fouká vítr / Je větrno.</td><td class=\"cz-i\">Je větrný den.</td><td class=\"zh\">颳風</td></tr><tr><td class=\"cz-i\">Sněží / Je sníh / Padá sníh.</td><td class=\"cz-i\"></td><td class=\"zh\">下雪</td></tr><tr><td class=\"cz-i\">Klouže to / Je náledí.</td><td class=\"cz-i\"></td><td class=\"zh\">路面結冰很滑</td></tr><tr><td class=\"cz-i\">Je zima.</td><td class=\"cz-i\">Je mrazivý / studený den.</td><td class=\"zh\">冷</td></tr><tr><td class=\"cz-i\">Je teplo.</td><td class=\"cz-i\">Je teplý den.</td><td class=\"zh\">溫暖</td></tr><tr><td class=\"cz-i\">Je horko / vedro.</td><td class=\"cz-i\">Je horký den.</td><td class=\"zh\">熱</td></tr><tr><td class=\"cz-i\">Je dusno.</td><td class=\"cz-i\">Je dusný den.</td><td class=\"zh\">悶熱</td></tr></tbody></table><table><thead><tr><th>溫度</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">Kolik je stupňů? Jaká je venku teplota?</td><td class=\"zh\">幾度？外面溫度多少？</td></tr><tr><td class=\"cz-i\">Je kolem nuly.</td><td class=\"zh\">零度左右</td></tr><tr><td class=\"cz-i\">Je pod nulou. / nad nulou</td><td class=\"zh\">零度以下／以上</td></tr><tr><td class=\"cz-i\">Je 10 stupňů v zimě, 20 stupňů v létě.</td><td class=\"zh\"></td></tr><tr><td class=\"cz-i\">Je 25 stupňů. Je 30 stupňů.</td><td class=\"zh\">（5 以上用複數第 2 格 stupňů）</td></tr><tr><td class=\"cz-i\">Je vedro a bude pršet.</td><td class=\"zh\">酷熱而且要下雨</td></tr></tbody></table><p class=\"callout zh\">▲ <span class=\"cz-i\">Je zima. Je mi zima.</span>（天氣冷／我覺得冷）・<span class=\"cz-i\">V zimě je zima. Nemám rád zimu!</span>（冬天很冷，我不喜歡冬天！）</p><p class=\"zh\">天氣預報：<span class=\"cz-i\">Zítra a pozítří bude polojasno až oblačno, místy sněžení. Mírný jihozápadní vítr 3 až 7 m/s. Denní teploty 4 až 8 stupňů, noční kolem nuly.</span>（明後天晴時多雲到多雲，局部下雪。微弱西南風每秒 3 到 7 公尺。白天 4 到 8 度，夜間零度左右。）<br>字族：<span class=\"cz-i\">vědět → povědět → odpovědět → předpovědět</span>・<span class=\"cz-i\">věda → povídka → odpověď → předpověď</span><br><span class=\"cz-i\">Závisí tvoje nálada na počasí? Ano. Když je hezky, usmívám se, když je zamračeno, mračím se.</span></p>",
+    "categories": [
+      "situation",
+      "frequency-time"
+    ],
+    "relatedWordIds": [
+      "w_osklivy",
+      "w_leto",
+      "w_pocasi",
+      "w_slunce",
+      "w_bourka",
+      "w_dusny",
+      "w_mrazivy",
+      "w_jarni",
+      "w_letni",
+      "w_podzimni",
+      "w_zimni",
+      "w_slunecny",
+      "w_oblacny",
+      "w_destivy",
+      "w_vetrny",
+      "w_dusno",
+      "w_jasno",
+      "w_polojasno",
+      "w_zatazeno",
+      "w_blyskat_se",
+      "w_hrmet",
+      "w_foukat",
+      "w_klouzat",
+      "w_snezit"
+    ]
+  },
+  {
+    "id": "g98",
+    "number": 98,
+    "titleCz": "Instrumentál singuláru",
+    "titleZh": "第 7 格單數（KDO – S KÝM? CO – ČÍM?）",
+    "source": "L10p2",
+    "bodyHtml": "<table><thead><tr><th>類別</th><th>第 1 格</th><th>第 7 格</th><th>字尾</th></tr></thead><tbody><tr><td class=\"zh\">M 硬・軟</td><td class=\"cz-i\">kamarád, přítel, autobus</td><td class=\"cz-i\">s kamarádem, s přítelem, autobusem</td><td class=\"zh\"><span class=\"hl\">-em</span></td></tr><tr><td class=\"zh\">N 硬・軟</td><td class=\"cz-i\">metro, vejce, muzeum</td><td class=\"cz-i\">metrem, s vejcem, před muzeem</td><td class=\"zh\">-em（-um 去掉）</td></tr><tr><td class=\"zh\">N -í</td><td class=\"cz-i\">počasí</td><td class=\"cz-i\">s počasím</td><td class=\"zh\">-ím</td></tr><tr><td class=\"zh\">F -a</td><td class=\"cz-i\">kamarádka</td><td class=\"cz-i\">s kamarádkou</td><td class=\"zh\">-ou</td></tr><tr><td class=\"zh\">F 軟</td><td class=\"cz-i\">přítelkyně, tramvaj</td><td class=\"cz-i\">s přítelkyní, tramvají</td><td class=\"zh\">-í</td></tr></tbody></table><table><thead><tr><th>形容詞・指示詞</th><th>第 1 格</th><th>第 7 格</th></tr></thead><tbody><tr><td class=\"zh\">M + N</td><td class=\"cz-i\">ten vlak, to metro・rychlý・moderní</td><td class=\"cz-i\">tím rychlým vlakem / metrem・moderním</td></tr><tr><td class=\"zh\">F</td><td class=\"cz-i\">ta tramvaj・rychlá・moderní</td><td class=\"cz-i\">tou rychlou tramvají・moderní</td></tr></tbody></table><table><thead><tr><th>人稱</th><th>第 1 格（To je…）</th><th>第 7 格（Mluvím s…）</th></tr></thead><tbody><tr><td class=\"zh\">já</td><td class=\"cz-i\">můj kluk・moje (má) holka</td><td class=\"cz-i\">mým klukem・mojí (mou) holkou</td></tr><tr><td class=\"zh\">ty</td><td class=\"cz-i\">tvůj bratr・tvoje (tvá) sestra</td><td class=\"cz-i\">tvým bratrem・tvojí (tvou) sestrou</td></tr><tr><td class=\"zh\">ona</td><td class=\"cz-i\">její kamarád・její kamarádka</td><td class=\"cz-i\">jejím kamarádem・její kamarádkou</td></tr><tr><td class=\"zh\">my</td><td class=\"cz-i\">náš učitel・naše učitelka</td><td class=\"cz-i\">naším učitelem・naší učitelkou</td></tr><tr><td class=\"zh\">vy</td><td class=\"cz-i\">váš soused・vaše sousedka</td><td class=\"cz-i\">vaším sousedem・vaší sousedkou</td></tr></tbody></table><p class=\"callout zh\">jeho、jejich 不變。交通工具直接用第 7 格，<span class=\"hl\">不加 s</span>：<span class=\"cz-i\">Pojedu tramvají do školy.</span>・但「和誰一起」要加 s：<span class=\"cz-i\">Šla s moderním mužem na rande.</span></p>",
+    "categories": [
+      "case-7"
+    ],
+    "relatedWordIds": [
+      "w_metro",
+      "w_tramvaj",
+      "w_letadlo",
+      "w_s_se"
+    ]
+  },
+  {
+    "id": "g99",
+    "number": 99,
+    "titleCz": "Kdy používáme instrumentál?",
+    "titleZh": "什麼時候用第 7 格：s, před, mezi, nad, pod, za + 動詞",
+    "source": "L10p2",
+    "bodyHtml": "<table><thead><tr><th>問題</th><th>用法</th><th>例句</th></tr></thead><tbody><tr><td class=\"zh\">S KÝM / ČÍM?</td><td class=\"zh\">s + 7 格：和…一起</td><td class=\"cz-i\">Mluvím s Honzou. Piju kávu s cukrem.</td></tr><tr><td class=\"zh\">ČÍM? / JAK?</td><td class=\"zh\">不加前置詞：工具、方式</td><td class=\"cz-i\">Jezdím metrem. Píšu tužkou. Myju se studenou vodou. Platím kartou.</td></tr><tr><td class=\"zh\">KDY?</td><td class=\"zh\">PŘED – before, ago</td><td class=\"cz-i\">Přijdu před polednem. Byl jsem tady před rokem.（一年前）→ předtím, především</td></tr><tr><td class=\"zh\"></td><td class=\"zh\">MEZI – between</td><td class=\"cz-i\">Budu tady mezi druhou a třetí hodinou. → mezitím 同時</td></tr><tr><td class=\"zh\">KDE?</td><td class=\"zh\">NAD – above</td><td class=\"cz-i\">Nad městem je smog. Znáš zámek Hluboká nad Vltavou?</td></tr><tr><td class=\"zh\"></td><td class=\"zh\">POD – below</td><td class=\"cz-i\">Nebudu bydlet pod mostem. Pod obchodem jsou garáže.</td></tr><tr><td class=\"zh\"></td><td class=\"zh\">PŘED – in front of</td><td class=\"cz-i\">Sejdeme se před divadlem.</td></tr><tr><td class=\"zh\"></td><td class=\"zh\">ZA – behind</td><td class=\"cz-i\">Bydlím za rohem. Za muzeem je park.</td></tr><tr><td class=\"zh\"></td><td class=\"zh\">MEZI – between</td><td class=\"cz-i\">Mezi stolem a postelí je křeslo.</td></tr><tr><td class=\"zh\">KUDY?</td><td class=\"zh\">不加前置詞：沿著（路）</td><td class=\"cz-i\">Kde je pošta? – Jděte tou ulicí, Kaprovou ulicí… Zahněte první ulicí doleva, druhou ulicí doprava…</td></tr></tbody></table><table><thead><tr><th>動詞 + 第 7 格</th><th>中文</th><th>例句</th></tr></thead><tbody><tr><td class=\"cz-i\">být někým / něčím</td><td class=\"zh\">當（職業）</td><td class=\"cz-i\">Je učitelem. Je herečkou.</td></tr><tr><td class=\"cz-i\">být překvapený něčím</td><td class=\"zh\">對…感到驚訝</td><td class=\"cz-i\">Jsem překvapená krásou Prahy.</td></tr><tr><td class=\"cz-i\">být spokojený s</td><td class=\"zh\">對…滿意</td><td class=\"cz-i\">Jsi spokojený s pobytem v Praze?</td></tr><tr><td class=\"cz-i\">být známý něčím</td><td class=\"zh\">以…聞名</td><td class=\"cz-i\">Česko je známé pivem a hokejem.</td></tr><tr><td class=\"cz-i\">počítat s někým / něčím</td><td class=\"zh\">指望、預計</td><td class=\"cz-i\">Počítám s tím.</td></tr><tr><td class=\"cz-i\">scházet se / sejít se s</td><td class=\"zh\">碰面</td><td class=\"cz-i\">Sejdu se s rodinou na Vánoce.</td></tr><tr><td class=\"cz-i\">setkávat se / setkat se s</td><td class=\"zh\">遇見、會面</td><td class=\"cz-i\">Včera jsem se setkal s kamarádem.</td></tr><tr><td class=\"cz-i\">seznamovat se / seznámit se s</td><td class=\"zh\">認識</td><td class=\"cz-i\">Kde se Juan seznámil s Hannou?</td></tr><tr><td class=\"cz-i\">souhlasit s někým / něčím</td><td class=\"zh\">同意</td><td class=\"cz-i\">Nesouhlasím s tím.</td></tr><tr><td class=\"cz-i\">stát se někým</td><td class=\"zh\">成為</td><td class=\"cz-i\">Chce se stát manažerem.</td></tr></tbody></table><p class=\"zh\">名稱裡的 nad + 第 7 格：<span class=\"cz-i\">Ústí nad Labem, Kolín nad Rýnem, Frankfurt nad Mohanem, Benátky nad Jizerou, Veselí nad Moravou, Hluboká nad Vltavou</span>。<br><span class=\"cz-i\">Čím je známá Praha? – Staroměstským náměstím, pivem.</span>・<span class=\"cz-i\">Paříž – Eiffelovou věží.</span>・<span class=\"cz-i\">Kundera – románem Žert.</span></p>",
+    "categories": [
+      "case-7",
+      "preposition"
+    ],
+    "relatedWordIds": [
+      "w_most",
+      "w_souhlasit",
+      "w_pocitat",
+      "w_roh",
+      "w_spokojeny",
+      "w_sejit_se",
+      "w_stat_se",
+      "w_prekvapeny",
+      "w_znamy",
+      "w_s_se",
+      "w_pred",
+      "w_mezi",
+      "w_nad",
+      "w_pod",
+      "w_za",
+      "w_seznamovat_se",
+      "w_setkavat_se"
+    ]
+  },
+  {
+    "id": "g100",
+    "number": 100,
+    "titleCz": "Osobní zájmena v instrumentálu",
+    "titleZh": "人稱代名詞第 7 格：se mnou, s tebou…",
+    "source": "L10p2",
+    "bodyHtml": "<table><thead><tr><th>人稱</th><th>第 7 格</th></tr></thead><tbody><tr><td class=\"zh\">já</td><td class=\"cz-i\">se mnou</td></tr><tr><td class=\"zh\">ty</td><td class=\"cz-i\">s tebou</td></tr><tr><td class=\"zh\">on / ono</td><td class=\"cz-i\">s ním</td></tr><tr><td class=\"zh\">ona</td><td class=\"cz-i\">s ní</td></tr><tr><td class=\"zh\">my</td><td class=\"cz-i\">s námi</td></tr><tr><td class=\"zh\">vy</td><td class=\"cz-i\">s vámi</td></tr><tr><td class=\"zh\">oni</td><td class=\"cz-i\">s nimi</td></tr><tr><td class=\"zh\">（自己）</td><td class=\"cz-i\">se sebou：tady, nebo s sebou? 內用還是外帶？</td></tr></tbody></table><table><thead><tr><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">Jdu do kina. Chceš jít se mnou? – S tebou vždy a všude s radostí!</td><td class=\"zh\">我要去看電影，要一起嗎？——跟你，隨時隨地都樂意！</td></tr><tr><td class=\"cz-i\">Nemluvil jsem s ním, ale byl jsem u ní a mluvil jsem s ní.</td><td class=\"zh\">我沒跟他說話，但我去了她家，跟她說了話。</td></tr><tr><td class=\"cz-i\">Před vámi nemám žádné tajemství, no, mezi námi, nemyslím si o něm nic dobrého.</td><td class=\"zh\">我對您沒有秘密，嗯，我們私下說，我覺得他不怎麼樣。</td></tr><tr><td class=\"cz-i\">Souhlasím s vámi.</td><td class=\"zh\">我同意您。</td></tr><tr><td class=\"cz-i\">Jsem spokojený s pobytem v Praze. → s ním</td><td class=\"zh\">我對在布拉格的生活很滿意。</td></tr><tr><td class=\"cz-i\">Je velmi spokojený s mým překladem. → se mnou</td><td class=\"zh\">他對我的翻譯很滿意。</td></tr><tr><td class=\"cz-i\">Souhlasím s tou odpovědí. → s tím</td><td class=\"zh\">我同意這個答案。</td></tr><tr><td class=\"cz-i\">Jaký je rozdíl mezi západem a východem, dnem a nocí, mnou a tebou? – To je jako nebe a dudy!</td><td class=\"zh\">西方和東方、白天和黑夜、我和你有什麼不同？——天差地遠！</td></tr></tbody></table>",
+    "categories": [
+      "case-7",
+      "pronoun"
+    ],
+    "relatedWordIds": [
+      "w_tajemstvi"
+    ]
+  },
+  {
+    "id": "g101",
+    "number": 101,
+    "titleCz": "S cestovní kanceláří, nebo na vlastní pěst?",
+    "titleZh": "課文：跟團還是自助？（旅行社）",
+    "source": "L10p2",
+    "bodyHtml": "<table><thead><tr><th>人物</th><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Máme katalog vaší cestovní kanceláře. Máme několik otázek.</td><td class=\"zh\">我們有你們旅行社的型錄，有幾個問題。</td></tr><tr><td class=\"zh\">Úřednice</td><td class=\"cz-i\">Všechny naše zájezdy jsou v katalogu.</td><td class=\"zh\">我們所有的團都在型錄裡。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Ale my nerozumíme, co znamená PP, PoP, BS.</td><td class=\"zh\">可是我們看不懂 PP、PoP、BS 是什麼意思。</td></tr><tr><td class=\"zh\">Úřednice</td><td class=\"cz-i\">To jsou zkratky: plná penze (snídaně, oběd, večeře), polopenze (snídaně a večeře), bez stravy.</td><td class=\"zh\">那是縮寫：全膳（早午晚餐）、半膳（早晚餐）、不含餐。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Máme zájem o nějaký levný zájezd. – Na tři, čtyři dny.</td><td class=\"zh\">我們想找便宜的團。——三、四天。</td></tr><tr><td class=\"zh\">Úřednice</td><td class=\"cz-i\">Máme bohatou velikonoční nabídku do hlavních evropských měst. Do Vídně a do Berlína můžete jet přímo naším luxusním autobusem, do ostatních měst máme přímé lety.</td><td class=\"zh\">我們有很多復活節去歐洲各大城市的行程。維也納和柏林可以搭我們的豪華巴士直達，其他城市有直飛班機。</td></tr><tr><td class=\"zh\">Úřednice</td><td class=\"cz-i\">Ubytování je všude v luxusním hotelu. Máme dvoulůžkové a třílůžkové pokoje.</td><td class=\"zh\">住宿都是豪華飯店，有雙人房和三人房。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Kolik stojí třídenní zájezd do Říma?</td><td class=\"zh\">去羅馬的三天團多少錢？</td></tr><tr><td class=\"zh\">Úřednice</td><td class=\"cz-i\">Pro jednoho 9999 korun. V ceně je také pojištění. A vstupenky. Letištní poplatek musíte zaplatit zvlášť. Můžete platit v hotovosti nebo platební kartou.</td><td class=\"zh\">一人 9999 克朗，含保險和門票。機場稅要另外付。可以付現或刷卡。</td></tr><tr><td class=\"zh\">Juan</td><td class=\"cz-i\">Děkujeme. Ještě si to rozmyslíme.</td><td class=\"zh\">謝謝，我們再考慮看看。</td></tr><tr><td class=\"zh\"></td><td class=\"cz-i\">Nakonec se rozhodli, že s cestovní kanceláří nepojedou. To je nuda. Nestojí to za to! Ve srovnání s organizovaným zájezdem je cestování na vlastní pěst pravým dobrodružstvím!</td><td class=\"zh\">最後他們決定不跟旅行社。太無聊了，不值得！跟團比起來，自助旅行才是真正的冒險！</td></tr></tbody></table><table><thead><tr><th>字族・片語</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">cestovat přímo: mít přímé spojení = bez přestupu</td><td class=\"zh\">直達，不用轉車</td></tr><tr><td class=\"cz-i\">byt → bydlet → ubytovat se → ubytování</td><td class=\"zh\">住宿</td></tr><tr><td class=\"cz-i\">lůžko: jednolůžkový, dvoulůžkový, třílůžkový pokoj</td><td class=\"zh\">單人房、雙人房、三人房</td></tr><tr><td class=\"cz-i\">den: jednodenní, dvoudenní, třídenní zájezd</td><td class=\"zh\">一日、兩日、三日遊</td></tr><tr><td class=\"cz-i\">Velikonoce → velikonoční nabídka</td><td class=\"zh\">復活節 → 復活節行程</td></tr><tr><td class=\"cz-i\">letiště → letištní poplatek・platba → platební karta</td><td class=\"zh\">機場稅・付款 → 信用卡</td></tr><tr><td class=\"cz-i\">jistý → Jsem si jistý → pojistit se → mít pojištění (zdravotní, cestovní)</td><td class=\"zh\">確定 → 保險（醫療、旅遊）</td></tr><tr><td class=\"cz-i\">Nestojí to za to!</td><td class=\"zh\">不值得！</td></tr><tr><td class=\"cz-i\">ve srovnání s + 7 格</td><td class=\"zh\">跟…相比</td></tr><tr><td class=\"cz-i\">na vlastní pěst</td><td class=\"zh\">靠自己、自助</td></tr><tr><td class=\"cz-i\">platit v hotovosti / kartou</td><td class=\"zh\">付現／刷卡</td></tr></tbody></table>",
+    "categories": [
+      "situation"
+    ],
+    "relatedWordIds": [
+      "w_cestovni_kancelar",
+      "w_dobrodruzstvi",
+      "w_pobyt",
+      "w_pojisteni",
+      "w_poplatek",
+      "w_srovnani",
+      "w_strava",
+      "w_zajezd",
+      "w_zkratka",
+      "w_polopenze",
+      "w_luzko",
+      "w_platebni_karta",
+      "w_obrovsky",
+      "w_ostatni",
+      "w_primy",
+      "w_primo",
+      "w_rozmyslet_si",
+      "w_pojistit_se",
+      "w_rozhodnout_se",
+      "w_na_vlastni_pest",
+      "w_platit_v_hotovosti",
+      "w_platit_kartou",
+      "w_stoji_to_za_to"
+    ]
+  },
+  {
+    "id": "g102",
+    "number": 102,
+    "titleCz": "Konečně jedeme!",
+    "titleZh": "課文：Hanna 和 Juan 終於出發了；旅行用品",
+    "source": "L10p2",
+    "bodyHtml": "<p class=\"zh\"><span class=\"cz-i\">Hanna a Juan teď bydlí v České republice, kde je počasí teď studené. Pro Hannu jsou Čechy a Morava na jihu, ale pro Juana moc na severu. Na výlet jedou po velké diskusi do Budapešti, ta je na jih a taky trochu na východ od Prahy.</span></p><p class=\"zh\">Hanna 和 Juan 現在住在捷克，天氣很冷。對 Hanna（芬蘭人）來說，捷克在南方；對 Juan（西班牙人）來說太北了。討論了很久，他們決定去布達佩斯，在布拉格的南邊偏東。</p><p class=\"zh\"><span class=\"cz-i\">Juan opravdu našel na internetu levné letenky od jedné cestovní kanceláře pro studenty. Jedna zpáteční letenka stála 3200 Kč. Nechtěli jet stopem, protože je to nebezpečné. Hanna rezervovala pokoj v jednom penzionu na tři noci. Ani Hanna, ani Juan nemluví maďarsky, a tak koupili průvodce, kde jsou taky nějaké maďarské fráze. Hanna nezapomněla deštník, protože se bojí, že bude pršet. Juan má v batohu plavky, těší se na budapešťské lázně! Je jich tam hodně, jsou na každém kroku. Šťastnou cestu!</span></p><p class=\"zh\">Juan 在網路上找到學生旅行社的便宜機票，來回一張 3200 克朗。他們不想搭便車，因為很危險。Hanna 在一家民宿訂了三晚的房間。兩人都不會說匈牙利語，所以買了附匈牙利語會話的旅遊指南。Hanna 沒忘了帶傘，她怕下雨。Juan 的背包裡有泳衣，他很期待布達佩斯的溫泉！那裡到處都是溫泉。一路順風！</p><table><thead><tr><th>旅行用品</th><th>中文</th><th>旅行用品</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">foťák</td><td class=\"zh\">相機</td><td class=\"cz-i\">pas</td><td class=\"zh\">護照</td></tr><tr><td class=\"cz-i\">peníze</td><td class=\"zh\">錢</td><td class=\"cz-i\">letenka</td><td class=\"zh\">機票</td></tr><tr><td class=\"cz-i\">průvodce</td><td class=\"zh\">旅遊指南；導遊</td><td class=\"cz-i\">stan</td><td class=\"zh\">帳篷</td></tr><tr><td class=\"cz-i\">léky</td><td class=\"zh\">藥</td><td class=\"cz-i\">ručník</td><td class=\"zh\">毛巾</td></tr><tr><td class=\"cz-i\">spací pytel (spacák)</td><td class=\"zh\">睡袋</td><td class=\"cz-i\">řidičský průkaz (řidičák)</td><td class=\"zh\">駕照</td></tr><tr><td class=\"cz-i\">sluneční brýle</td><td class=\"zh\">太陽眼鏡</td><td class=\"cz-i\">plavky</td><td class=\"zh\">泳衣</td></tr><tr><td class=\"cz-i\">sportovní boty</td><td class=\"zh\">運動鞋</td><td class=\"cz-i\">vývrtka</td><td class=\"zh\">開瓶器</td></tr><tr><td class=\"cz-i\">deštník</td><td class=\"zh\">雨傘</td><td class=\"cz-i\">batoh</td><td class=\"zh\">背包</td></tr><tr><td class=\"cz-i\">zubní pasta</td><td class=\"zh\">牙膏</td><td class=\"cz-i\">čepice</td><td class=\"zh\">帽子</td></tr></tbody></table><table><thead><tr><th>Rádi cestujete?</th><th>中文</th></tr></thead><tbody><tr><td class=\"cz-i\">Rádi cestujete s kamarády nebo sami?</td><td class=\"zh\">你喜歡跟朋友還是自己旅行？</td></tr><tr><td class=\"cz-i\">Cestujete s cestovní kanceláří?</td><td class=\"zh\">你跟旅行社的團嗎？</td></tr><tr><td class=\"cz-i\">Jakou máte zkušenost s cestováním na vlastní pěst?</td><td class=\"zh\">你有自助旅行的經驗嗎？</td></tr></tbody></table>",
+    "categories": [
+      "situation"
+    ],
+    "relatedWordIds": [
+      "w_zubni_pasta",
+      "w_batoh",
+      "w_cepice",
+      "w_destnik",
+      "w_diskuse",
+      "w_fotak",
+      "w_lek",
+      "w_pas",
+      "w_rucnik",
+      "w_ridicak",
+      "w_spacak",
+      "w_stan",
+      "w_vyvrtka",
+      "w_plavky",
+      "w_spaci_pytel",
+      "w_ridicsky_prukaz",
+      "w_slunecni_bryle",
+      "w_bezpecny",
+      "w_najit",
+      "w_na_kazdem_kroku"
+    ]
+  },
+  {
+    "id": "g103",
+    "number": 103,
+    "titleCz": "Co tam jezdí? Čím / jak pojedeme?",
+    "titleZh": "怎麼去：電車號碼、地鐵路線（dvaadvacítka, áčko）",
+    "source": "L10p2",
+    "bodyHtml": "<table><thead><tr><th>人物</th><th>捷克語</th><th>中文</th></tr></thead><tbody><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Hanko, nechceš jít se mnou zítra večer do kina na Nudu v Brně?</td><td class=\"zh\">Hanka，明天晚上要不要跟我去看《布爾諾的無聊》？</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">Kde dávají ten film?</td><td class=\"zh\">那部電影在哪裡演？</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">V centru už neměli lístky, můžeme jet do Hostivaře.</td><td class=\"zh\">市中心已經沒票了，我們可以去 Hostivař。</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">Jak tam pojedeme?</td><td class=\"zh\">我們怎麼去？</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Jezdí tam dvaadvacítka. Buď pojedeme tramvají, nebo áčkem na konečnou a pak nějakým autobusem.</td><td class=\"zh\">22 號電車有到。我們可以搭電車，或搭地鐵 A 線到終點站再轉公車。</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">Tak fajn. Doufám jen, že to nebude nuda v kině.</td><td class=\"zh\">好啊。只希望電影院裡不會無聊。</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Určitě ne. Je to dobrý film. Všechno je pod kontrolou.</td><td class=\"zh\">一定不會，是好片。一切都在掌握中。</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">A jak skončil hokej?</td><td class=\"zh\">冰球比賽結果怎樣？</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">Pro mě špatně, pro Juana dobře. Slávia vyhrála nad Spartou.</td><td class=\"zh\">對我很糟，對 Juan 很好。Slavia 贏了 Sparta。</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">Sparta prohrála se Slávií! Upřímnou soustrast!</td><td class=\"zh\">Sparta 輸給 Slavia！節哀順變！</td></tr><tr><td class=\"zh\">Honza</td><td class=\"cz-i\">A jen tak mimochodem, už jsi přemýšlela o cestě do Finska nebo do Španělska?</td><td class=\"zh\">順便問一下，你想過去芬蘭或西班牙的事了嗎？</td></tr><tr><td class=\"zh\">Hana</td><td class=\"cz-i\">Ještě jsem s tím nepočítala. – A co zítra to kino? – To platí!</td><td class=\"zh\">我還沒打算。——那明天的電影呢？——說定了！</td></tr></tbody></table><table><thead><tr><th>地鐵</th><th>怎麼說</th></tr></thead><tbody><tr><td class=\"cz-i\">trasa A – áčko</td><td class=\"cz-i\">pojedeme áčkem</td></tr><tr><td class=\"cz-i\">trasa B – béčko</td><td class=\"cz-i\">pojedeme béčkem</td></tr><tr><td class=\"cz-i\">trasa C – céčko</td><td class=\"cz-i\">pojedeme céčkem</td></tr></tbody></table><table><thead><tr><th>號碼（電車、成績…）</th><th></th><th></th><th></th></tr></thead><tbody><tr><td class=\"cz-i\">1 jednička</td><td class=\"cz-i\">2 dvojka</td><td class=\"cz-i\">3 trojka</td><td class=\"cz-i\">4 čtyřka</td></tr><tr><td class=\"cz-i\">5 pětka</td><td class=\"cz-i\">6 šestka</td><td class=\"cz-i\">7 sedmička</td><td class=\"cz-i\">8 osmička</td></tr><tr><td class=\"cz-i\">9 devítka</td><td class=\"cz-i\">10 desítka</td><td class=\"cz-i\">11 jedenáctka</td><td class=\"cz-i\">12 dvanáctka</td></tr><tr><td class=\"cz-i\">13 třináctka</td><td class=\"cz-i\">14 čtrnáctka</td><td class=\"cz-i\">15 patnáctka</td><td class=\"cz-i\">16 šestnáctka</td></tr><tr><td class=\"cz-i\">17 sedmnáctka</td><td class=\"cz-i\">18 osmnáctka</td><td class=\"cz-i\">19 devatenáctka</td><td class=\"cz-i\">20 dvacítka</td></tr><tr><td class=\"cz-i\">21 jednadvacítka</td><td class=\"cz-i\">22 dvaadvacítka</td><td class=\"cz-i\">26 šestadvacítka</td><td class=\"cz-i\">30 třicítka</td></tr></tbody></table><p class=\"zh\"><span class=\"cz-i\">Do kina Aero pojedeme tramvají číslo 9 (devítkou) a vystoupíme na zastávce Biskupcova.</span>・<span class=\"cz-i\">Do kina Lucerna pojedeme metrem B (béčkem) a vystoupíme na stanici Můstek.</span>・<span class=\"cz-i\">Na konečné stanici musíte přestoupit na autobus číslo 154.</span></p><p class=\"callout zh\">▲ <span class=\"cz-i\">Co běží / dávají / hrajou v kině?</span> = <span class=\"cz-i\">Jaký je program?</span> 電影院在演什麼？<br><span class=\"cz-i\">vyhrát nad + 7 格</span> 贏了…・<span class=\"cz-i\">prohrát s + 7 格</span> 輸給…・<span class=\"cz-i\">Upřímnou soustrast!</span> 節哀順變！（開玩笑時也用）</p>",
+    "categories": [
+      "situation",
+      "number-date",
+      "case-7"
+    ],
+    "relatedWordIds": [
+      "w_vyhrat",
+      "w_konecna",
+      "w_mistenka",
+      "w_moznost",
+      "w_vitez",
+      "w_vstupenka",
+      "w_jizdenka",
+      "w_mimochodem",
+      "w_bezet",
+      "w_prohravat",
+      "w_plati",
+      "w_uprimnou_soustrast",
+      "w_co_bezi_v_kine"
+    ]
   }
 ]
