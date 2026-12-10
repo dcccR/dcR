@@ -24,6 +24,9 @@ interface Store extends UserState {
   resetUnit: (unitId: string) => void;
 
   setSettings: (patch: Partial<Settings>) => void;
+
+  /** 文法節閱讀狀態（§6.2）。"new" 等於清除。 */
+  setGrammarStatus: (sectionId: string, status: "new" | "read" | "quizzed") => void;
 }
 
 let saveTimer: ReturnType<typeof setTimeout> | undefined;
@@ -167,6 +170,14 @@ export const useUser = create<Store>((set, get) => ({
     const unitProgress = { ...get().unitProgress };
     delete unitProgress[unitId];
     set({ unitProgress });
+    persist(get);
+  },
+
+  setGrammarStatus: (sectionId, status) => {
+    const grammarProgress = { ...get().grammarProgress };
+    if (status === "new") delete grammarProgress[sectionId];
+    else grammarProgress[sectionId] = status;
+    set({ grammarProgress });
     persist(get);
   },
 

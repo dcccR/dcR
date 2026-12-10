@@ -931,7 +931,8 @@
       "greet"
     ],
     "sources": [
-      "L2p2"
+      "L2p2",
+      "L8p3"
     ],
     "id": "w_ty_se_mas",
     "units": [
@@ -4770,16 +4771,31 @@
     "zh": "旁邊（+2 格）",
     "en": "next to, beside",
     "pos": "adv",
-    "examples": [],
+    "examples": [
+      {
+        "id": "w_vedle_ex1",
+        "cz": "Hanna sedí vedle Juana.",
+        "zh": "Hanna 坐在 Juan 旁邊。",
+        "targetForm": "vedle",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
     "topics": [
-      "place"
+      "place",
+      "prep"
     ],
     "sources": [
-      "L1p2"
+      "L1p2",
+      "L8p1"
     ],
     "id": "w_vedle",
     "units": [
-      "u_place_02"
+      "u_place_02",
+      "u_prep_01"
+    ],
+    "grammarRefs": [
+      64
     ]
   },
   {
@@ -11313,7 +11329,8 @@
       "verb"
     ],
     "sources": [
-      "L1p1"
+      "L1p1",
+      "L8p1"
     ],
     "id": "w_rikat",
     "units": [
@@ -11321,8 +11338,10 @@
     ],
     "grammarRefs": [
       12,
-      15
-    ]
+      15,
+      60
+    ],
+    "note": "過去 řekl（říct）。říkat 未完成＝習慣、頻率；říct 完成＝一次性"
   },
   {
     "cz": "psát",
@@ -11431,7 +11450,7 @@
       "reflexive": null
     },
     "rekce": "+ 4. pád",
-    "note": "Čtěte. 請讀（L1 練習指示）",
+    "note": "Čtěte. 請讀（L1 練習指示）・過去 četl",
     "examples": [
       {
         "id": "w_cist_ex1",
@@ -11447,7 +11466,8 @@
       "verb"
     ],
     "sources": [
-      "L1p1"
+      "L1p1",
+      "L8p1"
     ],
     "id": "w_cist",
     "units": [
@@ -11455,7 +11475,8 @@
     ],
     "grammarRefs": [
       15,
-      35
+      35,
+      60
     ]
   },
   {
@@ -11513,8 +11534,10 @@
     ],
     "grammarRefs": [
       15,
-      35
-    ]
+      35,
+      60
+    ],
+    "note": "過去 jedl"
   },
   {
     "cz": "pít",
@@ -12668,7 +12691,7 @@
       "reflexive": null
     },
     "rekce": "+ 4. pád",
-    "note": "OTEVŘENO / ZAVŘENO pf 欄位列出 zavřít",
+    "note": "OTEVŘENO / ZAVŘENO pf 欄位列出 zavřít・過去 otevřel / zavřel",
     "examples": [
       {
         "id": "w_otevrit_ex1",
@@ -12683,7 +12706,8 @@
       "verb"
     ],
     "sources": [
-      "L1p1"
+      "L1p1",
+      "L8p1"
     ],
     "id": "w_otevrit",
     "units": [
@@ -12691,7 +12715,8 @@
     ],
     "grammarRefs": [
       15,
-      35
+      35,
+      60
     ]
   },
   {
@@ -13973,7 +13998,7 @@
       "negation": "neptám se",
       "reflexive": null
     },
-    "rekce": "na + 4. pád",
+    "rekce": "na + 4. pád；ptát se někoho（2. pád）na něco",
     "note": "我問路",
     "examples": [
       {
@@ -13993,13 +14018,22 @@
         "origin": "textbook",
         "reviewed": false,
         "person": 1
+      },
+      {
+        "id": "w_ptat_se_na_ex3",
+        "cz": "Ptám se učitelky na cvičení.",
+        "zh": "我問老師練習的事。",
+        "targetForm": "Ptám",
+        "origin": "textbook",
+        "reviewed": true
       }
     ],
     "topics": [
       "verb"
     ],
     "sources": [
-      "L3p1"
+      "L3p1",
+      "L8p1"
     ],
     "id": "w_ptat_se_na",
     "units": [
@@ -14007,7 +14041,8 @@
     ],
     "grammarRefs": [
       15,
-      35
+      35,
+      65
     ]
   },
   {
@@ -16262,7 +16297,7 @@
       "reflexive": null
     },
     "rekce": "+ 原形動詞",
-    "note": "後接原形動詞／第 4 類 我可以走了嗎（徵求許可）",
+    "note": "後接原形動詞／第 4 類 我可以走了嗎（徵求許可）・過去 mohl",
     "examples": [
       {
         "id": "w_moct_ex1",
@@ -16308,7 +16343,8 @@
       15,
       35,
       43,
-      46
+      46,
+      60
     ]
   },
   {
@@ -18547,13 +18583,14 @@
         "loc": "broskvi"
       }
     },
-    "note": "複數 broskve",
+    "note": "複數 broskve・-ev 陰性第 2 格去 e：broskve, mrkve（胡蘿蔔）, větve（větev 樹枝）, rakve（rakev 棺材）",
     "examples": [],
     "topics": [
       "food"
     ],
     "sources": [
-      "L4p1"
+      "L4p1",
+      "L8p1"
     ],
     "id": "w_broskev",
     "units": [
@@ -20111,12 +20148,22 @@
         "loc": "obálce"
       }
     },
-    "examples": [],
+    "examples": [
+      {
+        "id": "w_obalka_ex1",
+        "cz": "Nevíš, od koho je ta obálka?",
+        "zh": "你知道這信封是誰寄的嗎？",
+        "targetForm": "obálka",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
     "topics": [
       "shop"
     ],
     "sources": [
-      "L4p1"
+      "L4p1",
+      "L8p2"
     ],
     "id": "w_obalka",
     "units": [
@@ -20138,12 +20185,22 @@
       }
     },
     "note": "známky na dopis 信件郵票",
-    "examples": [],
+    "examples": [
+      {
+        "id": "w_znamka_ex1",
+        "cz": "Bojím se špatné známky.",
+        "zh": "我怕拿壞成績。",
+        "targetForm": "známky",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
     "topics": [
       "shop"
     ],
     "sources": [
-      "L4p1"
+      "L4p1",
+      "L8p2"
     ],
     "id": "w_znamka",
     "units": [
@@ -22754,11 +22811,15 @@
       "num"
     ],
     "sources": [
-      "L3p2"
+      "L3p2",
+      "L8p2"
     ],
     "id": "w_leden",
     "units": [
       "u_num_06"
+    ],
+    "grammarRefs": [
+      70
     ]
   },
   {
@@ -22791,11 +22852,15 @@
       "num"
     ],
     "sources": [
-      "L3p1"
+      "L3p1",
+      "L8p2"
     ],
     "id": "w_zari",
     "units": [
       "u_num_05"
+    ],
+    "grammarRefs": [
+      70
     ]
   },
   {
@@ -24469,7 +24534,7 @@
   },
   {
     "cz": "zámek",
-    "zh": "城堡（宮殿）",
+    "zh": "城堡（宮殿）；鎖",
     "en": "castle, palace",
     "pos": "noun",
     "gender": "mi",
@@ -24481,13 +24546,14 @@
         "loc": "zámku"
       }
     },
-    "note": "zámek Konopiště",
+    "note": "zámek Konopiště・也指「鎖頭」；Zámek 是卡夫卡的小說《城堡》",
     "examples": [],
     "topics": [
       "travel"
     ],
     "sources": [
-      "L5"
+      "L5",
+      "L8p2"
     ],
     "id": "w_zamek",
     "units": [
@@ -26256,7 +26322,7 @@
       "reflexive": null
     },
     "rekce": "+ 3. pád",
-    "note": "pomoct + 第 3 格 她可以幫她 未完成體 pomáhat > 完成體 pomoct 名詞 pomoc 幫助（f）",
+    "note": "pomoct + 第 3 格 她可以幫她 未完成體 pomáhat > 完成體 pomoct 名詞 pomoc 幫助（f）・過去 pomohl",
     "examples": [
       {
         "id": "w_pomoct_ex1",
@@ -26287,7 +26353,8 @@
     ],
     "grammarRefs": [
       15,
-      35
+      35,
+      60
     ]
   },
   {
@@ -26377,7 +26444,7 @@
       "reflexive": null
     },
     "rekce": "si + 4. pád",
-    "note": "我要拿兩個",
+    "note": "我要拿兩個・過去 vzal",
     "examples": [
       {
         "id": "w_vzit_ex1",
@@ -26402,7 +26469,8 @@
       "verb"
     ],
     "sources": [
-      "L7p1"
+      "L7p1",
+      "L8p1"
     ],
     "id": "w_vzit",
     "units": [
@@ -26410,7 +26478,8 @@
     ],
     "grammarRefs": [
       15,
-      35
+      35,
+      60
     ]
   },
   {
@@ -27246,7 +27315,8 @@
       "study"
     ],
     "sources": [
-      "L7p1"
+      "L7p1",
+      "L8p3"
     ],
     "id": "w_rada",
     "units": [
@@ -28122,7 +28192,8 @@
       "adverb"
     ],
     "sources": [
-      "L7p1"
+      "L7p1",
+      "L8p1"
     ],
     "id": "w_jiste",
     "units": [
@@ -28256,12 +28327,22 @@
     "zh": "其實、也就是說",
     "en": "actually, namely",
     "pos": "adv",
-    "examples": [],
+    "examples": [
+      {
+        "id": "w_totiz_ex1",
+        "cz": "Ona totiž šla do kina.",
+        "zh": "她其實去看電影了。",
+        "targetForm": "totiž",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
     "topics": [
       "adverb"
     ],
     "sources": [
-      "L7p1"
+      "L7p1",
+      "L8p1"
     ],
     "id": "w_totiz",
     "units": [
@@ -28407,17 +28488,40 @@
         "targetForm": "bez",
         "origin": "textbook",
         "reviewed": false
+      },
+      {
+        "id": "w_bez_ex2",
+        "cz": "Piju kávu bez cukru.",
+        "zh": "我喝咖啡不加糖。",
+        "targetForm": "bez",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_bez_ex3",
+        "cz": "Nemůžu žít bez tebe.",
+        "zh": "沒有你我活不下去。",
+        "targetForm": "bez",
+        "origin": "textbook",
+        "reviewed": true
       }
     ],
     "topics": [
-      "place"
+      "place",
+      "prep"
     ],
     "sources": [
-      "L6"
+      "L6",
+      "L8p1"
     ],
     "id": "w_bez",
     "units": [
-      "u_place_03"
+      "u_place_03",
+      "u_prep_01"
+    ],
+    "grammarRefs": [
+      64,
+      68
     ]
   },
   {
@@ -29056,13 +29160,30 @@
         "origin": "textbook",
         "reviewed": false,
         "person": 1
+      },
+      {
+        "id": "w_bat_se_ex3",
+        "cz": "Bojím se velké vody.",
+        "zh": "我怕大水。",
+        "targetForm": "Bojím",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_bat_se_ex4",
+        "cz": "Bál jsem se zlého snu.",
+        "zh": "我怕做惡夢。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
       }
     ],
     "topics": [
       "verb"
     ],
     "sources": [
-      "L7p2"
+      "L7p2",
+      "L8p1"
     ],
     "id": "w_bat_se",
     "units": [
@@ -29073,7 +29194,8 @@
       13,
       15,
       35,
-      50
+      50,
+      65
     ]
   },
   {
@@ -30254,18 +30376,31 @@
         "targetForm": "zamilovaný",
         "origin": "textbook",
         "reviewed": false
+      },
+      {
+        "id": "w_zamilovany_ex2",
+        "cz": "Je do ní zamilovaný.",
+        "zh": "他愛上她了。",
+        "targetForm": "zamilovaný",
+        "origin": "textbook",
+        "reviewed": true
       }
     ],
     "topics": [
       "note"
     ],
     "sources": [
-      "L7p1"
+      "L7p1",
+      "L8p2"
     ],
     "id": "w_zamilovany",
     "units": [
       "u_note_03"
-    ]
+    ],
+    "grammarRefs": [
+      69
+    ],
+    "rekce": "do + 2. pád"
   },
   {
     "cz": "sledovat",
@@ -31147,6 +31282,4954 @@
     "id": "w_zverina",
     "units": [
       "u_note_01"
+    ]
+  },
+  {
+    "cz": "báseň",
+    "zh": "詩",
+    "en": "poem",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "báseň",
+        "gen": "básně",
+        "acc": "báseň",
+        "loc": "básni"
+      }
+    },
+    "topics": [
+      "study"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "note": "Znáš nějakou báseň od Petrarky?",
+    "id": "w_basen",
+    "units": [
+      "u_study_05"
+    ]
+  },
+  {
+    "cz": "bouřka",
+    "zh": "雷雨、暴風雨",
+    "en": "storm",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "bouřka",
+        "gen": "bouřky",
+        "acc": "bouřku",
+        "loc": "bouřce"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_bourka_ex1",
+        "cz": "Bojím se bouřky.",
+        "zh": "我怕打雷。",
+        "targetForm": "bouřky",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_bourka",
+    "units": [
+      "u_note_05"
+    ]
+  },
+  {
+    "cz": "cibulka",
+    "zh": "青蔥",
+    "en": "onion, scallion",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "cibulka",
+        "gen": "cibulky",
+        "acc": "cibulku",
+        "loc": "cibulce"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "note": "svazek cibulky 一把青蔥",
+    "id": "w_cibulka",
+    "units": [
+      "u_food_08"
+    ]
+  },
+  {
+    "cz": "cizina",
+    "zh": "國外",
+    "en": "foreign countries, abroad",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "cizina",
+        "gen": "ciziny",
+        "acc": "cizinu",
+        "loc": "cizině"
+      }
+    },
+    "topics": [
+      "travel"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "note": "jezdit do ciziny 出國・být v cizině 在國外",
+    "id": "w_cizina",
+    "units": [
+      "u_travel_05"
+    ]
+  },
+  {
+    "cz": "deko",
+    "zh": "十克（dkg）",
+    "en": "dekagramme",
+    "pos": "noun",
+    "gender": "n",
+    "declension": {
+      "sg": {
+        "nom": "deko",
+        "gen": "deka",
+        "acc": "deko",
+        "loc": "deku"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "note": "20 deka (dkg) pražské šunky 200 克火腿（+ 2 格）",
+    "id": "w_deko",
+    "units": [
+      "u_num_07"
+    ]
+  },
+  {
+    "cz": "hlas",
+    "zh": "聲音",
+    "en": "voice",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "hlas",
+        "gen": "hlasu",
+        "acc": "hlas",
+        "loc": "hlasu"
+      }
+    },
+    "topics": [
+      "people"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_hlas_ex1",
+        "cz": "Máte tak podobný hlas.",
+        "zh": "您的聲音好像。",
+        "targetForm": "hlas",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_hlas",
+    "units": [
+      "u_people_09"
+    ]
+  },
+  {
+    "cz": "hlavní město",
+    "zh": "首都",
+    "en": "capital",
+    "pos": "noun",
+    "gender": "n",
+    "declension": {
+      "sg": {
+        "nom": "hlavní město",
+        "gen": "hlavního města",
+        "acc": "hlavní město",
+        "loc": "hlavním městě"
+      }
+    },
+    "topics": [
+      "city"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_hlavni_mesto_ex1",
+        "cz": "Pojedeme do hlavního města Belgie, do Bruselu.",
+        "zh": "我們要去比利時的首都布魯塞爾。",
+        "targetForm": "hlavního",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "refs": null,
+    "id": "w_hlavni_mesto",
+    "units": [
+      "u_city_05"
+    ]
+  },
+  {
+    "cz": "hořčice",
+    "zh": "芥末",
+    "en": "mustard",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "hořčice",
+        "gen": "hořčice",
+        "acc": "hořčici",
+        "loc": "hořčici"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_horcice_ex1",
+        "cz": "párek bez hořčice",
+        "zh": "不加芥末的熱狗",
+        "targetForm": "hořčice",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_horcice",
+    "units": [
+      "u_food_08"
+    ]
+  },
+  {
+    "cz": "klášter",
+    "zh": "修道院",
+    "en": "monastery",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "klášter",
+        "gen": "kláštera",
+        "acc": "klášter",
+        "loc": "klášteře"
+      }
+    },
+    "topics": [
+      "city"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "第 2 格用 -a：do kláštera・Břevnovský klášter",
+    "id": "w_klaster",
+    "units": [
+      "u_city_05"
+    ]
+  },
+  {
+    "cz": "kolega",
+    "zh": "同事（男／女）",
+    "en": "colleague",
+    "pos": "noun",
+    "gender": "m",
+    "declension": {
+      "sg": {
+        "nom": "kolega",
+        "gen": "kolegy",
+        "acc": "kolegu",
+        "loc": "kolegovi"
+      }
+    },
+    "topics": [
+      "study"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_kolega_ex1",
+        "cz": "Vás ne, ale vaší kolegyně.",
+        "zh": "不是問您，是問您的同事。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "czFem": "kolegyně",
+    "id": "w_kolega",
+    "units": [
+      "u_study_05"
+    ]
+  },
+  {
+    "cz": "konec",
+    "zh": "結束、盡頭",
+    "en": "the end",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "konec",
+        "gen": "konce",
+        "acc": "konec",
+        "loc": "konci"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_konec_ex1",
+        "cz": "Kdy je konec semestru?",
+        "zh": "學期什麼時候結束？",
+        "targetForm": "konec",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_konec",
+    "units": [
+      "u_note_05"
+    ]
+  },
+  {
+    "cz": "kostel",
+    "zh": "教堂",
+    "en": "church",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "kostel",
+        "gen": "kostela",
+        "acc": "kostel",
+        "loc": "kostele"
+      }
+    },
+    "topics": [
+      "city"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "第 2 格用 -a：do kostela",
+    "id": "w_kostel",
+    "units": [
+      "u_city_05"
+    ]
+  },
+  {
+    "cz": "krajíc",
+    "zh": "（麵包）一片",
+    "en": "slice",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "krajíc",
+        "gen": "krajíce",
+        "acc": "krajíc",
+        "loc": "krajíci"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "note": "krajíc chleba（用刀切下的一片）",
+    "id": "w_krajic",
+    "units": [
+      "u_food_08"
+    ]
+  },
+  {
+    "cz": "kus",
+    "zh": "一塊",
+    "en": "a piece of",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "kus",
+        "gen": "kusu",
+        "acc": "kus",
+        "loc": "kusu"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_kus_ex1",
+        "cz": "kousek mléčné čokolády",
+        "zh": "一小塊牛奶巧克力",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "+ 2 格：kus sýra, kus chleba",
+    "alsoWritten": [
+      "kousek"
+    ],
+    "id": "w_kus",
+    "units": [
+      "u_food_08"
+    ]
+  },
+  {
+    "cz": "láhev",
+    "zh": "瓶子",
+    "en": "bottle",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "láhev",
+        "gen": "láhve",
+        "acc": "láhev",
+        "loc": "láhvi"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_lahev_ex1",
+        "cz": "láhev francouzského vína",
+        "zh": "一瓶法國酒",
+        "targetForm": "láhev",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_lahev",
+    "units": [
+      "u_food_08"
+    ]
+  },
+  {
+    "cz": "lékárna",
+    "zh": "藥局",
+    "en": "pharmacy",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "lékárna",
+        "gen": "lékárny",
+        "acc": "lékárnu",
+        "loc": "lékárně"
+      }
+    },
+    "topics": [
+      "city"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "drogerie 藥妝店",
+    "id": "w_lekarna",
+    "units": [
+      "u_city_05"
+    ]
+  },
+  {
+    "cz": "les",
+    "zh": "森林",
+    "en": "forest",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "les",
+        "gen": "lesa",
+        "acc": "les",
+        "loc": "lese"
+      }
+    },
+    "topics": [
+      "travel"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "第 2 格用 -a：do lesa。諺語 Jak se do lesa volá, tak se z lesa ozývá. 怎麼栽就怎麼收",
+    "id": "w_les",
+    "units": [
+      "u_travel_05"
+    ]
+  },
+  {
+    "cz": "malina",
+    "zh": "覆盆子",
+    "en": "raspberry",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "malina",
+        "gen": "maliny",
+        "acc": "malinu",
+        "loc": "malině"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "id": "w_malina",
+    "units": [
+      "u_food_08"
+    ]
+  },
+  {
+    "cz": "mejdan",
+    "zh": "派對（口語）",
+    "en": "party (coll.)",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "mejdan",
+        "gen": "mejdanu",
+        "acc": "mejdan",
+        "loc": "mejdanu"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_mejdan_ex1",
+        "cz": "V pátek jdu na mejdan.",
+        "zh": "週五我要去派對。",
+        "targetForm": "mejdan",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_mejdan",
+    "units": [
+      "u_note_05"
+    ]
+  },
+  {
+    "cz": "náhoda",
+    "zh": "巧合",
+    "en": "coincidence",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "náhoda",
+        "gen": "náhody",
+        "acc": "náhodu",
+        "loc": "náhodě"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_nahoda_ex1",
+        "cz": "To je ale náhoda!",
+        "zh": "好巧！",
+        "targetForm": "náhoda",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_nahoda_ex2",
+        "cz": "Nic není náhoda.",
+        "zh": "沒有什麼是巧合。",
+        "targetForm": "náhoda",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "náhodou 碰巧・nehoda 意外・úmyslně 故意",
+    "id": "w_nahoda",
+    "units": [
+      "u_note_05"
+    ]
+  },
+  {
+    "cz": "názor",
+    "zh": "意見、看法",
+    "en": "opinion",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "názor",
+        "gen": "názoru",
+        "acc": "názor",
+        "loc": "názoru"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_nazor_ex1",
+        "cz": "Podle mého názoru je to tak dobře.",
+        "zh": "依我看這樣很好。",
+        "targetForm": "názoru",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_nazor",
+    "units": [
+      "u_note_05"
+    ]
+  },
+  {
+    "cz": "nemocnice",
+    "zh": "醫院",
+    "en": "hospital",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "nemocnice",
+        "gen": "nemocnice",
+        "acc": "nemocnici",
+        "loc": "nemocnici"
+      }
+    },
+    "topics": [
+      "city"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "id": "w_nemocnice",
+    "units": [
+      "u_city_05"
+    ]
+  },
+  {
+    "cz": "nuda",
+    "zh": "無聊",
+    "en": "tedium, boredom",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "nuda",
+        "gen": "nudy",
+        "acc": "nudu",
+        "loc": "nudě"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_nuda_ex1",
+        "cz": "To je nuda!",
+        "zh": "真無聊！",
+        "targetForm": "nuda",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_nuda",
+    "units": [
+      "u_note_05"
+    ]
+  },
+  {
+    "cz": "okamžik",
+    "zh": "片刻",
+    "en": "moment, instant",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "okamžik",
+        "gen": "okamžiku",
+        "acc": "okamžik",
+        "loc": "okamžiku"
+      }
+    },
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_okamzik_ex1",
+        "cz": "Okamžik, hned to bude.",
+        "zh": "稍等，馬上好。",
+        "targetForm": "Okamžik",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_okamzik",
+    "units": [
+      "u_greet_08"
+    ]
+  },
+  {
+    "cz": "olej",
+    "zh": "油",
+    "en": "oil",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "olej",
+        "gen": "oleje",
+        "acc": "olej",
+        "loc": "oleji"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "note": "dva litry oleje",
+    "id": "w_olej",
+    "units": [
+      "u_food_08"
+    ]
+  },
+  {
+    "cz": "omáčka",
+    "zh": "醬汁",
+    "en": "sauce",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "omáčka",
+        "gen": "omáčky",
+        "acc": "omáčku",
+        "loc": "omáčce"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "id": "w_omacka",
+    "units": [
+      "u_food_08"
+    ]
+  },
+  {
+    "cz": "oříšek",
+    "zh": "榛果",
+    "en": "hazelnut",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "oříšek",
+        "gen": "oříšku",
+        "acc": "oříšek",
+        "loc": "oříšku"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_orisek",
+    "units": [
+      "u_food_08"
+    ]
+  },
+  {
+    "cz": "osoba",
+    "zh": "人（人物）",
+    "en": "person",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "osoba",
+        "gen": "osoby",
+        "acc": "osobu",
+        "loc": "osobě"
+      }
+    },
+    "topics": [
+      "people"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "note": "osobní 個人的・osobní zájmeno 人稱代名詞",
+    "id": "w_osoba",
+    "units": [
+      "u_people_09"
+    ]
+  },
+  {
+    "cz": "párek",
+    "zh": "熱狗、香腸",
+    "en": "hot dog",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "párek",
+        "gen": "párku",
+        "acc": "párek",
+        "loc": "párku"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "id": "w_parek",
+    "units": [
+      "u_food_08"
+    ]
+  },
+  {
+    "cz": "pečivo",
+    "zh": "麵包類",
+    "en": "bread, pastries",
+    "pos": "noun",
+    "gender": "n",
+    "declension": {
+      "sg": {
+        "nom": "pečivo",
+        "gen": "pečiva",
+        "acc": "pečivo",
+        "loc": "pečivu"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_pecivo",
+    "units": [
+      "u_food_09"
+    ]
+  },
+  {
+    "cz": "pepř",
+    "zh": "胡椒",
+    "en": "pepper",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "pepř",
+        "gen": "pepře",
+        "acc": "pepř",
+        "loc": "pepři"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_pepr_ex1",
+        "cz": "maso bez pepře",
+        "zh": "不加胡椒的肉",
+        "targetForm": "pepře",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_pepr",
+    "units": [
+      "u_food_09"
+    ]
+  },
+  {
+    "cz": "petržel",
+    "zh": "香芹",
+    "en": "parsley",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "petržel",
+        "gen": "petržele",
+        "acc": "petržel",
+        "loc": "petrželi"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_petrzel",
+    "units": [
+      "u_food_09"
+    ]
+  },
+  {
+    "cz": "pozdrav",
+    "zh": "問候",
+    "en": "greeting",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "pozdrav",
+        "gen": "pozdravu",
+        "acc": "pozdrav",
+        "loc": "pozdravu"
+      }
+    },
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_pozdrav_ex1",
+        "cz": "Máš pozdrav od toho mého kamaráda!",
+        "zh": "我那個朋友向你問好！",
+        "targetForm": "pozdrav",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_pozdrav",
+    "units": [
+      "u_greet_08"
+    ]
+  },
+  {
+    "cz": "prsten",
+    "zh": "戒指",
+    "en": "ring",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "prsten",
+        "gen": "prstenu",
+        "acc": "prsten",
+        "loc": "prstenu"
+      }
+    },
+    "topics": [
+      "thing"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "Pán prstenů 魔戒",
+    "id": "w_prsten",
+    "units": [
+      "u_thing_10"
+    ]
+  },
+  {
+    "cz": "příklad",
+    "zh": "例子",
+    "en": "example",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "příklad",
+        "gen": "příkladu",
+        "acc": "příklad",
+        "loc": "příkladu"
+      }
+    },
+    "topics": [
+      "study"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "například 例如",
+    "id": "w_priklad",
+    "units": [
+      "u_study_05"
+    ]
+  },
+  {
+    "cz": "rozhovor",
+    "zh": "對話、談話",
+    "en": "conversation",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "rozhovor",
+        "gen": "rozhovoru",
+        "acc": "rozhovor",
+        "loc": "rozhovoru"
+      }
+    },
+    "topics": [
+      "study"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_rozhovor_ex1",
+        "cz": "Děkuji za rozhovor.",
+        "zh": "謝謝你跟我談。",
+        "targetForm": "rozhovor",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "telefonický rozhovor 電話談話",
+    "id": "w_rozhovor",
+    "units": [
+      "u_study_05"
+    ]
+  },
+  {
+    "cz": "smysl",
+    "zh": "意義",
+    "en": "sense, meaning",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "smysl",
+        "gen": "smyslu",
+        "acc": "smysl",
+        "loc": "smyslu"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "note": "nesmysl 胡說",
+    "id": "w_smysl",
+    "units": [
+      "u_note_05"
+    ]
+  },
+  {
+    "cz": "sklenička",
+    "zh": "小杯子",
+    "en": "glass; jigger",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "sklenička",
+        "gen": "skleničky",
+        "acc": "skleničku",
+        "loc": "skleničce"
+      }
+    },
+    "topics": [
+      "thing"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "note": "sklenička vína",
+    "id": "w_sklenicka",
+    "units": [
+      "u_thing_10"
+    ]
+  },
+  {
+    "cz": "sůl",
+    "zh": "鹽",
+    "en": "salt",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "sůl",
+        "gen": "soli",
+        "acc": "sůl",
+        "loc": "soli"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "note": "不規則：trochu soli・vejce bez soli",
+    "id": "w_sul",
+    "units": [
+      "u_food_09"
+    ]
+  },
+  {
+    "cz": "svátek",
+    "zh": "節日；命名日",
+    "en": "holiday; name day",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "svátek",
+        "gen": "svátku",
+        "acc": "svátek",
+        "loc": "svátku"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_svatek_ex1",
+        "cz": "Kdy máš svátek?",
+        "zh": "你的命名日是哪天？",
+        "targetForm": "svátek",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "státní svátek 國定假日・svátky 假期",
+    "id": "w_svatek",
+    "units": [
+      "u_num_07"
+    ]
+  },
+  {
+    "cz": "svazek",
+    "zh": "一束、一把",
+    "en": "bundle",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "svazek",
+        "gen": "svazku",
+        "acc": "svazek",
+        "loc": "svazku"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "note": "svazek cibulky",
+    "id": "w_svazek",
+    "units": [
+      "u_food_09"
+    ]
+  },
+  {
+    "cz": "šálek",
+    "zh": "杯（陶瓷茶杯）",
+    "en": "cup",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "šálek",
+        "gen": "šálku",
+        "acc": "šálek",
+        "loc": "šálku"
+      }
+    },
+    "topics": [
+      "thing"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_salek_ex1",
+        "cz": "Každé ráno piju šálek černého čaje.",
+        "zh": "我每天早上喝一杯紅茶。",
+        "targetForm": "šálek",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_salek",
+    "units": [
+      "u_thing_10"
+    ]
+  },
+  {
+    "cz": "šlehačka",
+    "zh": "鮮奶油",
+    "en": "whipped cream",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "šlehačka",
+        "gen": "šlehačky",
+        "acc": "šlehačku",
+        "loc": "šlehačce"
+      }
+    },
+    "topics": [
+      "food"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_slehacka_ex1",
+        "cz": "Káva bez šlehačky.",
+        "zh": "不加鮮奶油的咖啡。",
+        "targetForm": "šlehačky",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_slehacka",
+    "units": [
+      "u_food_09"
+    ]
+  },
+  {
+    "cz": "talíř",
+    "zh": "盤子",
+    "en": "plate",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "talíř",
+        "gen": "talíře",
+        "acc": "talíř",
+        "loc": "talíři"
+      }
+    },
+    "topics": [
+      "thing"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "note": "talíř rajské polévky 一盤番茄湯",
+    "id": "w_talir",
+    "units": [
+      "u_thing_10"
+    ]
+  },
+  {
+    "cz": "tečka",
+    "zh": "句點",
+    "en": "full stop; dot",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "tečka",
+        "gen": "tečky",
+        "acc": "tečku",
+        "loc": "tečce"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_tecka_ex1",
+        "cz": "Nejsem doma a tečka!",
+        "zh": "我不在家，就這樣！",
+        "targetForm": "tečka",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_tecka",
+    "units": [
+      "u_note_05"
+    ]
+  },
+  {
+    "cz": "teta",
+    "zh": "阿姨、姑姑",
+    "en": "aunt",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "teta",
+        "gen": "tety",
+        "acc": "tetu",
+        "loc": "tetě"
+      }
+    },
+    "topics": [
+      "people"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_teta_ex1",
+        "cz": "Přijede teta z Ameriky.",
+        "zh": "阿姨要從美國來。",
+        "targetForm": "teta",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "Hanina teta（所有格形容詞）",
+    "id": "w_teta",
+    "units": [
+      "u_people_09"
+    ]
+  },
+  {
+    "cz": "tma",
+    "zh": "黑暗",
+    "en": "darkness",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "tma",
+        "gen": "tmy",
+        "acc": "tmu",
+        "loc": "tmě"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_tma_ex1",
+        "cz": "Bojím se tmy.",
+        "zh": "我怕黑。",
+        "targetForm": "tmy",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_tma",
+    "units": [
+      "u_note_05"
+    ]
+  },
+  {
+    "cz": "trh",
+    "zh": "市集",
+    "en": "market",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "trh",
+        "gen": "trhu",
+        "acc": "trh",
+        "loc": "trhu"
+      }
+    },
+    "topics": [
+      "city"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "Havelský trh",
+    "id": "w_trh",
+    "units": [
+      "u_city_05"
+    ]
+  },
+  {
+    "cz": "ubytování",
+    "zh": "住宿",
+    "en": "accommodation",
+    "pos": "noun",
+    "gender": "n",
+    "declension": {
+      "sg": {
+        "nom": "ubytování",
+        "gen": "ubytování",
+        "acc": "ubytování",
+        "loc": "ubytování"
+      }
+    },
+    "topics": [
+      "travel"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_ubytovani_ex1",
+        "cz": "Ještě nemá pro něho ubytování.",
+        "zh": "還沒幫他找到住處。",
+        "targetForm": "ubytování",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_ubytovani",
+    "units": [
+      "u_travel_05"
+    ]
+  },
+  {
+    "cz": "Velikonoce",
+    "zh": "復活節",
+    "en": "Easter",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "Velikonoce",
+        "gen": "Velikonoc",
+        "acc": "Velikonoce",
+        "loc": "Velikonocích"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_velikonoce_ex1",
+        "cz": "Kdy budou Velikonoce?",
+        "zh": "復活節是什麼時候？",
+        "targetForm": "Velikonoce",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "只有複數",
+    "pluraleTantum": true,
+    "id": "w_velikonoce",
+    "units": [
+      "u_num_07"
+    ]
+  },
+  {
+    "cz": "voják",
+    "zh": "士兵",
+    "en": "soldier",
+    "pos": "noun",
+    "gender": "m",
+    "declension": {
+      "sg": {
+        "nom": "voják",
+        "gen": "vojáka",
+        "acc": "vojáka",
+        "loc": "vojákovi"
+      }
+    },
+    "topics": [
+      "people"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "Dobrý voják Švejk 好兵帥克",
+    "id": "w_vojak",
+    "units": [
+      "u_people_09"
+    ]
+  },
+  {
+    "cz": "vrátný",
+    "zh": "門衛（男／女）",
+    "en": "porter",
+    "pos": "noun",
+    "gender": "m",
+    "declension": {
+      "sg": {
+        "nom": "vrátný",
+        "gen": "vrátného",
+        "acc": "vrátného",
+        "loc": "vrátném"
+      }
+    },
+    "topics": [
+      "people"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "形容詞型名詞；vrátnice 警衛室",
+    "czFem": "vrátná",
+    "id": "w_vratny",
+    "units": [
+      "u_people_09"
+    ]
+  },
+  {
+    "cz": "vzkaz",
+    "zh": "留言",
+    "en": "message",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "vzkaz",
+        "gen": "vzkazu",
+        "acc": "vzkaz",
+        "loc": "vzkazu"
+      }
+    },
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_vzkaz_ex1",
+        "cz": "Ráda vyřídím váš vzkaz.",
+        "zh": "我很樂意轉達您的留言。",
+        "targetForm": "vzkaz",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "vyřídit vzkaz 轉達留言・vzkaz（給某人的留言）× zpráva（訊息、新聞）。字族 -kaz：rozkaz 命令、zákaz 禁止、průkaz 證件",
+    "id": "w_vzkaz",
+    "units": [
+      "u_greet_08"
+    ]
+  },
+  {
+    "cz": "země",
+    "zh": "國家；土地、地球",
+    "en": "country; earth",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "země",
+        "gen": "země",
+        "acc": "zemi",
+        "loc": "zemi"
+      }
+    },
+    "topics": [
+      "travel"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_zeme_ex1",
+        "cz": "Z které země jste?",
+        "zh": "您來自哪個國家？",
+        "targetForm": "země",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_zeme",
+    "units": [
+      "u_travel_05"
+    ]
+  },
+  {
+    "cz": "žert",
+    "zh": "玩笑",
+    "en": "joke",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "žert",
+        "gen": "žertu",
+        "acc": "žert",
+        "loc": "žertu"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "Žert（Kundera 的小說）",
+    "id": "w_zert",
+    "units": [
+      "u_note_05"
+    ]
+  },
+  {
+    "cz": "blázen",
+    "zh": "瘋子",
+    "en": "madman, fool",
+    "pos": "noun",
+    "gender": "m",
+    "declension": {
+      "sg": {
+        "nom": "blázen",
+        "gen": "blázna",
+        "acc": "blázna",
+        "loc": "bláznovi"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_blazen_ex1",
+        "cz": "Ty jsi ale blázen!",
+        "zh": "你真是瘋子！",
+        "targetForm": "blázen",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_blazen_ex2",
+        "cz": "Jsem do tebe blázen.",
+        "zh": "我為你瘋狂。",
+        "targetForm": "blázen",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "blázinec 精神病院・bláznivé počasí 瘋狂的天氣",
+    "id": "w_blazen",
+    "units": [
+      "u_note_06"
+    ]
+  },
+  {
+    "cz": "únor",
+    "zh": "二月",
+    "en": "February",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "únor",
+        "gen": "února",
+        "acc": "únor",
+        "loc": "únoru"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "日期：…února",
+    "id": "w_unor",
+    "units": [
+      "u_num_07"
+    ]
+  },
+  {
+    "cz": "březen",
+    "zh": "三月",
+    "en": "March",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "březen",
+        "gen": "března",
+        "acc": "březen",
+        "loc": "březnu"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "日期：…března",
+    "id": "w_brezen",
+    "units": [
+      "u_num_07"
+    ]
+  },
+  {
+    "cz": "duben",
+    "zh": "四月",
+    "en": "April",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "duben",
+        "gen": "dubna",
+        "acc": "duben",
+        "loc": "dubnu"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "日期：…dubna",
+    "id": "w_duben",
+    "units": [
+      "u_num_07"
+    ]
+  },
+  {
+    "cz": "květen",
+    "zh": "五月",
+    "en": "May",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "květen",
+        "gen": "května",
+        "acc": "květen",
+        "loc": "květnu"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "日期：…května",
+    "id": "w_kveten",
+    "units": [
+      "u_num_07"
+    ]
+  },
+  {
+    "cz": "červen",
+    "zh": "六月",
+    "en": "June",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "červen",
+        "gen": "června",
+        "acc": "červen",
+        "loc": "červnu"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "日期：…června",
+    "id": "w_cerven",
+    "units": [
+      "u_num_07"
+    ]
+  },
+  {
+    "cz": "červenec",
+    "zh": "七月",
+    "en": "July",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "červenec",
+        "gen": "července",
+        "acc": "červenec",
+        "loc": "červenci"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "日期：…července",
+    "id": "w_cervenec",
+    "units": [
+      "u_num_07"
+    ]
+  },
+  {
+    "cz": "srpen",
+    "zh": "八月",
+    "en": "August",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "srpen",
+        "gen": "srpna",
+        "acc": "srpen",
+        "loc": "srpnu"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "日期：…srpna",
+    "id": "w_srpen",
+    "units": [
+      "u_num_07"
+    ]
+  },
+  {
+    "cz": "říjen",
+    "zh": "十月",
+    "en": "October",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "říjen",
+        "gen": "října",
+        "acc": "říjen",
+        "loc": "říjnu"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "日期：…října",
+    "id": "w_rijen",
+    "units": [
+      "u_num_08"
+    ]
+  },
+  {
+    "cz": "listopad",
+    "zh": "十一月",
+    "en": "November",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "listopad",
+        "gen": "listopadu",
+        "acc": "listopad",
+        "loc": "listopadu"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "日期：…listopadu（例外：-u）",
+    "id": "w_listopad",
+    "units": [
+      "u_num_08"
+    ]
+  },
+  {
+    "cz": "prosinec",
+    "zh": "十二月",
+    "en": "December",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "prosinec",
+        "gen": "prosince",
+        "acc": "prosinec",
+        "loc": "prosinci"
+      }
+    },
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "日期：…prosince",
+    "id": "w_prosinec",
+    "units": [
+      "u_num_08"
+    ]
+  },
+  {
+    "cz": "základní škola",
+    "zh": "小學",
+    "en": "elementary school",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "základní škola",
+        "gen": "základní školy",
+        "acc": "základní školu",
+        "loc": "základní škole"
+      }
+    },
+    "topics": [
+      "study"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "id": "w_zakladni_skola",
+    "units": [
+      "u_study_05"
+    ]
+  },
+  {
+    "cz": "zimní stadion",
+    "zh": "冰上運動場",
+    "en": "winter stadium",
+    "pos": "noun",
+    "gender": "mi",
+    "declension": {
+      "sg": {
+        "nom": "zimní stadion",
+        "gen": "zimního stadionu",
+        "acc": "zimní stadion",
+        "loc": "zimním stadionu"
+      }
+    },
+    "topics": [
+      "city"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "id": "w_zimni_stadion",
+    "units": [
+      "u_city_05"
+    ]
+  },
+  {
+    "cz": "zoologická zahrada",
+    "zh": "動物園",
+    "en": "zoo",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "zoologická zahrada",
+        "gen": "zoologické zahrady",
+        "acc": "zoologickou zahradu",
+        "loc": "zoologické zahradě"
+      }
+    },
+    "topics": [
+      "city"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "botanická zahrada 植物園",
+    "id": "w_zoologicka_zahrada",
+    "units": [
+      "u_city_05"
+    ]
+  },
+  {
+    "cz": "válka",
+    "zh": "戰爭",
+    "en": "war",
+    "pos": "noun",
+    "gender": "f",
+    "declension": {
+      "sg": {
+        "nom": "válka",
+        "gen": "války",
+        "acc": "válku",
+        "loc": "válce"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "id": "w_valka",
+    "units": [
+      "u_note_06"
+    ]
+  },
+  {
+    "cz": "heslo",
+    "zh": "密碼；口號",
+    "en": "password",
+    "pos": "noun",
+    "gender": "n",
+    "declension": {
+      "sg": {
+        "nom": "heslo",
+        "gen": "hesla",
+        "acc": "heslo",
+        "loc": "heslu"
+      }
+    },
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_heslo_ex1",
+        "cz": "Zapomněla jsem heslo.",
+        "zh": "我忘了密碼。",
+        "targetForm": "heslo",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_heslo",
+    "units": [
+      "u_note_06"
+    ]
+  },
+  {
+    "cz": "dostat",
+    "zh": "收到、得到",
+    "en": "to receive, to get",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "dostávat",
+      "verbClass": 4,
+      "groups": [
+        "class4"
+      ],
+      "present": [
+        "dostanu",
+        "dostaneš",
+        "dostane",
+        "dostaneme",
+        "dostanete",
+        "dostanou"
+      ],
+      "negation": "nedostanu",
+      "reflexive": null
+    },
+    "rekce": "+ 4. pád；od + 2. pád（從誰）",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_dostat_ex1",
+        "cz": "Dostal jsem mail od kamarádky z Anglie.",
+        "zh": "我收到英國朋友的信。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "grammarRefs": [
+      64
+    ],
+    "id": "w_dostat",
+    "units": [
+      "u_verb_class4_05"
+    ]
+  },
+  {
+    "cz": "lhát",
+    "zh": "說謊",
+    "en": "to lie",
+    "pos": "verb",
+    "verb": {
+      "aspect": "impf",
+      "pair": "—",
+      "verbClass": 4,
+      "groups": [
+        "class4"
+      ],
+      "present": [
+        "lžu",
+        "lžeš",
+        "lže",
+        "lžeme",
+        "lžete",
+        "lžou"
+      ],
+      "negation": "nelžu",
+      "reflexive": null
+    },
+    "rekce": "(不及物)",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_lhat_ex1",
+        "cz": "Maminka musela lhát.",
+        "zh": "媽媽只好說謊。",
+        "targetForm": "lhát",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "過去 lhal・lhář/ka 騙子・samá lež 全是謊話",
+    "grammarRefs": [
+      60
+    ],
+    "id": "w_lhat",
+    "units": [
+      "u_verb_class4_05"
+    ]
+  },
+  {
+    "cz": "omlouvat se",
+    "zh": "道歉",
+    "en": "to apologize",
+    "pos": "verb",
+    "verb": {
+      "aspect": "impf",
+      "pair": "omluvit se",
+      "verbClass": 1,
+      "groups": [
+        "class1",
+        "reflexive"
+      ],
+      "present": [
+        "omlouvám se",
+        "omlouváš se",
+        "omlouvá se",
+        "omlouváme se",
+        "omlouváte se",
+        "omlouvají se"
+      ],
+      "negation": "neomlouvám se",
+      "reflexive": "se"
+    },
+    "rekce": "+ 3. pád；za + 4. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_omlouvat_se_ex1",
+        "cz": "Moc se omlouvám, ale Hanka není doma.",
+        "zh": "很抱歉，Hanka 不在家。",
+        "targetForm": "omlouvám",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "omluvenka 請假單",
+    "id": "w_omlouvat_se",
+    "units": [
+      "u_verb_class1_03",
+      "u_verb_reflexive_02"
+    ]
+  },
+  {
+    "cz": "oslavovat",
+    "zh": "慶祝",
+    "en": "to celebrate",
+    "pos": "verb",
+    "verb": {
+      "aspect": "impf",
+      "pair": "oslavit",
+      "verbClass": 3,
+      "groups": [
+        "class3"
+      ],
+      "present": [
+        "oslavuju",
+        "oslavuješ",
+        "oslavuje",
+        "oslavujeme",
+        "oslavujete",
+        "oslavujou"
+      ],
+      "negation": "neoslavuju",
+      "reflexive": null
+    },
+    "rekce": "+ 4. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_oslavovat_ex1",
+        "cz": "Kamarádka oslavuje narozeniny.",
+        "zh": "朋友在慶生。",
+        "targetForm": "oslavuje",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "oslava 慶祝會",
+    "id": "w_oslavovat",
+    "units": [
+      "u_verb_class3_03"
+    ]
+  },
+  {
+    "cz": "sednout si",
+    "zh": "坐下；去喝一杯",
+    "en": "to sit down; go for a drink",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "sedat si",
+      "verbClass": 4,
+      "groups": [
+        "class4",
+        "reflexive"
+      ],
+      "present": [
+        "sednu si",
+        "sedneš si",
+        "sedne si",
+        "sedneme si",
+        "sednete si",
+        "sednou si"
+      ],
+      "negation": "nesednu si",
+      "reflexive": "si"
+    },
+    "rekce": "na + 4. pád（坐到…上）",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_sednout_si_ex1",
+        "cz": "Půjdeme si někam sednout?",
+        "zh": "要不要找個地方坐坐？",
+        "targetForm": "sednout",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_sednout_si_ex2",
+        "cz": "Sedněte si, prosím.",
+        "zh": "請坐。",
+        "targetForm": "Sedněte",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "Sedím na židli（6 格，狀態）× Sednu si na židli（4 格，動作）",
+    "id": "w_sednout_si",
+    "units": [
+      "u_verb_class4_05",
+      "u_verb_reflexive_02"
+    ]
+  },
+  {
+    "cz": "sejít se",
+    "zh": "碰面",
+    "en": "to meet",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "scházet se",
+      "verbClass": 4,
+      "groups": [
+        "class4",
+        "reflexive"
+      ],
+      "present": [
+        "sejdu se",
+        "sejdeš se",
+        "sejde se",
+        "sejdeme se",
+        "sejdete se",
+        "sejdou se"
+      ],
+      "negation": "nesejdu se",
+      "reflexive": "se"
+    },
+    "rekce": "s + 7. pád；u + 2. pád（在哪）",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_sejit_se_ex1",
+        "cz": "Sejdeme se u divadla v půl osmé.",
+        "zh": "七點半在劇院碰面。",
+        "targetForm": "Sejdeme",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "過去 sešli jsme se",
+    "grammarRefs": [
+      67
+    ],
+    "id": "w_sejit_se",
+    "units": [
+      "u_verb_class4_05",
+      "u_verb_reflexive_02"
+    ]
+  },
+  {
+    "cz": "splést se",
+    "zh": "弄錯",
+    "en": "to make a mistake",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "plést se",
+      "verbClass": 4,
+      "groups": [
+        "class4",
+        "reflexive"
+      ],
+      "present": [
+        "spletu se",
+        "spleteš se",
+        "splete se",
+        "spleteme se",
+        "spletete se",
+        "spletou se"
+      ],
+      "negation": "nespletu se",
+      "reflexive": "se"
+    },
+    "rekce": "(不及物)",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_splest_se_ex1",
+        "cz": "Já jsem se nějak spletla.",
+        "zh": "我好像搞錯了。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "過去 spletl se・plést 編織",
+    "grammarRefs": [
+      60
+    ],
+    "id": "w_splest_se",
+    "units": [
+      "u_verb_class4_05",
+      "u_verb_reflexive_02"
+    ]
+  },
+  {
+    "cz": "vrátit se",
+    "zh": "回來",
+    "en": "to return",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "vracet se",
+      "verbClass": 2,
+      "groups": [
+        "class2",
+        "reflexive"
+      ],
+      "present": [
+        "vrátím se",
+        "vrátíš se",
+        "vrátí se",
+        "vrátíme se",
+        "vrátíte se",
+        "vrátí se"
+      ],
+      "negation": "nevrátím se",
+      "reflexive": "se"
+    },
+    "rekce": "z + 2. pád；do + 2. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_vratit_se_ex1",
+        "cz": "Vrátím se z výletu až v neděli večer.",
+        "zh": "我要到週日晚上才會從旅行回來。",
+        "targetForm": "Vrátím",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_vratit_se",
+    "units": [
+      "u_verb_class2_05",
+      "u_verb_reflexive_02"
+    ]
+  },
+  {
+    "cz": "vypadat",
+    "zh": "看起來",
+    "en": "to look like",
+    "pos": "verb",
+    "verb": {
+      "aspect": "impf",
+      "pair": "—",
+      "verbClass": 1,
+      "groups": [
+        "class1"
+      ],
+      "present": [
+        "vypadám",
+        "vypadáš",
+        "vypadá",
+        "vypadáme",
+        "vypadáte",
+        "vypadají"
+      ],
+      "negation": "nevypadám",
+      "reflexive": null
+    },
+    "rekce": "+ 副詞 / jako + 1. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_vypadat_ex1",
+        "cz": "Vypadáš skvěle.",
+        "zh": "你看起來很棒。",
+        "targetForm": "Vypadáš",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_vypadat",
+    "units": [
+      "u_verb_class1_03"
+    ]
+  },
+  {
+    "cz": "vyřídit",
+    "zh": "轉達；處理",
+    "en": "to convey, pass on",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "vyřizovat",
+      "verbClass": 2,
+      "groups": [
+        "class2"
+      ],
+      "present": [
+        "vyřídím",
+        "vyřídíš",
+        "vyřídí",
+        "vyřídíme",
+        "vyřídíte",
+        "vyřídí"
+      ],
+      "negation": "nevyřídím",
+      "reflexive": null
+    },
+    "rekce": "+ 3. pád（給誰）+ 4. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_vyridit_ex1",
+        "cz": "Můžu něco vyřídit?",
+        "zh": "需要我轉達什麼嗎？",
+        "targetForm": "vyřídit",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_vyridit_ex2",
+        "cz": "Mohla byste jí vyřídit, že jsem volal?",
+        "zh": "可以請您轉告她我打過來嗎？",
+        "targetForm": "vyřídit",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_vyridit",
+    "units": [
+      "u_verb_class2_05"
+    ]
+  },
+  {
+    "cz": "začít",
+    "zh": "開始",
+    "en": "to start, begin",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "začínat",
+      "verbClass": 4,
+      "groups": [
+        "class4"
+      ],
+      "present": [
+        "začnu",
+        "začneš",
+        "začne",
+        "začneme",
+        "začnete",
+        "začnou"
+      ],
+      "negation": "nezačnu",
+      "reflexive": null
+    },
+    "rekce": "+ 4. pád / + 原形動詞",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_zacit_ex1",
+        "cz": "Už začal fotbal?",
+        "zh": "足球開始了嗎？",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "過去 začal",
+    "grammarRefs": [
+      60
+    ],
+    "id": "w_zacit",
+    "units": [
+      "u_verb_class4_05"
+    ]
+  },
+  {
+    "cz": "zamilovat se",
+    "zh": "愛上",
+    "en": "to fall in love",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "—",
+      "verbClass": 3,
+      "groups": [
+        "class3",
+        "reflexive"
+      ],
+      "present": [
+        "zamiluju se",
+        "zamiluješ se",
+        "zamiluje se",
+        "zamilujeme se",
+        "zamilujete se",
+        "zamilujou se"
+      ],
+      "negation": "nezamiluju se",
+      "reflexive": "se"
+    },
+    "rekce": "do + 2. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_zamilovat_se_ex1",
+        "cz": "Zamilovala jsem se do hlavního herce.",
+        "zh": "我愛上了男主角。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "zamilovaný do + 2. pád",
+    "grammarRefs": [
+      69
+    ],
+    "id": "w_zamilovat_se",
+    "units": [
+      "u_verb_class3_03",
+      "u_verb_reflexive_02"
+    ]
+  },
+  {
+    "cz": "zapomenout",
+    "zh": "忘記",
+    "en": "to forget",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "zapomínat",
+      "verbClass": 4,
+      "groups": [
+        "class4"
+      ],
+      "present": [
+        "zapomenu",
+        "zapomeneš",
+        "zapomene",
+        "zapomeneme",
+        "zapomenete",
+        "zapomenou"
+      ],
+      "negation": "nezapomenu",
+      "reflexive": null
+    },
+    "rekce": "+ 4. pád；na + 4. pád（忘了某人／某事）",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_zapomenout_ex1",
+        "cz": "Zapomněla jsem na jeho narozeniny.",
+        "zh": "我忘了他的生日。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "過去 zapomněl。zapomenout na Toma 忘了 Tom × zapomenout Toma 把 Tom 忘在某處",
+    "grammarRefs": [
+      60
+    ],
+    "id": "w_zapomenout",
+    "units": [
+      "u_verb_class4_05"
+    ]
+  },
+  {
+    "cz": "zbláznit se",
+    "zh": "發瘋",
+    "en": "to go mad",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "—",
+      "verbClass": 2,
+      "groups": [
+        "class2",
+        "reflexive"
+      ],
+      "present": [
+        "zblázním se",
+        "zblázníš se",
+        "zblázní se",
+        "zblázníme se",
+        "zblázníte se",
+        "zblázní se"
+      ],
+      "negation": "nezblázním se",
+      "reflexive": "se"
+    },
+    "rekce": "(不及物)",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_zblaznit_se_ex1",
+        "cz": "Ty ses zbláznila!",
+        "zh": "你瘋了！",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "Co blázníš? 你在發什麼神經",
+    "id": "w_zblaznit_se",
+    "units": [
+      "u_verb_class2_05",
+      "u_verb_reflexive_02"
+    ]
+  },
+  {
+    "cz": "všimnout si",
+    "zh": "注意到",
+    "en": "to notice",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "všímat si",
+      "verbClass": 4,
+      "groups": [
+        "class4",
+        "reflexive"
+      ],
+      "present": [
+        "všimnu si",
+        "všimneš si",
+        "všimne si",
+        "všimneme si",
+        "všimnete si",
+        "všimnou si"
+      ],
+      "negation": "nevšimnu si",
+      "reflexive": "si"
+    },
+    "rekce": "+ 2. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_vsimnout_si_ex1",
+        "cz": "Nevšimla jsem si, že jsi přišel.",
+        "zh": "我沒注意到你來了。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "過去 všiml / všimnul si",
+    "grammarRefs": [
+      60,
+      65
+    ],
+    "id": "w_vsimnout_si",
+    "units": [
+      "u_verb_class4_05",
+      "u_verb_reflexive_02"
+    ]
+  },
+  {
+    "cz": "vážit si",
+    "zh": "尊敬",
+    "en": "to respect",
+    "pos": "verb",
+    "verb": {
+      "aspect": "impf",
+      "pair": "—",
+      "verbClass": 2,
+      "groups": [
+        "class2",
+        "reflexive"
+      ],
+      "present": [
+        "vážím si",
+        "vážíš si",
+        "váží si",
+        "vážíme si",
+        "vážíte si",
+        "váží si"
+      ],
+      "negation": "nevážím si",
+      "reflexive": "si"
+    },
+    "rekce": "+ 2. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_vazit_si_ex1",
+        "cz": "Vážím si pana profesora.",
+        "zh": "我尊敬教授。",
+        "targetForm": "Vážím",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "vážit（不加 si）＝秤重",
+    "grammarRefs": [
+      65
+    ],
+    "id": "w_vazit_si",
+    "units": [
+      "u_verb_class2_05",
+      "u_verb_reflexive_02"
+    ]
+  },
+  {
+    "cz": "účastnit se",
+    "zh": "參加",
+    "en": "to take part",
+    "pos": "verb",
+    "verb": {
+      "aspect": "impf",
+      "pair": "zúčastnit se",
+      "verbClass": 2,
+      "groups": [
+        "class2",
+        "reflexive"
+      ],
+      "present": [
+        "účastním se",
+        "účastníš se",
+        "účastní se",
+        "účastníme se",
+        "účastníte se",
+        "účastní se"
+      ],
+      "negation": "neúčastním se",
+      "reflexive": "se"
+    },
+    "rekce": "+ 2. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_ucastnit_se_ex1",
+        "cz": "Účastním se kurzu.",
+        "zh": "我參加課程。",
+        "targetForm": "Účastním",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "část 部分",
+    "grammarRefs": [
+      65
+    ],
+    "id": "w_ucastnit_se",
+    "units": [
+      "u_verb_class2_05",
+      "u_verb_reflexive_02"
+    ]
+  },
+  {
+    "cz": "pozvat",
+    "zh": "邀請",
+    "en": "to invite",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "zvát",
+      "verbClass": 4,
+      "groups": [
+        "class4"
+      ],
+      "present": [
+        "pozvu",
+        "pozveš",
+        "pozve",
+        "pozveme",
+        "pozvete",
+        "pozvou"
+      ],
+      "negation": "nepozvu",
+      "reflexive": null
+    },
+    "rekce": "+ 4. pád；na / do + 4./2. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_pozvat_ex1",
+        "cz": "Kamarádka tě asi nepozvala.",
+        "zh": "朋友大概沒邀你。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "zvát – zvu：Zvu tě. 我請客",
+    "id": "w_pozvat",
+    "units": [
+      "u_verb_class4_05"
+    ]
+  },
+  {
+    "cz": "přijet",
+    "zh": "到達、（搭車）來",
+    "en": "to come, arrive",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "přijíždět",
+      "verbClass": 4,
+      "groups": [
+        "class4"
+      ],
+      "present": [
+        "přijedu",
+        "přijedeš",
+        "přijede",
+        "přijedeme",
+        "přijedete",
+        "přijedou"
+      ],
+      "negation": "nepřijedu",
+      "reflexive": null
+    },
+    "rekce": "z + 2. pád；do + 2. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_prijet_ex1",
+        "cz": "Přijede teta z Ameriky.",
+        "zh": "阿姨要從美國來。",
+        "targetForm": "Přijede",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_prijet",
+    "units": [
+      "u_verb_class4_06"
+    ]
+  },
+  {
+    "cz": "přijmout",
+    "zh": "接受",
+    "en": "to accept, admit",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "přijímat",
+      "verbClass": 4,
+      "groups": [
+        "class4"
+      ],
+      "present": [
+        "přijmu",
+        "přijmeš",
+        "přijme",
+        "přijmeme",
+        "přijmete",
+        "přijmou"
+      ],
+      "negation": "nepřijmu",
+      "reflexive": null
+    },
+    "rekce": "+ 4. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_prijmout_ex1",
+        "cz": "Přijal mou žádost.",
+        "zh": "他接受了我的申請。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "過去 přijal・přijímací zkouška 入學考試・přijímač 接收器",
+    "grammarRefs": [
+      60
+    ],
+    "id": "w_prijmout",
+    "units": [
+      "u_verb_class4_06"
+    ]
+  },
+  {
+    "cz": "nakupovat",
+    "zh": "採購",
+    "en": "to shop",
+    "pos": "verb",
+    "verb": {
+      "aspect": "impf",
+      "pair": "nakoupit",
+      "verbClass": 3,
+      "groups": [
+        "class3"
+      ],
+      "present": [
+        "nakupuju",
+        "nakupuješ",
+        "nakupuje",
+        "nakupujeme",
+        "nakupujete",
+        "nakupujou"
+      ],
+      "negation": "nenakupuju",
+      "reflexive": null
+    },
+    "rekce": "+ 4. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_nakupovat_ex1",
+        "cz": "Co nakupujou Hanna a Juan?",
+        "zh": "Hanna 和 Juan 在買什麼？",
+        "targetForm": "nakupujou",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "jít na nákup 去購物",
+    "grammarRefs": [
+      71
+    ],
+    "id": "w_nakupovat",
+    "units": [
+      "u_verb_class3_03"
+    ]
+  },
+  {
+    "cz": "letět",
+    "zh": "飛",
+    "en": "to fly",
+    "pos": "verb",
+    "verb": {
+      "aspect": "impf",
+      "pair": "—",
+      "verbClass": 2,
+      "groups": [
+        "class2"
+      ],
+      "present": [
+        "letím",
+        "letíš",
+        "letí",
+        "letíme",
+        "letíte",
+        "letí"
+      ],
+      "negation": "neletím",
+      "reflexive": null
+    },
+    "rekce": "do + 2. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_letet_ex1",
+        "cz": "Zítra poletím do Prahy.",
+        "zh": "明天我要飛去布拉格。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "未來 poletím（前綴 po-）",
+    "grammarRefs": [
+      61
+    ],
+    "id": "w_letet",
+    "units": [
+      "u_verb_class2_05"
+    ]
+  },
+  {
+    "cz": "stát se",
+    "zh": "發生；成為",
+    "en": "to happen; to become",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "stávat se",
+      "verbClass": 4,
+      "groups": [
+        "class4",
+        "reflexive"
+      ],
+      "present": [
+        "stanu se",
+        "staneš se",
+        "stane se",
+        "staneme se",
+        "stanete se",
+        "stanou se"
+      ],
+      "negation": "nestanu se",
+      "reflexive": "se"
+    },
+    "rekce": "(第 3 人稱) / + 7. pád（成為）",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_stat_se_ex1",
+        "cz": "Co se stalo?",
+        "zh": "發生什麼事了？",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "stát 站",
+    "grammarRefs": [
+      59
+    ],
+    "id": "w_stat_se",
+    "units": [
+      "u_verb_class4_06",
+      "u_verb_reflexive_02"
+    ]
+  },
+  {
+    "cz": "vyhrát",
+    "zh": "贏",
+    "en": "to win",
+    "pos": "verb",
+    "verb": {
+      "aspect": "pf",
+      "pair": "vyhrávat",
+      "verbClass": 4,
+      "groups": [
+        "class4"
+      ],
+      "present": [
+        "vyhraju",
+        "vyhraješ",
+        "vyhraje",
+        "vyhrajeme",
+        "vyhrajete",
+        "vyhrajou"
+      ],
+      "negation": "nevyhraju",
+      "reflexive": null
+    },
+    "rekce": "+ 4. pád",
+    "topics": [
+      "verb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_vyhrat_ex1",
+        "cz": "Kdo vyhraje?",
+        "zh": "誰會贏？",
+        "targetForm": "vyhraje",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_vyhrat",
+    "units": [
+      "u_verb_class4_06"
+    ]
+  },
+  {
+    "cz": "bezvadný",
+    "zh": "完美的",
+    "en": "perfect",
+    "pos": "adj",
+    "adjForms": {
+      "m": "bezvadný",
+      "f": "bezvadná",
+      "n": "bezvadné"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_bezvadny_ex1",
+        "cz": "To je bezvadné!",
+        "zh": "太棒了！",
+        "targetForm": "bezvadné",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "← bez vady；vadný 有瑕疵的",
+    "id": "w_bezvadny",
+    "units": [
+      "u_adj_10"
+    ]
+  },
+  {
+    "cz": "čínský",
+    "zh": "中國的",
+    "en": "Chinese",
+    "pos": "adj",
+    "adjForms": {
+      "m": "čínský",
+      "f": "čínská",
+      "n": "čínské"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_cinsky_ex1",
+        "cz": "do čínské restaurace",
+        "zh": "去中國餐廳",
+        "targetForm": "čínské",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_cinsky",
+    "units": [
+      "u_adj_10"
+    ]
+  },
+  {
+    "cz": "hodný",
+    "zh": "好心的、乖的",
+    "en": "good, well-behaved",
+    "pos": "adj",
+    "adjForms": {
+      "m": "hodný",
+      "f": "hodná",
+      "n": "hodné"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_hodny_ex1",
+        "cz": "Buďte tak hodný…",
+        "zh": "可以麻煩您…（請求幫忙）",
+        "targetForm": "hodný",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_hodny",
+    "units": [
+      "u_adj_10"
+    ]
+  },
+  {
+    "cz": "laskavý",
+    "zh": "親切的",
+    "en": "kind, good",
+    "pos": "adj",
+    "adjForms": {
+      "m": "laskavý",
+      "f": "laskavá",
+      "n": "laskavé"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_laskavy",
+    "units": [
+      "u_adj_10"
+    ]
+  },
+  {
+    "cz": "lepší",
+    "zh": "比較好的",
+    "en": "better",
+    "pos": "adj",
+    "adjForms": {
+      "m": "lepší",
+      "f": "lepší",
+      "n": "lepší"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_lepsi_ex1",
+        "cz": "Máš lepší nápad?",
+        "zh": "你有更好的主意？",
+        "targetForm": "lepší",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "dobrý – lepší – nejlepší",
+    "id": "w_lepsi",
+    "units": [
+      "u_adj_10"
+    ]
+  },
+  {
+    "cz": "nemocný",
+    "zh": "生病的",
+    "en": "sick",
+    "pos": "adj",
+    "adjForms": {
+      "m": "nemocný",
+      "f": "nemocná",
+      "n": "nemocné"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_nemocny_ex1",
+        "cz": "Minulý týden jsem byla nemocná.",
+        "zh": "上週我生病了。",
+        "targetForm": "nemocná",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_nemocny",
+    "units": [
+      "u_adj_10"
+    ]
+  },
+  {
+    "cz": "nesmělý",
+    "zh": "害羞的",
+    "en": "shy, diffident",
+    "pos": "adj",
+    "adjForms": {
+      "m": "nesmělý",
+      "f": "nesmělá",
+      "n": "nesmělé"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_nesmely",
+    "units": [
+      "u_adj_10"
+    ]
+  },
+  {
+    "cz": "podobný",
+    "zh": "相似的",
+    "en": "similar",
+    "pos": "adj",
+    "adjForms": {
+      "m": "podobný",
+      "f": "podobná",
+      "n": "podobné"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_podobny_ex1",
+        "cz": "Máte tak podobný hlas.",
+        "zh": "您的聲音好像。",
+        "targetForm": "podobný",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "nápodobně 彼此彼此",
+    "id": "w_podobny",
+    "units": [
+      "u_adj_10"
+    ]
+  },
+  {
+    "cz": "protivný",
+    "zh": "討人厭的",
+    "en": "hostile, nasty",
+    "pos": "adj",
+    "adjForms": {
+      "m": "protivný",
+      "f": "protivná",
+      "n": "protivné"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_protivny",
+    "units": [
+      "u_adj_10"
+    ]
+  },
+  {
+    "cz": "přísný",
+    "zh": "嚴格的",
+    "en": "strict, rigorous",
+    "pos": "adj",
+    "adjForms": {
+      "m": "přísný",
+      "f": "přísná",
+      "n": "přísné"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [
+      {
+        "id": "w_prisny_ex1",
+        "cz": "Bojím se přísné učitelky.",
+        "zh": "我怕嚴格的老師。",
+        "targetForm": "přísné",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "× přesný 精確的",
+    "id": "w_prisny",
+    "units": [
+      "u_adj_10"
+    ]
+  },
+  {
+    "cz": "stejný",
+    "zh": "同樣的",
+    "en": "same",
+    "pos": "adj",
+    "adjForms": {
+      "m": "stejný",
+      "f": "stejná",
+      "n": "stejné"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_stejny_ex1",
+        "cz": "Proč tak často jezdíš na stejné místo?",
+        "zh": "你為什麼老是去同一個地方？",
+        "targetForm": "stejné",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "stejně 反正、同樣地",
+    "id": "w_stejny",
+    "units": [
+      "u_adj_11"
+    ]
+  },
+  {
+    "cz": "veselý",
+    "zh": "快樂的",
+    "en": "merry",
+    "pos": "adj",
+    "adjForms": {
+      "m": "veselý",
+      "f": "veselá",
+      "n": "veselé"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_vesely_ex1",
+        "cz": "Chci myslet na něco veselého.",
+        "zh": "我想想些快樂的事。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_vesely",
+    "units": [
+      "u_adj_11"
+    ]
+  },
+  {
+    "cz": "bláznivý",
+    "zh": "瘋狂的",
+    "en": "crazy",
+    "pos": "adj",
+    "adjForms": {
+      "m": "bláznivý",
+      "f": "bláznivá",
+      "n": "bláznivé"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_blaznivy_ex1",
+        "cz": "bláznivé počasí",
+        "zh": "瘋狂的天氣",
+        "targetForm": "bláznivé",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_blaznivy",
+    "units": [
+      "u_adj_11"
+    ]
+  },
+  {
+    "cz": "osobní",
+    "zh": "個人的",
+    "en": "personal",
+    "pos": "adj",
+    "adjForms": {
+      "m": "osobní",
+      "f": "osobní",
+      "n": "osobní"
+    },
+    "topics": [
+      "adj"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_osobni_ex1",
+        "cz": "To je moje osobní věc.",
+        "zh": "這是我個人的事。",
+        "targetForm": "osobní",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_osobni",
+    "units": [
+      "u_adj_11"
+    ]
+  },
+  {
+    "cz": "až",
+    "zh": "要到…才；只",
+    "en": "not before; only",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_az_ex1",
+        "cz": "Vrátím se až v neděli večer.",
+        "zh": "我要到週日晚上才回來。",
+        "targetForm": "až",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_az",
+    "units": [
+      "u_adverb_08"
+    ]
+  },
+  {
+    "cz": "jinak",
+    "zh": "不同地、否則",
+    "en": "in a different way",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_jinak_ex1",
+        "cz": "Ne, není to tak. Je to jinak.",
+        "zh": "不，不是這樣，是另一回事。",
+        "targetForm": "jinak",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_jinak",
+    "units": [
+      "u_adverb_08"
+    ]
+  },
+  {
+    "cz": "mnoho",
+    "zh": "很多（+ 2 格）",
+    "en": "many, much",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_mnoho_ex1",
+        "cz": "Je mnoho nového.",
+        "zh": "有很多新鮮事。",
+        "targetForm": "mnoho",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "grammarRefs": [
+      72
+    ],
+    "id": "w_mnoho",
+    "units": [
+      "u_adverb_08"
+    ]
+  },
+  {
+    "cz": "naposledy",
+    "zh": "最近一次；最後一次",
+    "en": "the last time",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_naposledy_ex1",
+        "cz": "Kdy jste naposledy byl v kině?",
+        "zh": "你上次去電影院是什麼時候？",
+        "targetForm": "naposledy",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "poslední 最後的",
+    "grammarRefs": [
+      62
+    ],
+    "id": "w_naposledy",
+    "units": [
+      "u_adverb_08"
+    ]
+  },
+  {
+    "cz": "oba",
+    "zh": "兩個都（陽／陰中）",
+    "en": "both",
+    "pos": "adj",
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_oba_ex1",
+        "cz": "Oba budou v Praze několik dní.",
+        "zh": "他們倆都會在布拉格待幾天。",
+        "targetForm": "Oba",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "oba (m)・obě (f, n)",
+    "adjForms": {
+      "m": "oba",
+      "f": "obě",
+      "n": "obě"
+    },
+    "id": "w_oba",
+    "units": [
+      "u_num_08"
+    ]
+  },
+  {
+    "cz": "proti",
+    "zh": "反對、對著（+ 3 格）",
+    "en": "against",
+    "pos": "adv",
+    "topics": [
+      "prep"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_proti_ex1",
+        "cz": "Juan není proti.",
+        "zh": "Juan 不反對。",
+        "targetForm": "proti",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_proti_ex2",
+        "cz": "Máte něco proti mně?",
+        "zh": "您對我有什麼不滿嗎？",
+        "targetForm": "proti",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "rekce": "+ 3. pád",
+    "id": "w_proti",
+    "units": [
+      "u_prep_01"
+    ]
+  },
+  {
+    "cz": "půl",
+    "zh": "一半（+ 2 格）",
+    "en": "half of",
+    "pos": "adv",
+    "topics": [
+      "num"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_pul_ex1",
+        "cz": "Dám si jen půlku rohlíku.",
+        "zh": "我只吃半個麵包。",
+        "targetForm": "",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "půlka 一半（名詞）・půl + 2 格：půl rohlíku, v půl šesté",
+    "grammarRefs": [
+      67,
+      71
+    ],
+    "alsoWritten": [
+      "půlka"
+    ],
+    "id": "w_pul",
+    "units": [
+      "u_num_08"
+    ]
+  },
+  {
+    "cz": "stejně",
+    "zh": "反正；一樣",
+    "en": "in the same way; anyhow",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_stejne_ex1",
+        "cz": "Máte tak podobný hlas a stejně mladý.",
+        "zh": "聲音好像，而且一樣年輕。",
+        "targetForm": "stejně",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_stejne",
+    "units": [
+      "u_adverb_08"
+    ]
+  },
+  {
+    "cz": "tolik",
+    "zh": "這麼多（+ 2 格）",
+    "en": "so much",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_tolik_ex1",
+        "cz": "tolik zeleniny",
+        "zh": "這麼多蔬菜",
+        "targetForm": "tolik",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "grammarRefs": [
+      65
+    ],
+    "id": "w_tolik",
+    "units": [
+      "u_adverb_08"
+    ]
+  },
+  {
+    "cz": "úplně",
+    "zh": "完全",
+    "en": "absolutely, entirely",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_uplne_ex1",
+        "cz": "To je úplně jedno.",
+        "zh": "完全無所謂。",
+        "targetForm": "úplně",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_uplne_ex2",
+        "cz": "Vy jste úplně vedle!",
+        "zh": "您完全搞錯了！",
+        "targetForm": "úplně",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_uplne",
+    "units": [
+      "u_adverb_08"
+    ]
+  },
+  {
+    "cz": "zase",
+    "zh": "又、再",
+    "en": "again",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_zase_ex1",
+        "cz": "No, to jsem zase já.",
+        "zh": "嗯，又是我。",
+        "targetForm": "zase",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_zase",
+    "units": [
+      "u_adverb_08"
+    ]
+  },
+  {
+    "cz": "pořád",
+    "zh": "一直、老是",
+    "en": "all the time",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_porad_ex1",
+        "cz": "Vy pořád chodíte na koncerty!",
+        "zh": "你們老是去聽音樂會！",
+        "targetForm": "pořád",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "= stále",
+    "grammarRefs": [
+      62
+    ],
+    "id": "w_porad",
+    "units": [
+      "u_adverb_08"
+    ]
+  },
+  {
+    "cz": "občas",
+    "zh": "偶爾",
+    "en": "from time to time",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "note": "= čas od času",
+    "grammarRefs": [
+      62
+    ],
+    "id": "w_obcas",
+    "units": [
+      "u_adverb_08"
+    ]
+  },
+  {
+    "cz": "obvykle",
+    "zh": "通常",
+    "en": "usually",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "grammarRefs": [
+      62
+    ],
+    "id": "w_obvykle",
+    "units": [
+      "u_adverb_09"
+    ]
+  },
+  {
+    "cz": "pravidelně",
+    "zh": "定期地",
+    "en": "regularly",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "note": "pravidelná linka 定期航線",
+    "grammarRefs": [
+      62
+    ],
+    "id": "w_pravidelne",
+    "units": [
+      "u_adverb_09"
+    ]
+  },
+  {
+    "cz": "několikrát",
+    "zh": "好幾次",
+    "en": "several times",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_nekolikrat_ex1",
+        "cz": "Minulý rok jsem šla několikrát do kina.",
+        "zh": "去年我去看了好幾次電影。",
+        "targetForm": "několikrát",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "kolikrát? 幾次・dvakrát 兩次",
+    "grammarRefs": [
+      62
+    ],
+    "id": "w_nekolikrat",
+    "units": [
+      "u_adverb_09"
+    ]
+  },
+  {
+    "cz": "málokdy",
+    "zh": "很少",
+    "en": "seldom",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "grammarRefs": [
+      62
+    ],
+    "id": "w_malokdy",
+    "units": [
+      "u_adverb_09"
+    ]
+  },
+  {
+    "cz": "dost",
+    "zh": "足夠（+ 2 格）",
+    "en": "enough",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_dost_ex1",
+        "cz": "dost mrkve",
+        "zh": "夠多的胡蘿蔔",
+        "targetForm": "dost",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "grammarRefs": [
+      65
+    ],
+    "id": "w_dost",
+    "units": [
+      "u_adverb_09"
+    ]
+  },
+  {
+    "cz": "náhodou",
+    "zh": "碰巧",
+    "en": "by chance, by accident",
+    "pos": "adv",
+    "topics": [
+      "adverb"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [
+      {
+        "id": "w_nahodou_ex1",
+        "cz": "Náhodou oba stejný týden.",
+        "zh": "碰巧兩人同一週生日。",
+        "targetForm": "Náhodou",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "id": "w_nahodou",
+    "units": [
+      "u_adverb_09"
+    ]
+  },
+  {
+    "cz": "do",
+    "zh": "到…（+ 2 格）",
+    "en": "to, into",
+    "pos": "adv",
+    "topics": [
+      "prep"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_do_ex1",
+        "cz": "Jdu do parku.",
+        "zh": "我去公園。",
+        "targetForm": "do",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_do_ex2",
+        "cz": "od rána do večera",
+        "zh": "從早到晚",
+        "targetForm": "do",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "rekce": "+ 2. pád",
+    "grammarRefs": [
+      64
+    ],
+    "id": "w_do",
+    "units": [
+      "u_prep_01"
+    ]
+  },
+  {
+    "cz": "z / ze",
+    "zh": "從…（+ 2 格）",
+    "en": "from, out of",
+    "pos": "adv",
+    "topics": [
+      "prep"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_z_ze_ex1",
+        "cz": "Jsem z Berlína.",
+        "zh": "我來自柏林。",
+        "targetForm": "z",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_z_ze_ex2",
+        "cz": "dort z čokolády",
+        "zh": "巧克力蛋糕（材料）",
+        "targetForm": "z",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "ze 用在 s/z/š/ž 等開頭：ze Španělska",
+    "rekce": "+ 2. pád",
+    "grammarRefs": [
+      64,
+      66
+    ],
+    "id": "w_z_ze",
+    "units": [
+      "u_prep_01"
+    ]
+  },
+  {
+    "cz": "od",
+    "zh": "從（某人／某時）（+ 2 格）",
+    "en": "from (sbd.), by",
+    "pos": "adv",
+    "topics": [
+      "prep"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_od_ex1",
+        "cz": "Mám dopis od bratra.",
+        "zh": "我有哥哥寄來的信。",
+        "targetForm": "od",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_od_ex2",
+        "cz": "Bude tady od středy do neděle.",
+        "zh": "他週三到週日在這裡。",
+        "targetForm": "od",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "ode mě",
+    "rekce": "+ 2. pád",
+    "grammarRefs": [
+      64
+    ],
+    "id": "w_od",
+    "units": [
+      "u_prep_01"
+    ]
+  },
+  {
+    "cz": "u",
+    "zh": "在…旁、在某人家（+ 2 格）",
+    "en": "at, by",
+    "pos": "adv",
+    "topics": [
+      "prep"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_u_ex1",
+        "cz": "Juan byl u Hanny.",
+        "zh": "Juan 在 Hanna 家。",
+        "targetForm": "u",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_u_ex2",
+        "cz": "Sejdeme se u divadla.",
+        "zh": "劇院門口見。",
+        "targetForm": "u",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "rekce": "+ 2. pád",
+    "grammarRefs": [
+      64
+    ],
+    "id": "w_u",
+    "units": [
+      "u_prep_01"
+    ]
+  },
+  {
+    "cz": "kolem",
+    "zh": "大約；圍繞；經過（+ 2 格）",
+    "en": "around, about, past",
+    "pos": "adv",
+    "topics": [
+      "prep"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_kolem_ex1",
+        "cz": "Budu tady kolem druhé hodiny.",
+        "zh": "我大約兩點在這。",
+        "targetForm": "kolem",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_kolem_ex2",
+        "cz": "Tramvaj jede kolem divadla.",
+        "zh": "電車經過劇院。",
+        "targetForm": "kolem",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "= okolo",
+    "rekce": "+ 2. pád",
+    "grammarRefs": [
+      64
+    ],
+    "id": "w_kolem",
+    "units": [
+      "u_prep_01"
+    ]
+  },
+  {
+    "cz": "během",
+    "zh": "在…期間（+ 2 格）",
+    "en": "during",
+    "pos": "adv",
+    "topics": [
+      "prep"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_behem_ex1",
+        "cz": "Během přestávky si dám kávu.",
+        "zh": "下課時我要喝杯咖啡。",
+        "targetForm": "Během",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "rekce": "+ 2. pád",
+    "grammarRefs": [
+      64
+    ],
+    "id": "w_behem",
+    "units": [
+      "u_prep_01"
+    ]
+  },
+  {
+    "cz": "kromě",
+    "zh": "除了（+ 2 格）",
+    "en": "besides, except",
+    "pos": "adv",
+    "topics": [
+      "prep"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_krome_ex1",
+        "cz": "Všichni přišli kromě Hany.",
+        "zh": "除了 Hana 大家都來了。",
+        "targetForm": "kromě",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "kromě toho 除此之外",
+    "rekce": "+ 2. pád",
+    "grammarRefs": [
+      64
+    ],
+    "id": "w_krome",
+    "units": [
+      "u_prep_01"
+    ]
+  },
+  {
+    "cz": "podle",
+    "zh": "根據；沿著（+ 2 格）",
+    "en": "according to; along",
+    "pos": "adv",
+    "topics": [
+      "prep"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_podle_ex1",
+        "cz": "Podle mě je to dobře.",
+        "zh": "依我看這樣很好。",
+        "targetForm": "Podle",
+        "origin": "textbook",
+        "reviewed": true
+      },
+      {
+        "id": "w_podle_ex2",
+        "cz": "Všechno je podle plánu.",
+        "zh": "一切照計畫。",
+        "targetForm": "podle",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "note": "podél 沿著（只用於河、隧道等）・podle toho 看情況",
+    "rekce": "+ 2. pád",
+    "grammarRefs": [
+      64
+    ],
+    "id": "w_podle",
+    "units": [
+      "u_prep_01"
+    ]
+  },
+  {
+    "cz": "kousek od",
+    "zh": "離…不遠（+ 2 格）",
+    "en": "near from",
+    "pos": "adv",
+    "topics": [
+      "prep"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [
+      {
+        "id": "w_kousek_od_ex1",
+        "cz": "Bydlím kousek od fakulty.",
+        "zh": "我住在學院附近。",
+        "targetForm": "kousek",
+        "origin": "textbook",
+        "reviewed": true
+      }
+    ],
+    "rekce": "+ 2. pád",
+    "grammarRefs": [
+      64
+    ],
+    "id": "w_kousek_od",
+    "units": [
+      "u_prep_01"
+    ]
+  },
+  {
+    "cz": "Co se stalo?",
+    "zh": "發生什麼事？",
+    "en": "What has happened?",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "id": "w_co_se_stalo",
+    "units": [
+      "u_greet_08"
+    ]
+  },
+  {
+    "cz": "To nejde!",
+    "zh": "這行不通！",
+    "en": "That won't work!",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "note": "To by šlo. 這行得通",
+    "id": "w_to_nejde",
+    "units": [
+      "u_greet_08"
+    ]
+  },
+  {
+    "cz": "To je úplně jedno.",
+    "zh": "完全無所謂。",
+    "en": "It doesn't matter at all.",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "id": "w_to_je_uplne_jedno",
+    "units": [
+      "u_greet_08"
+    ]
+  },
+  {
+    "cz": "Jak chceš.",
+    "zh": "隨你。",
+    "en": "As you like.",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "note": "= Jak myslíš.",
+    "id": "w_jak_chces",
+    "units": [
+      "u_greet_08"
+    ]
+  },
+  {
+    "cz": "být vedle",
+    "zh": "搞錯、在狀況外",
+    "en": "to be wrong",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "Vy jste úplně vedle! 您完全搞錯了",
+    "id": "w_byt_vedle",
+    "units": [
+      "u_greet_08"
+    ]
+  },
+  {
+    "cz": "dělat si z někoho legraci",
+    "zh": "開某人玩笑",
+    "en": "to make fun of somebody",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "note": "Nedělejte si ze mě legraci! 別再開我玩笑",
+    "id": "w_delat_si_z_nekoho_legraci",
+    "units": [
+      "u_greet_08"
+    ]
+  },
+  {
+    "cz": "Kdepak!",
+    "zh": "才不呢！",
+    "en": "Far from it! Not at all!",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_kdepak",
+    "units": [
+      "u_greet_08"
+    ]
+  },
+  {
+    "cz": "To je nesmysl!",
+    "zh": "胡說！",
+    "en": "It's nonsense!",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_to_je_nesmysl_2",
+    "units": [
+      "u_greet_09"
+    ]
+  },
+  {
+    "cz": "To snad není pravda!",
+    "zh": "不會吧！",
+    "en": "I don't believe this!",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "note": "snad 語助詞",
+    "id": "w_to_snad_neni_pravda",
+    "units": [
+      "u_greet_09"
+    ]
+  },
+  {
+    "cz": "To stačí.",
+    "zh": "夠了。",
+    "en": "That's enough!",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_to_staci_2",
+    "units": [
+      "u_greet_09"
+    ]
+  },
+  {
+    "cz": "No tohle!",
+    "zh": "竟然這樣！",
+    "en": "What cheek!",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_no_tohle",
+    "units": [
+      "u_greet_09"
+    ]
+  },
+  {
+    "cz": "A tečka!",
+    "zh": "就這樣！到此為止！",
+    "en": "Full stop!",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "id": "w_a_tecka",
+    "units": [
+      "u_greet_09"
+    ]
+  },
+  {
+    "cz": "To těžko říct.",
+    "zh": "這很難說。",
+    "en": "Hard to say.",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p1"
+    ],
+    "examples": [],
+    "id": "w_to_tezko_rict",
+    "units": [
+      "u_greet_09"
+    ]
+  },
+  {
+    "cz": "Co je nového?",
+    "zh": "有什麼新鮮事？",
+    "en": "What's new?",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "note": "Nic nového. 沒什麼新鮮事",
+    "id": "w_co_je_noveho",
+    "units": [
+      "u_greet_09"
+    ]
+  },
+  {
+    "cz": "jen tak",
+    "zh": "沒為什麼、隨便",
+    "en": "for no reason",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_jen_tak",
+    "units": [
+      "u_greet_09"
+    ]
+  },
+  {
+    "cz": "podle toho",
+    "zh": "看情況",
+    "en": "depending on",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "note": "Podle toho, kdy se vrátíte.",
+    "id": "w_podle_toho",
+    "units": [
+      "u_greet_09"
+    ]
+  },
+  {
+    "cz": "Rád tě vidím.",
+    "zh": "見到你真好。",
+    "en": "Nice to see you.",
+    "pos": "phrase",
+    "topics": [
+      "greet"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_rad_te_vidim",
+    "units": [
+      "u_greet_09"
+    ]
+  },
+  {
+    "cz": "Host a ryba třetí den smrdí!",
+    "zh": "客人和魚第三天就發臭（作客別太久）",
+    "en": "Guests and fish stink the third day.",
+    "pos": "phrase",
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_host_a_ryba_treti_den_smrdi",
+    "units": [
+      "u_note_06"
+    ]
+  },
+  {
+    "cz": "Host do domu, Bůh do domu.",
+    "zh": "客人上門，如神上門（好客）",
+    "en": "Welcome a guest and you welcome God.",
+    "pos": "phrase",
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p3"
+    ],
+    "examples": [],
+    "id": "w_host_do_domu_buh_do_domu",
+    "units": [
+      "u_note_06"
+    ]
+  },
+  {
+    "cz": "Leje jako z konve.",
+    "zh": "下傾盆大雨",
+    "en": "It's raining cats and dogs.",
+    "pos": "phrase",
+    "topics": [
+      "note"
+    ],
+    "sources": [
+      "L8p2"
+    ],
+    "examples": [],
+    "id": "w_leje_jako_z_konve",
+    "units": [
+      "u_note_06"
     ]
   }
 ]

@@ -9,7 +9,10 @@ import { UnitDonePage } from "@/features/vocab/UnitDonePage";
 import { WordPage } from "@/features/vocab/WordPage";
 import { VerbGroupsPage, VerbGroupUnitsPage } from "@/features/vocab/VerbsPage";
 import { MePage } from "@/features/review/MePage";
-import { GrammarPage, PracticePage } from "@/features/Placeholder";
+import { PracticePage } from "@/features/Placeholder";
+import { GrammarPage } from "@/features/grammar/GrammarPage";
+import { GrammarSectionPage } from "@/features/grammar/GrammarSectionPage";
+import { SearchPage } from "@/features/search/SearchPage";
 import { useUser } from "@/store/user";
 
 export function App() {
@@ -35,6 +38,8 @@ export function App() {
         <Route path="/vocab/unit/:unitId/done" element={<UnitDonePage />} />
         <Route path="/vocab/word/:wordId" element={<WordPage />} />
         <Route path="/grammar" element={<GrammarPage />} />
+        <Route path="/grammar/:number" element={<GrammarSectionPage />} />
+        <Route path="/search" element={<SearchPage />} />
         <Route path="/practice" element={<PracticePage />} />
         <Route path="/me" element={<MePage />} />
         <Route path="*" element={<Navigate to="/vocab" replace />} />

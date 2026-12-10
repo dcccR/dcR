@@ -6,7 +6,7 @@ import { speak } from "@/lib/audio";
 import { usableExamples } from "@/lib/quiz";
 import { Speak } from "@/components/Speak";
 import { Chip, GenderTag, SourceTag, StarButton, posLabel } from "@/components/Bits";
-import { getWord } from "@/lib/content";
+import { getWord, grammarByNumber } from "@/lib/content";
 import { verbGroupMeta } from "@/lib/verb-groups";
 
 /** 變化的字尾用黃色 highlight：與第 1 格比對共同字首。 */
@@ -207,14 +207,28 @@ export function WordCard({ word }: { word: Word }) {
       {word.rekce && (
         <button
           type="button"
-          onClick={() => navigate(`/grammar?ref=15`)}
+          onClick={() => navigate(`/grammar/15`)}
           className="flex w-full items-center gap-2 rounded border-2 border-[var(--red)] px-3 py-2 text-left"
         >
           <span className="tag-mono text-[var(--red)]">vazba</span>
           <span className="font-narrow text-lg">
-            {word.cz} + {word.rekce}
+            {word.cz} {word.rekce.trim().startsWith("+") ? word.rekce : `+ ${word.rekce}`}
           </span>
         </button>
+      )}
+
+      {word.grammarRefs && word.grammarRefs.length > 0 && (
+        <div className="flex flex-wrap items-center gap-1.5">
+          <span className="tag-mono text-[var(--ink-soft)]">文法</span>
+          {word.grammarRefs.map((n) => {
+            const g = grammarByNumber(n);
+            return g ? (
+              <Chip key={n} onClick={() => navigate(`/grammar/${n}`)}>
+                {n}. {g.titleZh || g.titleCz}
+              </Chip>
+            ) : null;
+          })}
+        </div>
       )}
 
       <ExampleBlock word={word} />

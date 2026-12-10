@@ -3,13 +3,13 @@
 
 export type Gender = "m" | "mi" | "f" | "n";
 
-export type Source =
-  | "L1p1" | "L1p2" | "L2p1" | "L2p2" | "L3p1" | "L3p2"
-  | "L4p1" | "L4p2" | "L5" | "L6" | "L7p1" | "L7p2";
-
-export const SOURCES: Source[] = [
+/** 課次來源。新增課次時在這裡加上標籤（順序＝課本順序）。 */
+export const SOURCES = [
   "L1p1", "L1p2", "L2p1", "L2p2", "L3p1", "L3p2", "L4p1", "L4p2", "L5", "L6", "L7p1", "L7p2",
-];
+  "L8p1", "L8p2", "L8p3", "L9p1", "L9p2", "L10p1", "L10p2", "L11p1", "L11p2",
+] as const;
+
+export type Source = (typeof SOURCES)[number];
 
 export type Pos =
   | "noun" | "verb" | "adj" | "adv" | "phrase"

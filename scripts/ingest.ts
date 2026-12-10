@@ -18,6 +18,17 @@ import { SOURCES } from "../src/types/content.js";
 const CONTENT = path.join(ROOT, "content");
 const AUTHORED = path.join(CONTENT, "authored");
 
+// 安全閥：L8 起內容以 content/*.json 為準、用 add-lessons 追加。
+// L1–L7 的教材 HTML 沒有放在 sources/，此時重跑 ingest 會用 85 字的種子資料把整份內容洗掉。
+if (fs.existsSync(path.join(CONTENT, "lessons")) && !process.argv.includes("--force")) {
+  console.error(
+    "✗ content/lessons/ 已存在：內容已改由 `npm run add-lessons` 追加。\n" +
+      "  重跑 ingest 會覆寫 content/*.json（L8 之後的課與所有修正都會不見）。\n" +
+      "  真的要重建，請先把 L1–L7 教材 HTML 放進 sources/，再執行 `npm run ingest -- --force`。",
+  );
+  process.exit(1);
+}
+
 function readAuthored<T>(name: string, fallback: T): T {
   const file = path.join(AUTHORED, name);
   if (!fs.existsSync(file)) return fallback;

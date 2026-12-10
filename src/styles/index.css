@@ -94,3 +94,77 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ── 文法節內文（沿用原文法講義的樣式） ───────────────────── */
+@layer components {
+  .gram {
+    line-height: 1.7;
+    font-size: 1rem;
+  }
+  .gram p {
+    margin: 0.6em 0;
+  }
+  .gram > :first-child {
+    margin-top: 0;
+  }
+  .gram .zh {
+    font-family: Iansui, Archivo, sans-serif;
+  }
+  .gram .cz-i {
+    font-weight: 700;
+  }
+  .gram .cz-i .w {
+    cursor: pointer;
+    border-radius: 2px;
+  }
+  .gram .cz-i .w:hover {
+    background: color-mix(in srgb, var(--blue) 14%, transparent);
+  }
+  .gram .hl {
+    background: var(--marker);
+    box-shadow: 0 0 0 2px var(--marker);
+    border-radius: 2px;
+    color: #191a1c;
+  }
+  .gram mark.mark {
+    color: #191a1c;
+  }
+  .gram .callout {
+    border-left: 4px solid var(--red);
+    background: color-mix(in srgb, var(--red) 7%, transparent);
+    padding: 8px 12px;
+    margin: 10px 0;
+  }
+  .gram .grid2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  @media (max-width: 700px) {
+    .gram .grid2 {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  .gram .tscroll {
+    margin: 10px 0;
+  }
+  .gram th {
+    background: var(--ink);
+    color: var(--paper-2);
+    font-weight: 600;
+  }
+  .gram td,
+  .gram th {
+    vertical-align: top;
+  }
+  /* 表格依內容自然寬度、超出就橫向捲動；長句子格在 18em 處換行 */
+  .gram .tscroll table {
+    width: max-content;
+    min-width: 100%;
+  }
+  .gram td,
+  .gram th {
+    white-space: normal;
+    max-width: 18em;
+  }
+}

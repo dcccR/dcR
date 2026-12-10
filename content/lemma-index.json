@@ -63,7 +63,8 @@
   ],
   "den": [
     "w_dobry_den",
-    "w_den"
+    "w_den",
+    "w_host_a_ryba_treti_den_smrdi"
   ],
   "dobrý den": [
     "w_dobry_den"
@@ -247,7 +248,16 @@
     "w_rado_se_stalo",
     "w_bat_se",
     "w_prokazat_se",
-    "w_citit_se"
+    "w_citit_se",
+    "w_omlouvat_se",
+    "w_sejit_se",
+    "w_splest_se",
+    "w_vratit_se",
+    "w_zamilovat_se",
+    "w_zblaznit_se",
+    "w_ucastnit_se",
+    "w_stat_se",
+    "w_co_se_stalo"
   ],
   "hezky!": [
     "w_mejte_se_hezky"
@@ -370,12 +380,14 @@
   "není": [
     "w_neni_zac",
     "w_to_neni_mozne",
-    "w_to_neni_tvoje_vec"
+    "w_to_neni_tvoje_vec",
+    "w_to_snad_neni_pravda"
   ],
   "neni": [
     "w_neni_zac",
     "w_to_neni_mozne",
-    "w_to_neni_tvoje_vec"
+    "w_to_neni_tvoje_vec",
+    "w_to_snad_neni_pravda"
   ],
   "zač.": [
     "w_neni_zac"
@@ -455,7 +467,13 @@
     "w_no_vidis_to",
     "w_to_vis_ze_jo",
     "w_to_staci",
-    "w_za_to_nemuzu"
+    "w_za_to_nemuzu",
+    "w_to_nejde",
+    "w_to_je_uplne_jedno",
+    "w_to_je_nesmysl_2",
+    "w_to_snad_neni_pravda",
+    "w_to_staci_2",
+    "w_to_tezko_rict"
   ],
   "nic.": [
     "w_to_nic"
@@ -684,7 +702,8 @@
     "w_jak_se_mate",
     "w_jak",
     "w_jak_kdy",
-    "w_jak_myslis"
+    "w_jak_myslis",
+    "w_jak_chces"
   ],
   "řekne": [
     "w_jak_se_rekne_cesky",
@@ -715,7 +734,9 @@
     "w_co",
     "w_co_si_date",
     "w_co_si_prejete",
-    "w_delam_co_muzu"
+    "w_delam_co_muzu",
+    "w_co_se_stalo",
+    "w_co_je_noveho"
   ],
   "znamená": [
     "w_co_znamena",
@@ -753,7 +774,8 @@
     "w_prominte_ze_jdu_pozde",
     "w_vazne",
     "w_zda_se_ze",
-    "w_to_vis_ze_jo"
+    "w_to_vis_ze_jo",
+    "w_z_ze"
   ],
   "jdu": [
     "w_prominte_ze_jdu_pozde",
@@ -1009,7 +1031,10 @@
     "w_to_je_vsechno",
     "w_byt_2",
     "w_to_je_dobry",
-    "w_je_to_vsechno"
+    "w_je_to_vsechno",
+    "w_to_je_uplne_jedno",
+    "w_to_je_nesmysl_2",
+    "w_co_je_noveho"
   ],
   "pravda.": [
     "w_to_je_pravda"
@@ -1018,7 +1043,8 @@
     "w_to_je_pravda"
   ],
   "pravda": [
-    "w_to_je_pravda"
+    "w_to_je_pravda",
+    "w_to_snad_neni_pravda"
   ],
   "to je pravda": [
     "w_to_je_pravda"
@@ -1085,7 +1111,8 @@
   ],
   "jedno": [
     "w_to_je_jedno",
-    "w_jedno"
+    "w_jedno",
+    "w_to_je_uplne_jedno"
   ],
   "to je jedno": [
     "w_to_je_jedno"
@@ -1097,10 +1124,12 @@
     "w_to_je_nesmysl"
   ],
   "nesmysl": [
-    "w_to_je_nesmysl"
+    "w_to_je_nesmysl",
+    "w_to_je_nesmysl_2"
   ],
   "to je nesmysl": [
-    "w_to_je_nesmysl"
+    "w_to_je_nesmysl",
+    "w_to_je_nesmysl_2"
   ],
   "všechno.": [
     "w_to_je_vsechno"
@@ -1259,7 +1288,9 @@
   ],
   "a": [
     "w_obchod_a_restaurace",
-    "w_doprava_a_kultura"
+    "w_doprava_a_kultura",
+    "w_a_tecka",
+    "w_host_a_ryba_treti_den_smrdi"
   ],
   "restaurace": [
     "w_obchod_a_restaurace",
@@ -1300,7 +1331,9 @@
     "w_tam"
   ],
   "od": [
-    "w_tam"
+    "w_tam",
+    "w_od",
+    "w_kousek_od"
   ],
   "sebe": [
     "w_tam"
@@ -1364,7 +1397,10 @@
     "w_z"
   ],
   "z": [
-    "w_z"
+    "w_z",
+    "w_z_ze",
+    "w_delat_si_z_nekoho_legraci",
+    "w_leje_jako_z_konve"
   ],
   "ženy": [
     "w_zeny",
@@ -1553,7 +1589,8 @@
   ],
   "rad": [
     "w_jizdni_rad",
-    "w_mit_rad"
+    "w_mit_rad",
+    "w_rad_te_vidim"
   ],
   "jízdní řád": [
     "w_jizdni_rad"
@@ -2477,7 +2514,8 @@
     "w_umet",
     "w_kupovat",
     "w_brzo_brzy_pozde",
-    "w_smet"
+    "w_smet",
+    "w_z_ze"
   ],
   "české": [
     "w_cesko",
@@ -2579,27 +2617,33 @@
   ],
   "město": [
     "w_mesto",
-    "w_stare_mesto"
+    "w_stare_mesto",
+    "w_hlavni_mesto"
   ],
   "mesto": [
     "w_mesto",
-    "w_stare_mesto"
+    "w_stare_mesto",
+    "w_hlavni_mesto"
   ],
   "města": [
     "w_mesto",
-    "w_stare_mesto"
+    "w_stare_mesto",
+    "w_hlavni_mesto"
   ],
   "mesta": [
     "w_mesto",
-    "w_stare_mesto"
+    "w_stare_mesto",
+    "w_hlavni_mesto"
   ],
   "městě": [
     "w_mesto",
-    "w_stare_mesto"
+    "w_stare_mesto",
+    "w_hlavni_mesto"
   ],
   "meste": [
     "w_mesto",
-    "w_stare_mesto"
+    "w_stare_mesto",
+    "w_hlavni_mesto"
   ],
   "ulice": [
     "w_ulice"
@@ -2679,7 +2723,8 @@
   "domu": [
     "w_obchodni_dum",
     "w_dum",
-    "w_domu"
+    "w_domu",
+    "w_host_do_domu_buh_do_domu"
   ],
   "obchodního domu": [
     "w_obchodni_dum"
@@ -2822,28 +2867,36 @@
     "w_knihovna"
   ],
   "škola": [
-    "w_skola"
+    "w_skola",
+    "w_zakladni_skola"
   ],
   "skola": [
-    "w_skola"
+    "w_skola",
+    "w_zakladni_skola"
   ],
   "školy": [
-    "w_skola"
+    "w_skola",
+    "w_zakladni_skola"
   ],
   "skoly": [
-    "w_skola"
+    "w_skola",
+    "w_zakladni_skola"
   ],
   "školu": [
-    "w_skola"
+    "w_skola",
+    "w_zakladni_skola"
   ],
   "skolu": [
-    "w_skola"
+    "w_skola",
+    "w_zakladni_skola"
   ],
   "škole": [
-    "w_skola"
+    "w_skola",
+    "w_zakladni_skola"
   ],
   "skole": [
-    "w_skola"
+    "w_skola",
+    "w_zakladni_skola"
   ],
   "kolej": [
     "w_kolej"
@@ -3026,7 +3079,8 @@
     "w_park"
   ],
   "parku": [
-    "w_park"
+    "w_park",
+    "w_parek"
   ],
   "supermarket": [
     "w_supermarket"
@@ -3036,7 +3090,8 @@
   ],
   "byt": [
     "w_byt",
-    "w_byt_2"
+    "w_byt_2",
+    "w_byt_vedle"
   ],
   "bytu": [
     "w_byt"
@@ -3189,7 +3244,8 @@
     "w_vzadu"
   ],
   "vedle": [
-    "w_vedle"
+    "w_vedle",
+    "w_byt_vedle"
   ],
   "naproti": [
     "w_naproti"
@@ -6231,7 +6287,8 @@
     "w_cas"
   ],
   "být": [
-    "w_byt_2"
+    "w_byt_2",
+    "w_byt_vedle"
   ],
   "jsem": [
     "w_byt_2"
@@ -6346,7 +6403,8 @@
     "w_mit"
   ],
   "rád": [
-    "w_mit_rad"
+    "w_mit_rad",
+    "w_rad_te_vidim"
   ],
   "mít rád": [
     "w_mit_rad"
@@ -8192,10 +8250,12 @@
     "w_pocitat"
   ],
   "stát": [
-    "w_stat"
+    "w_stat",
+    "w_stat_se"
   ],
   "stat": [
-    "w_stat"
+    "w_stat",
+    "w_stat_se"
   ],
   "stojím": [
     "w_stat"
@@ -8410,10 +8470,12 @@
     "w_videt"
   ],
   "vidím": [
-    "w_videt"
+    "w_videt",
+    "w_rad_te_vidim"
   ],
   "vidim": [
-    "w_videt"
+    "w_videt",
+    "w_rad_te_vidim"
   ],
   "vidíš": [
     "w_videt",
@@ -8625,10 +8687,12 @@
     "w_hasit"
   ],
   "dělat": [
-    "w_delat"
+    "w_delat",
+    "w_delat_si_z_nekoho_legraci"
   ],
   "delat": [
-    "w_delat"
+    "w_delat",
+    "w_delat_si_z_nekoho_legraci"
   ],
   "dělám": [
     "w_delat",
@@ -8708,7 +8772,11 @@
     "w_pujcit_si",
     "w_zoufat_si",
     "w_tykat_si",
-    "w_vykat_si"
+    "w_vykat_si",
+    "w_sednout_si",
+    "w_vsimnout_si",
+    "w_vazit_si",
+    "w_delat_si_z_nekoho_legraci"
   ],
   "dát si": [
     "w_dat_si"
@@ -9775,7 +9843,8 @@
     "w_koncit"
   ],
   "konci": [
-    "w_koncit"
+    "w_koncit",
+    "w_konec"
   ],
   "končíme": [
     "w_koncit"
@@ -11144,10 +11213,12 @@
     "w_chtit"
   ],
   "chceš": [
-    "w_chtit"
+    "w_chtit",
+    "w_jak_chces"
   ],
   "chces": [
-    "w_chtit"
+    "w_chtit",
+    "w_jak_chces"
   ],
   "chce": [
     "w_chtit"
@@ -11331,7 +11402,9 @@
     "w_cisnik"
   ],
   "host": [
-    "w_host"
+    "w_host",
+    "w_host_a_ryba_treti_den_smrdi",
+    "w_host_do_domu_buh_do_domu"
   ],
   "hosta": [
     "w_host"
@@ -11437,12 +11510,14 @@
   "hlavní": [
     "w_hlavni_jidlo",
     "w_hlavni",
-    "w_hlavni_nadrazi"
+    "w_hlavni_nadrazi",
+    "w_hlavni_mesto"
   ],
   "hlavni": [
     "w_hlavni_jidlo",
     "w_hlavni",
-    "w_hlavni_nadrazi"
+    "w_hlavni_nadrazi",
+    "w_hlavni_mesto"
   ],
   "hlavní jídlo": [
     "w_hlavni_jidlo"
@@ -11452,11 +11527,13 @@
   ],
   "hlavního": [
     "w_hlavni_jidlo",
-    "w_hlavni_nadrazi"
+    "w_hlavni_nadrazi",
+    "w_hlavni_mesto"
   ],
   "hlavniho": [
     "w_hlavni_jidlo",
-    "w_hlavni_nadrazi"
+    "w_hlavni_nadrazi",
+    "w_hlavni_mesto"
   ],
   "hlavního jídla": [
     "w_hlavni_jidlo"
@@ -11466,11 +11543,13 @@
   ],
   "hlavním": [
     "w_hlavni_jidlo",
-    "w_hlavni_nadrazi"
+    "w_hlavni_nadrazi",
+    "w_hlavni_mesto"
   ],
   "hlavnim": [
     "w_hlavni_jidlo",
-    "w_hlavni_nadrazi"
+    "w_hlavni_nadrazi",
+    "w_hlavni_mesto"
   ],
   "hlavním jídle": [
     "w_hlavni_jidlo"
@@ -11996,10 +12075,12 @@
     "w_rajska_omacka"
   ],
   "omáčka": [
-    "w_rajska_omacka"
+    "w_rajska_omacka",
+    "w_omacka"
   ],
   "omacka": [
-    "w_rajska_omacka"
+    "w_rajska_omacka",
+    "w_omacka"
   ],
   "rajská omáčka": [
     "w_rajska_omacka"
@@ -12014,10 +12095,12 @@
     "w_rajska_omacka"
   ],
   "omáčky": [
-    "w_rajska_omacka"
+    "w_rajska_omacka",
+    "w_omacka"
   ],
   "omacky": [
-    "w_rajska_omacka"
+    "w_rajska_omacka",
+    "w_omacka"
   ],
   "rajské omáčky": [
     "w_rajska_omacka"
@@ -12029,10 +12112,12 @@
     "w_rajska_omacka"
   ],
   "omáčku": [
-    "w_rajska_omacka"
+    "w_rajska_omacka",
+    "w_omacka"
   ],
   "omacku": [
-    "w_rajska_omacka"
+    "w_rajska_omacka",
+    "w_omacka"
   ],
   "rajskou omáčku": [
     "w_rajska_omacka"
@@ -12041,10 +12126,12 @@
     "w_rajska_omacka"
   ],
   "omáčce": [
-    "w_rajska_omacka"
+    "w_rajska_omacka",
+    "w_omacka"
   ],
   "omacce": [
-    "w_rajska_omacka"
+    "w_rajska_omacka",
+    "w_omacka"
   ],
   "rajské omáčce": [
     "w_rajska_omacka"
@@ -12133,7 +12220,8 @@
     "w_pstruh"
   ],
   "ryba": [
-    "w_ryba"
+    "w_ryba",
+    "w_host_a_ryba_treti_den_smrdi"
   ],
   "ryby": [
     "w_ryba"
@@ -13981,7 +14069,8 @@
   ],
   "jen": [
     "w_jen_se_divam",
-    "w_jen"
+    "w_jen",
+    "w_jen_tak"
   ],
   "dívám.": [
     "w_jen_se_divam"
@@ -14730,7 +14819,8 @@
     "w_hodne_malo"
   ],
   "hodne": [
-    "w_hodne_malo"
+    "w_hodne_malo",
+    "w_hodny"
   ],
   "málo": [
     "w_hodne_malo",
@@ -14861,7 +14951,8 @@
     "w_mozna"
   ],
   "snad": [
-    "w_mozna"
+    "w_mozna",
+    "w_to_snad_neni_pravda"
   ],
   "jasně": [
     "w_jasne"
@@ -15259,19 +15350,24 @@
     "w_zachod"
   ],
   "zahrada": [
-    "w_zahrada"
+    "w_zahrada",
+    "w_zoologicka_zahrada"
   ],
   "zahrady": [
-    "w_zahrada"
+    "w_zahrada",
+    "w_zoologicka_zahrada"
   ],
   "zahradu": [
-    "w_zahrada"
+    "w_zahrada",
+    "w_zoologicka_zahrada"
   ],
   "zahradě": [
-    "w_zahrada"
+    "w_zahrada",
+    "w_zoologicka_zahrada"
   ],
   "zahrade": [
-    "w_zahrada"
+    "w_zahrada",
+    "w_zoologicka_zahrada"
   ],
   "staré město": [
     "w_stare_mesto"
@@ -15889,10 +15985,12 @@
     "w_strahovsky_klaster"
   ],
   "klášter": [
-    "w_strahovsky_klaster"
+    "w_strahovsky_klaster",
+    "w_klaster"
   ],
   "klaster": [
-    "w_strahovsky_klaster"
+    "w_strahovsky_klaster",
+    "w_klaster"
   ],
   "strahovský klášter": [
     "w_strahovsky_klaster"
@@ -15907,10 +16005,12 @@
     "w_strahovsky_klaster"
   ],
   "kláštera": [
-    "w_strahovsky_klaster"
+    "w_strahovsky_klaster",
+    "w_klaster"
   ],
   "klastera": [
-    "w_strahovsky_klaster"
+    "w_strahovsky_klaster",
+    "w_klaster"
   ],
   "strahovského kláštera": [
     "w_strahovsky_klaster"
@@ -15925,10 +16025,12 @@
     "w_strahovsky_klaster"
   ],
   "klášteře": [
-    "w_strahovsky_klaster"
+    "w_strahovsky_klaster",
+    "w_klaster"
   ],
   "klastere": [
-    "w_strahovsky_klaster"
+    "w_strahovsky_klaster",
+    "w_klaster"
   ],
   "strahovském klášteře": [
     "w_strahovsky_klaster"
@@ -15961,7 +16063,8 @@
     "w_havelsky_trh"
   ],
   "trh": [
-    "w_havelsky_trh"
+    "w_havelsky_trh",
+    "w_trh"
   ],
   "havelský trh": [
     "w_havelsky_trh"
@@ -15976,7 +16079,8 @@
     "w_havelsky_trh"
   ],
   "trhu": [
-    "w_havelsky_trh"
+    "w_havelsky_trh",
+    "w_trh"
   ],
   "havelského trhu": [
     "w_havelsky_trh"
@@ -18664,7 +18768,8 @@
     "w_rado_se_stalo"
   ],
   "stalo": [
-    "w_rado_se_stalo"
+    "w_rado_se_stalo",
+    "w_co_se_stalo"
   ],
   "rádo se stalo": [
     "w_rado_se_stalo"
@@ -18711,7 +18816,8 @@
     "w_ale_to_nic"
   ],
   "no": [
-    "w_no_vidis_to"
+    "w_no_vidis_to",
+    "w_no_tohle"
   ],
   "no vidíš to!": [
     "w_no_vidis_to"
@@ -18759,16 +18865,20 @@
     "w_to_staci"
   ],
   "stačí": [
-    "w_to_staci"
+    "w_to_staci",
+    "w_to_staci_2"
   ],
   "staci": [
-    "w_to_staci"
+    "w_to_staci",
+    "w_to_staci_2"
   ],
   "to stačí": [
-    "w_to_staci"
+    "w_to_staci",
+    "w_to_staci_2"
   ],
   "to staci": [
-    "w_to_staci"
+    "w_to_staci",
+    "w_to_staci_2"
   ],
   "dělám,": [
     "w_delam_co_muzu"
@@ -19995,7 +20105,8 @@
     "w_lek_proti_boleni"
   ],
   "proti": [
-    "w_lek_proti_boleni"
+    "w_lek_proti_boleni",
+    "w_proti"
   ],
   "bolení": [
     "w_lek_proti_boleni"
@@ -20368,5 +20479,2644 @@
   ],
   "zverine": [
     "w_zverina"
+  ],
+  "báseň": [
+    "w_basen"
+  ],
+  "basen": [
+    "w_basen"
+  ],
+  "básně": [
+    "w_basen"
+  ],
+  "basne": [
+    "w_basen"
+  ],
+  "básni": [
+    "w_basen"
+  ],
+  "basni": [
+    "w_basen"
+  ],
+  "bouřka": [
+    "w_bourka"
+  ],
+  "bourka": [
+    "w_bourka"
+  ],
+  "bouřky": [
+    "w_bourka"
+  ],
+  "bourky": [
+    "w_bourka"
+  ],
+  "bouřku": [
+    "w_bourka"
+  ],
+  "bourku": [
+    "w_bourka"
+  ],
+  "bouřce": [
+    "w_bourka"
+  ],
+  "bource": [
+    "w_bourka"
+  ],
+  "cibulka": [
+    "w_cibulka"
+  ],
+  "cibulky": [
+    "w_cibulka"
+  ],
+  "cibulku": [
+    "w_cibulka"
+  ],
+  "cibulce": [
+    "w_cibulka"
+  ],
+  "cizina": [
+    "w_cizina"
+  ],
+  "ciziny": [
+    "w_cizina"
+  ],
+  "cizinu": [
+    "w_cizina"
+  ],
+  "cizině": [
+    "w_cizina"
+  ],
+  "cizine": [
+    "w_cizina"
+  ],
+  "deko": [
+    "w_deko"
+  ],
+  "deka": [
+    "w_deko"
+  ],
+  "deku": [
+    "w_deko"
+  ],
+  "hlas": [
+    "w_hlas"
+  ],
+  "hlasu": [
+    "w_hlas"
+  ],
+  "hlavní město": [
+    "w_hlavni_mesto"
+  ],
+  "hlavni mesto": [
+    "w_hlavni_mesto"
+  ],
+  "hlavního města": [
+    "w_hlavni_mesto"
+  ],
+  "hlavniho mesta": [
+    "w_hlavni_mesto"
+  ],
+  "hlavním městě": [
+    "w_hlavni_mesto"
+  ],
+  "hlavnim meste": [
+    "w_hlavni_mesto"
+  ],
+  "hořčice": [
+    "w_horcice"
+  ],
+  "horcice": [
+    "w_horcice"
+  ],
+  "hořčici": [
+    "w_horcice"
+  ],
+  "horcici": [
+    "w_horcice"
+  ],
+  "kolega": [
+    "w_kolega"
+  ],
+  "kolegyně": [
+    "w_kolega"
+  ],
+  "kolegyne": [
+    "w_kolega"
+  ],
+  "kolegy": [
+    "w_kolega"
+  ],
+  "kolegu": [
+    "w_kolega"
+  ],
+  "kolegovi": [
+    "w_kolega"
+  ],
+  "konec": [
+    "w_konec"
+  ],
+  "konce": [
+    "w_konec"
+  ],
+  "kostel": [
+    "w_kostel"
+  ],
+  "kostela": [
+    "w_kostel"
+  ],
+  "kostele": [
+    "w_kostel"
+  ],
+  "krajíc": [
+    "w_krajic"
+  ],
+  "krajic": [
+    "w_krajic"
+  ],
+  "krajíce": [
+    "w_krajic"
+  ],
+  "krajice": [
+    "w_krajic"
+  ],
+  "krajíci": [
+    "w_krajic"
+  ],
+  "krajici": [
+    "w_krajic"
+  ],
+  "kus": [
+    "w_kus"
+  ],
+  "kousek": [
+    "w_kus",
+    "w_kousek_od"
+  ],
+  "kusu": [
+    "w_kus"
+  ],
+  "láhev": [
+    "w_lahev"
+  ],
+  "lahev": [
+    "w_lahev"
+  ],
+  "láhve": [
+    "w_lahev"
+  ],
+  "lahve": [
+    "w_lahev"
+  ],
+  "láhvi": [
+    "w_lahev"
+  ],
+  "lahvi": [
+    "w_lahev"
+  ],
+  "lékárna": [
+    "w_lekarna"
+  ],
+  "lekarna": [
+    "w_lekarna"
+  ],
+  "lékárny": [
+    "w_lekarna"
+  ],
+  "lekarny": [
+    "w_lekarna"
+  ],
+  "lékárnu": [
+    "w_lekarna"
+  ],
+  "lekarnu": [
+    "w_lekarna"
+  ],
+  "lékárně": [
+    "w_lekarna"
+  ],
+  "lekarne": [
+    "w_lekarna"
+  ],
+  "les": [
+    "w_les"
+  ],
+  "lesa": [
+    "w_les"
+  ],
+  "lese": [
+    "w_les"
+  ],
+  "malina": [
+    "w_malina"
+  ],
+  "maliny": [
+    "w_malina"
+  ],
+  "malinu": [
+    "w_malina"
+  ],
+  "malině": [
+    "w_malina"
+  ],
+  "maline": [
+    "w_malina"
+  ],
+  "mejdan": [
+    "w_mejdan"
+  ],
+  "mejdanu": [
+    "w_mejdan"
+  ],
+  "náhoda": [
+    "w_nahoda"
+  ],
+  "nahoda": [
+    "w_nahoda"
+  ],
+  "náhody": [
+    "w_nahoda"
+  ],
+  "nahody": [
+    "w_nahoda"
+  ],
+  "náhodu": [
+    "w_nahoda"
+  ],
+  "nahodu": [
+    "w_nahoda"
+  ],
+  "náhodě": [
+    "w_nahoda"
+  ],
+  "nahode": [
+    "w_nahoda"
+  ],
+  "názor": [
+    "w_nazor"
+  ],
+  "nazor": [
+    "w_nazor"
+  ],
+  "názoru": [
+    "w_nazor"
+  ],
+  "nazoru": [
+    "w_nazor"
+  ],
+  "nemocnice": [
+    "w_nemocnice"
+  ],
+  "nemocnici": [
+    "w_nemocnice"
+  ],
+  "nuda": [
+    "w_nuda"
+  ],
+  "nudy": [
+    "w_nuda"
+  ],
+  "nudu": [
+    "w_nuda"
+  ],
+  "nudě": [
+    "w_nuda"
+  ],
+  "nude": [
+    "w_nuda"
+  ],
+  "okamžik": [
+    "w_okamzik"
+  ],
+  "okamzik": [
+    "w_okamzik"
+  ],
+  "okamžiku": [
+    "w_okamzik"
+  ],
+  "okamziku": [
+    "w_okamzik"
+  ],
+  "olej": [
+    "w_olej"
+  ],
+  "oleje": [
+    "w_olej"
+  ],
+  "oleji": [
+    "w_olej"
+  ],
+  "oříšek": [
+    "w_orisek"
+  ],
+  "orisek": [
+    "w_orisek"
+  ],
+  "oříšku": [
+    "w_orisek"
+  ],
+  "orisku": [
+    "w_orisek"
+  ],
+  "osoba": [
+    "w_osoba"
+  ],
+  "osoby": [
+    "w_osoba"
+  ],
+  "osobu": [
+    "w_osoba"
+  ],
+  "osobě": [
+    "w_osoba"
+  ],
+  "osobe": [
+    "w_osoba"
+  ],
+  "párek": [
+    "w_parek"
+  ],
+  "parek": [
+    "w_parek"
+  ],
+  "párku": [
+    "w_parek"
+  ],
+  "pečivo": [
+    "w_pecivo"
+  ],
+  "pecivo": [
+    "w_pecivo"
+  ],
+  "pečiva": [
+    "w_pecivo"
+  ],
+  "peciva": [
+    "w_pecivo"
+  ],
+  "pečivu": [
+    "w_pecivo"
+  ],
+  "pecivu": [
+    "w_pecivo"
+  ],
+  "pepř": [
+    "w_pepr"
+  ],
+  "pepr": [
+    "w_pepr"
+  ],
+  "pepře": [
+    "w_pepr"
+  ],
+  "pepre": [
+    "w_pepr"
+  ],
+  "pepři": [
+    "w_pepr"
+  ],
+  "pepri": [
+    "w_pepr"
+  ],
+  "petržel": [
+    "w_petrzel"
+  ],
+  "petrzel": [
+    "w_petrzel"
+  ],
+  "petržele": [
+    "w_petrzel"
+  ],
+  "petrzele": [
+    "w_petrzel"
+  ],
+  "petrželi": [
+    "w_petrzel"
+  ],
+  "petrzeli": [
+    "w_petrzel"
+  ],
+  "pozdrav": [
+    "w_pozdrav"
+  ],
+  "pozdravu": [
+    "w_pozdrav"
+  ],
+  "prsten": [
+    "w_prsten"
+  ],
+  "prstenu": [
+    "w_prsten"
+  ],
+  "příklad": [
+    "w_priklad"
+  ],
+  "priklad": [
+    "w_priklad"
+  ],
+  "příkladu": [
+    "w_priklad"
+  ],
+  "prikladu": [
+    "w_priklad"
+  ],
+  "rozhovor": [
+    "w_rozhovor"
+  ],
+  "rozhovoru": [
+    "w_rozhovor"
+  ],
+  "smysl": [
+    "w_smysl"
+  ],
+  "smyslu": [
+    "w_smysl"
+  ],
+  "sklenička": [
+    "w_sklenicka"
+  ],
+  "sklenicka": [
+    "w_sklenicka"
+  ],
+  "skleničky": [
+    "w_sklenicka"
+  ],
+  "sklenicky": [
+    "w_sklenicka"
+  ],
+  "skleničku": [
+    "w_sklenicka"
+  ],
+  "sklenicku": [
+    "w_sklenicka"
+  ],
+  "skleničce": [
+    "w_sklenicka"
+  ],
+  "sklenicce": [
+    "w_sklenicka"
+  ],
+  "sůl": [
+    "w_sul"
+  ],
+  "sul": [
+    "w_sul"
+  ],
+  "soli": [
+    "w_sul"
+  ],
+  "svátek": [
+    "w_svatek"
+  ],
+  "svatek": [
+    "w_svatek"
+  ],
+  "svátku": [
+    "w_svatek"
+  ],
+  "svatku": [
+    "w_svatek"
+  ],
+  "svazek": [
+    "w_svazek"
+  ],
+  "svazku": [
+    "w_svazek"
+  ],
+  "šálek": [
+    "w_salek"
+  ],
+  "salek": [
+    "w_salek"
+  ],
+  "šálku": [
+    "w_salek"
+  ],
+  "salku": [
+    "w_salek"
+  ],
+  "šlehačka": [
+    "w_slehacka"
+  ],
+  "slehacka": [
+    "w_slehacka"
+  ],
+  "šlehačky": [
+    "w_slehacka"
+  ],
+  "slehacky": [
+    "w_slehacka"
+  ],
+  "šlehačku": [
+    "w_slehacka"
+  ],
+  "slehacku": [
+    "w_slehacka"
+  ],
+  "šlehačce": [
+    "w_slehacka"
+  ],
+  "slehacce": [
+    "w_slehacka"
+  ],
+  "talíř": [
+    "w_talir"
+  ],
+  "talir": [
+    "w_talir"
+  ],
+  "talíře": [
+    "w_talir"
+  ],
+  "talire": [
+    "w_talir"
+  ],
+  "talíři": [
+    "w_talir"
+  ],
+  "taliri": [
+    "w_talir"
+  ],
+  "tečka": [
+    "w_tecka",
+    "w_a_tecka"
+  ],
+  "tecka": [
+    "w_tecka",
+    "w_a_tecka"
+  ],
+  "tečky": [
+    "w_tecka"
+  ],
+  "tecky": [
+    "w_tecka"
+  ],
+  "tečku": [
+    "w_tecka"
+  ],
+  "tecku": [
+    "w_tecka"
+  ],
+  "tečce": [
+    "w_tecka"
+  ],
+  "tecce": [
+    "w_tecka"
+  ],
+  "teta": [
+    "w_teta"
+  ],
+  "tety": [
+    "w_teta"
+  ],
+  "tetu": [
+    "w_teta"
+  ],
+  "tetě": [
+    "w_teta"
+  ],
+  "tete": [
+    "w_teta"
+  ],
+  "tma": [
+    "w_tma"
+  ],
+  "tmy": [
+    "w_tma"
+  ],
+  "tmu": [
+    "w_tma"
+  ],
+  "tmě": [
+    "w_tma"
+  ],
+  "tme": [
+    "w_tma"
+  ],
+  "ubytování": [
+    "w_ubytovani"
+  ],
+  "ubytovani": [
+    "w_ubytovani"
+  ],
+  "velikonoce": [
+    "w_velikonoce"
+  ],
+  "velikonoc": [
+    "w_velikonoce"
+  ],
+  "velikonocích": [
+    "w_velikonoce"
+  ],
+  "velikonocich": [
+    "w_velikonoce"
+  ],
+  "voják": [
+    "w_vojak"
+  ],
+  "vojak": [
+    "w_vojak"
+  ],
+  "vojáka": [
+    "w_vojak"
+  ],
+  "vojaka": [
+    "w_vojak"
+  ],
+  "vojákovi": [
+    "w_vojak"
+  ],
+  "vojakovi": [
+    "w_vojak"
+  ],
+  "vrátný": [
+    "w_vratny"
+  ],
+  "vratny": [
+    "w_vratny"
+  ],
+  "vrátná": [
+    "w_vratny"
+  ],
+  "vratna": [
+    "w_vratny"
+  ],
+  "vrátného": [
+    "w_vratny"
+  ],
+  "vratneho": [
+    "w_vratny"
+  ],
+  "vrátném": [
+    "w_vratny"
+  ],
+  "vratnem": [
+    "w_vratny"
+  ],
+  "vzkaz": [
+    "w_vzkaz"
+  ],
+  "vzkazu": [
+    "w_vzkaz"
+  ],
+  "země": [
+    "w_zeme"
+  ],
+  "zeme": [
+    "w_zeme"
+  ],
+  "zemi": [
+    "w_zeme"
+  ],
+  "žert": [
+    "w_zert"
+  ],
+  "zert": [
+    "w_zert"
+  ],
+  "žertu": [
+    "w_zert"
+  ],
+  "zertu": [
+    "w_zert"
+  ],
+  "blázen": [
+    "w_blazen"
+  ],
+  "blazen": [
+    "w_blazen"
+  ],
+  "blázna": [
+    "w_blazen"
+  ],
+  "blazna": [
+    "w_blazen"
+  ],
+  "bláznovi": [
+    "w_blazen"
+  ],
+  "blaznovi": [
+    "w_blazen"
+  ],
+  "únor": [
+    "w_unor"
+  ],
+  "unor": [
+    "w_unor"
+  ],
+  "února": [
+    "w_unor"
+  ],
+  "unora": [
+    "w_unor"
+  ],
+  "únoru": [
+    "w_unor"
+  ],
+  "unoru": [
+    "w_unor"
+  ],
+  "březen": [
+    "w_brezen"
+  ],
+  "brezen": [
+    "w_brezen"
+  ],
+  "března": [
+    "w_brezen"
+  ],
+  "brezna": [
+    "w_brezen"
+  ],
+  "březnu": [
+    "w_brezen"
+  ],
+  "breznu": [
+    "w_brezen"
+  ],
+  "duben": [
+    "w_duben"
+  ],
+  "dubna": [
+    "w_duben"
+  ],
+  "dubnu": [
+    "w_duben"
+  ],
+  "květen": [
+    "w_kveten"
+  ],
+  "kveten": [
+    "w_kveten"
+  ],
+  "května": [
+    "w_kveten"
+  ],
+  "kvetna": [
+    "w_kveten"
+  ],
+  "květnu": [
+    "w_kveten"
+  ],
+  "kvetnu": [
+    "w_kveten"
+  ],
+  "červen": [
+    "w_cerven"
+  ],
+  "cerven": [
+    "w_cerven"
+  ],
+  "června": [
+    "w_cerven"
+  ],
+  "cervna": [
+    "w_cerven"
+  ],
+  "červnu": [
+    "w_cerven"
+  ],
+  "cervnu": [
+    "w_cerven"
+  ],
+  "červenec": [
+    "w_cervenec"
+  ],
+  "cervenec": [
+    "w_cervenec"
+  ],
+  "července": [
+    "w_cervenec"
+  ],
+  "cervence": [
+    "w_cervenec"
+  ],
+  "červenci": [
+    "w_cervenec"
+  ],
+  "cervenci": [
+    "w_cervenec"
+  ],
+  "srpen": [
+    "w_srpen"
+  ],
+  "srpna": [
+    "w_srpen"
+  ],
+  "srpnu": [
+    "w_srpen"
+  ],
+  "říjen": [
+    "w_rijen"
+  ],
+  "rijen": [
+    "w_rijen"
+  ],
+  "října": [
+    "w_rijen"
+  ],
+  "rijna": [
+    "w_rijen"
+  ],
+  "říjnu": [
+    "w_rijen"
+  ],
+  "rijnu": [
+    "w_rijen"
+  ],
+  "listopad": [
+    "w_listopad"
+  ],
+  "listopadu": [
+    "w_listopad"
+  ],
+  "prosinec": [
+    "w_prosinec"
+  ],
+  "prosince": [
+    "w_prosinec"
+  ],
+  "prosinci": [
+    "w_prosinec"
+  ],
+  "základní škola": [
+    "w_zakladni_skola"
+  ],
+  "zakladni skola": [
+    "w_zakladni_skola"
+  ],
+  "základní": [
+    "w_zakladni_skola"
+  ],
+  "zakladni": [
+    "w_zakladni_skola"
+  ],
+  "základní školy": [
+    "w_zakladni_skola"
+  ],
+  "zakladni skoly": [
+    "w_zakladni_skola"
+  ],
+  "základní školu": [
+    "w_zakladni_skola"
+  ],
+  "zakladni skolu": [
+    "w_zakladni_skola"
+  ],
+  "základní škole": [
+    "w_zakladni_skola"
+  ],
+  "zakladni skole": [
+    "w_zakladni_skola"
+  ],
+  "zimní stadion": [
+    "w_zimni_stadion"
+  ],
+  "zimni stadion": [
+    "w_zimni_stadion"
+  ],
+  "zimní": [
+    "w_zimni_stadion"
+  ],
+  "zimni": [
+    "w_zimni_stadion"
+  ],
+  "stadion": [
+    "w_zimni_stadion"
+  ],
+  "zimního stadionu": [
+    "w_zimni_stadion"
+  ],
+  "zimniho stadionu": [
+    "w_zimni_stadion"
+  ],
+  "zimního": [
+    "w_zimni_stadion"
+  ],
+  "zimniho": [
+    "w_zimni_stadion"
+  ],
+  "stadionu": [
+    "w_zimni_stadion"
+  ],
+  "zimním stadionu": [
+    "w_zimni_stadion"
+  ],
+  "zimnim stadionu": [
+    "w_zimni_stadion"
+  ],
+  "zimním": [
+    "w_zimni_stadion"
+  ],
+  "zimnim": [
+    "w_zimni_stadion"
+  ],
+  "zoologická zahrada": [
+    "w_zoologicka_zahrada"
+  ],
+  "zoologicka zahrada": [
+    "w_zoologicka_zahrada"
+  ],
+  "zoologická": [
+    "w_zoologicka_zahrada"
+  ],
+  "zoologicka": [
+    "w_zoologicka_zahrada"
+  ],
+  "zoologické zahrady": [
+    "w_zoologicka_zahrada"
+  ],
+  "zoologicke zahrady": [
+    "w_zoologicka_zahrada"
+  ],
+  "zoologické": [
+    "w_zoologicka_zahrada"
+  ],
+  "zoologicke": [
+    "w_zoologicka_zahrada"
+  ],
+  "zoologickou zahradu": [
+    "w_zoologicka_zahrada"
+  ],
+  "zoologickou": [
+    "w_zoologicka_zahrada"
+  ],
+  "zoologické zahradě": [
+    "w_zoologicka_zahrada"
+  ],
+  "zoologicke zahrade": [
+    "w_zoologicka_zahrada"
+  ],
+  "válka": [
+    "w_valka"
+  ],
+  "valka": [
+    "w_valka"
+  ],
+  "války": [
+    "w_valka"
+  ],
+  "valky": [
+    "w_valka"
+  ],
+  "válku": [
+    "w_valka"
+  ],
+  "valku": [
+    "w_valka"
+  ],
+  "válce": [
+    "w_valka"
+  ],
+  "valce": [
+    "w_valka"
+  ],
+  "heslo": [
+    "w_heslo"
+  ],
+  "hesla": [
+    "w_heslo"
+  ],
+  "heslu": [
+    "w_heslo"
+  ],
+  "dostat": [
+    "w_dostat"
+  ],
+  "dostanu": [
+    "w_dostat"
+  ],
+  "dostaneš": [
+    "w_dostat"
+  ],
+  "dostanes": [
+    "w_dostat"
+  ],
+  "dostane": [
+    "w_dostat"
+  ],
+  "dostaneme": [
+    "w_dostat"
+  ],
+  "dostanete": [
+    "w_dostat"
+  ],
+  "dostanou": [
+    "w_dostat"
+  ],
+  "lhát": [
+    "w_lhat"
+  ],
+  "lhat": [
+    "w_lhat"
+  ],
+  "lžu": [
+    "w_lhat"
+  ],
+  "lzu": [
+    "w_lhat"
+  ],
+  "lžeš": [
+    "w_lhat"
+  ],
+  "lzes": [
+    "w_lhat"
+  ],
+  "lže": [
+    "w_lhat"
+  ],
+  "lze": [
+    "w_lhat"
+  ],
+  "lžeme": [
+    "w_lhat"
+  ],
+  "lzeme": [
+    "w_lhat"
+  ],
+  "lžete": [
+    "w_lhat"
+  ],
+  "lzete": [
+    "w_lhat"
+  ],
+  "lžou": [
+    "w_lhat"
+  ],
+  "lzou": [
+    "w_lhat"
+  ],
+  "omlouvat se": [
+    "w_omlouvat_se"
+  ],
+  "omlouvat": [
+    "w_omlouvat_se"
+  ],
+  "omlouvám se": [
+    "w_omlouvat_se"
+  ],
+  "omlouvam se": [
+    "w_omlouvat_se"
+  ],
+  "omlouvám": [
+    "w_omlouvat_se"
+  ],
+  "omlouvam": [
+    "w_omlouvat_se"
+  ],
+  "omlouváš se": [
+    "w_omlouvat_se"
+  ],
+  "omlouvas se": [
+    "w_omlouvat_se"
+  ],
+  "omlouváš": [
+    "w_omlouvat_se"
+  ],
+  "omlouvas": [
+    "w_omlouvat_se"
+  ],
+  "omlouvá se": [
+    "w_omlouvat_se"
+  ],
+  "omlouva se": [
+    "w_omlouvat_se"
+  ],
+  "omlouvá": [
+    "w_omlouvat_se"
+  ],
+  "omlouva": [
+    "w_omlouvat_se"
+  ],
+  "omlouváme se": [
+    "w_omlouvat_se"
+  ],
+  "omlouvame se": [
+    "w_omlouvat_se"
+  ],
+  "omlouváme": [
+    "w_omlouvat_se"
+  ],
+  "omlouvame": [
+    "w_omlouvat_se"
+  ],
+  "omlouváte se": [
+    "w_omlouvat_se"
+  ],
+  "omlouvate se": [
+    "w_omlouvat_se"
+  ],
+  "omlouváte": [
+    "w_omlouvat_se"
+  ],
+  "omlouvate": [
+    "w_omlouvat_se"
+  ],
+  "omlouvají se": [
+    "w_omlouvat_se"
+  ],
+  "omlouvaji se": [
+    "w_omlouvat_se"
+  ],
+  "omlouvají": [
+    "w_omlouvat_se"
+  ],
+  "omlouvaji": [
+    "w_omlouvat_se"
+  ],
+  "oslavovat": [
+    "w_oslavovat"
+  ],
+  "oslavuju": [
+    "w_oslavovat"
+  ],
+  "oslavuješ": [
+    "w_oslavovat"
+  ],
+  "oslavujes": [
+    "w_oslavovat"
+  ],
+  "oslavuje": [
+    "w_oslavovat"
+  ],
+  "oslavujeme": [
+    "w_oslavovat"
+  ],
+  "oslavujete": [
+    "w_oslavovat"
+  ],
+  "oslavujou": [
+    "w_oslavovat"
+  ],
+  "sednout si": [
+    "w_sednout_si"
+  ],
+  "sednout": [
+    "w_sednout_si"
+  ],
+  "sednu si": [
+    "w_sednout_si"
+  ],
+  "sednu": [
+    "w_sednout_si"
+  ],
+  "sedneš si": [
+    "w_sednout_si"
+  ],
+  "sednes si": [
+    "w_sednout_si"
+  ],
+  "sedneš": [
+    "w_sednout_si"
+  ],
+  "sednes": [
+    "w_sednout_si"
+  ],
+  "sedne si": [
+    "w_sednout_si"
+  ],
+  "sedne": [
+    "w_sednout_si"
+  ],
+  "sedneme si": [
+    "w_sednout_si"
+  ],
+  "sedneme": [
+    "w_sednout_si"
+  ],
+  "sednete si": [
+    "w_sednout_si"
+  ],
+  "sednete": [
+    "w_sednout_si"
+  ],
+  "sednou si": [
+    "w_sednout_si"
+  ],
+  "sednou": [
+    "w_sednout_si"
+  ],
+  "sejít se": [
+    "w_sejit_se"
+  ],
+  "sejit se": [
+    "w_sejit_se"
+  ],
+  "sejít": [
+    "w_sejit_se"
+  ],
+  "sejit": [
+    "w_sejit_se"
+  ],
+  "sejdu se": [
+    "w_sejit_se"
+  ],
+  "sejdu": [
+    "w_sejit_se"
+  ],
+  "sejdeš se": [
+    "w_sejit_se"
+  ],
+  "sejdes se": [
+    "w_sejit_se"
+  ],
+  "sejdeš": [
+    "w_sejit_se"
+  ],
+  "sejdes": [
+    "w_sejit_se"
+  ],
+  "sejde se": [
+    "w_sejit_se"
+  ],
+  "sejde": [
+    "w_sejit_se"
+  ],
+  "sejdeme se": [
+    "w_sejit_se"
+  ],
+  "sejdeme": [
+    "w_sejit_se"
+  ],
+  "sejdete se": [
+    "w_sejit_se"
+  ],
+  "sejdete": [
+    "w_sejit_se"
+  ],
+  "sejdou se": [
+    "w_sejit_se"
+  ],
+  "sejdou": [
+    "w_sejit_se"
+  ],
+  "splést se": [
+    "w_splest_se"
+  ],
+  "splest se": [
+    "w_splest_se"
+  ],
+  "splést": [
+    "w_splest_se"
+  ],
+  "splest": [
+    "w_splest_se"
+  ],
+  "spletu se": [
+    "w_splest_se"
+  ],
+  "spletu": [
+    "w_splest_se"
+  ],
+  "spleteš se": [
+    "w_splest_se"
+  ],
+  "spletes se": [
+    "w_splest_se"
+  ],
+  "spleteš": [
+    "w_splest_se"
+  ],
+  "spletes": [
+    "w_splest_se"
+  ],
+  "splete se": [
+    "w_splest_se"
+  ],
+  "splete": [
+    "w_splest_se"
+  ],
+  "spleteme se": [
+    "w_splest_se"
+  ],
+  "spleteme": [
+    "w_splest_se"
+  ],
+  "spletete se": [
+    "w_splest_se"
+  ],
+  "spletete": [
+    "w_splest_se"
+  ],
+  "spletou se": [
+    "w_splest_se"
+  ],
+  "spletou": [
+    "w_splest_se"
+  ],
+  "vrátit se": [
+    "w_vratit_se"
+  ],
+  "vratit se": [
+    "w_vratit_se"
+  ],
+  "vrátit": [
+    "w_vratit_se"
+  ],
+  "vratit": [
+    "w_vratit_se"
+  ],
+  "vrátím se": [
+    "w_vratit_se"
+  ],
+  "vratim se": [
+    "w_vratit_se"
+  ],
+  "vrátím": [
+    "w_vratit_se"
+  ],
+  "vratim": [
+    "w_vratit_se"
+  ],
+  "vrátíš se": [
+    "w_vratit_se"
+  ],
+  "vratis se": [
+    "w_vratit_se"
+  ],
+  "vrátíš": [
+    "w_vratit_se"
+  ],
+  "vratis": [
+    "w_vratit_se"
+  ],
+  "vrátí se": [
+    "w_vratit_se"
+  ],
+  "vrati se": [
+    "w_vratit_se"
+  ],
+  "vrátí": [
+    "w_vratit_se"
+  ],
+  "vrati": [
+    "w_vratit_se"
+  ],
+  "vrátíme se": [
+    "w_vratit_se"
+  ],
+  "vratime se": [
+    "w_vratit_se"
+  ],
+  "vrátíme": [
+    "w_vratit_se"
+  ],
+  "vratime": [
+    "w_vratit_se"
+  ],
+  "vrátíte se": [
+    "w_vratit_se"
+  ],
+  "vratite se": [
+    "w_vratit_se"
+  ],
+  "vrátíte": [
+    "w_vratit_se"
+  ],
+  "vratite": [
+    "w_vratit_se"
+  ],
+  "vypadat": [
+    "w_vypadat"
+  ],
+  "vypadám": [
+    "w_vypadat"
+  ],
+  "vypadam": [
+    "w_vypadat"
+  ],
+  "vypadáš": [
+    "w_vypadat"
+  ],
+  "vypadas": [
+    "w_vypadat"
+  ],
+  "vypadá": [
+    "w_vypadat"
+  ],
+  "vypada": [
+    "w_vypadat"
+  ],
+  "vypadáme": [
+    "w_vypadat"
+  ],
+  "vypadame": [
+    "w_vypadat"
+  ],
+  "vypadáte": [
+    "w_vypadat"
+  ],
+  "vypadate": [
+    "w_vypadat"
+  ],
+  "vypadají": [
+    "w_vypadat"
+  ],
+  "vypadaji": [
+    "w_vypadat"
+  ],
+  "vyřídit": [
+    "w_vyridit"
+  ],
+  "vyridit": [
+    "w_vyridit"
+  ],
+  "vyřídím": [
+    "w_vyridit"
+  ],
+  "vyridim": [
+    "w_vyridit"
+  ],
+  "vyřídíš": [
+    "w_vyridit"
+  ],
+  "vyridis": [
+    "w_vyridit"
+  ],
+  "vyřídí": [
+    "w_vyridit"
+  ],
+  "vyridi": [
+    "w_vyridit"
+  ],
+  "vyřídíme": [
+    "w_vyridit"
+  ],
+  "vyridime": [
+    "w_vyridit"
+  ],
+  "vyřídíte": [
+    "w_vyridit"
+  ],
+  "vyridite": [
+    "w_vyridit"
+  ],
+  "začít": [
+    "w_zacit"
+  ],
+  "zacit": [
+    "w_zacit"
+  ],
+  "začnu": [
+    "w_zacit"
+  ],
+  "zacnu": [
+    "w_zacit"
+  ],
+  "začneš": [
+    "w_zacit"
+  ],
+  "zacnes": [
+    "w_zacit"
+  ],
+  "začne": [
+    "w_zacit"
+  ],
+  "zacne": [
+    "w_zacit"
+  ],
+  "začneme": [
+    "w_zacit"
+  ],
+  "zacneme": [
+    "w_zacit"
+  ],
+  "začnete": [
+    "w_zacit"
+  ],
+  "zacnete": [
+    "w_zacit"
+  ],
+  "začnou": [
+    "w_zacit"
+  ],
+  "zacnou": [
+    "w_zacit"
+  ],
+  "zamilovat se": [
+    "w_zamilovat_se"
+  ],
+  "zamilovat": [
+    "w_zamilovat_se"
+  ],
+  "zamiluju se": [
+    "w_zamilovat_se"
+  ],
+  "zamiluju": [
+    "w_zamilovat_se"
+  ],
+  "zamiluješ se": [
+    "w_zamilovat_se"
+  ],
+  "zamilujes se": [
+    "w_zamilovat_se"
+  ],
+  "zamiluješ": [
+    "w_zamilovat_se"
+  ],
+  "zamilujes": [
+    "w_zamilovat_se"
+  ],
+  "zamiluje se": [
+    "w_zamilovat_se"
+  ],
+  "zamiluje": [
+    "w_zamilovat_se"
+  ],
+  "zamilujeme se": [
+    "w_zamilovat_se"
+  ],
+  "zamilujeme": [
+    "w_zamilovat_se"
+  ],
+  "zamilujete se": [
+    "w_zamilovat_se"
+  ],
+  "zamilujete": [
+    "w_zamilovat_se"
+  ],
+  "zamilujou se": [
+    "w_zamilovat_se"
+  ],
+  "zamilujou": [
+    "w_zamilovat_se"
+  ],
+  "zapomenout": [
+    "w_zapomenout"
+  ],
+  "zapomenu": [
+    "w_zapomenout"
+  ],
+  "zapomeneš": [
+    "w_zapomenout"
+  ],
+  "zapomenes": [
+    "w_zapomenout"
+  ],
+  "zapomene": [
+    "w_zapomenout"
+  ],
+  "zapomeneme": [
+    "w_zapomenout"
+  ],
+  "zapomenete": [
+    "w_zapomenout"
+  ],
+  "zapomenou": [
+    "w_zapomenout"
+  ],
+  "zbláznit se": [
+    "w_zblaznit_se"
+  ],
+  "zblaznit se": [
+    "w_zblaznit_se"
+  ],
+  "zbláznit": [
+    "w_zblaznit_se"
+  ],
+  "zblaznit": [
+    "w_zblaznit_se"
+  ],
+  "zblázním se": [
+    "w_zblaznit_se"
+  ],
+  "zblaznim se": [
+    "w_zblaznit_se"
+  ],
+  "zblázním": [
+    "w_zblaznit_se"
+  ],
+  "zblaznim": [
+    "w_zblaznit_se"
+  ],
+  "zblázníš se": [
+    "w_zblaznit_se"
+  ],
+  "zblaznis se": [
+    "w_zblaznit_se"
+  ],
+  "zblázníš": [
+    "w_zblaznit_se"
+  ],
+  "zblaznis": [
+    "w_zblaznit_se"
+  ],
+  "zblázní se": [
+    "w_zblaznit_se"
+  ],
+  "zblazni se": [
+    "w_zblaznit_se"
+  ],
+  "zblázní": [
+    "w_zblaznit_se"
+  ],
+  "zblazni": [
+    "w_zblaznit_se"
+  ],
+  "zblázníme se": [
+    "w_zblaznit_se"
+  ],
+  "zblaznime se": [
+    "w_zblaznit_se"
+  ],
+  "zblázníme": [
+    "w_zblaznit_se"
+  ],
+  "zblaznime": [
+    "w_zblaznit_se"
+  ],
+  "zblázníte se": [
+    "w_zblaznit_se"
+  ],
+  "zblaznite se": [
+    "w_zblaznit_se"
+  ],
+  "zblázníte": [
+    "w_zblaznit_se"
+  ],
+  "zblaznite": [
+    "w_zblaznit_se"
+  ],
+  "všimnout si": [
+    "w_vsimnout_si"
+  ],
+  "vsimnout si": [
+    "w_vsimnout_si"
+  ],
+  "všimnout": [
+    "w_vsimnout_si"
+  ],
+  "vsimnout": [
+    "w_vsimnout_si"
+  ],
+  "všimnu si": [
+    "w_vsimnout_si"
+  ],
+  "vsimnu si": [
+    "w_vsimnout_si"
+  ],
+  "všimnu": [
+    "w_vsimnout_si"
+  ],
+  "vsimnu": [
+    "w_vsimnout_si"
+  ],
+  "všimneš si": [
+    "w_vsimnout_si"
+  ],
+  "vsimnes si": [
+    "w_vsimnout_si"
+  ],
+  "všimneš": [
+    "w_vsimnout_si"
+  ],
+  "vsimnes": [
+    "w_vsimnout_si"
+  ],
+  "všimne si": [
+    "w_vsimnout_si"
+  ],
+  "vsimne si": [
+    "w_vsimnout_si"
+  ],
+  "všimne": [
+    "w_vsimnout_si"
+  ],
+  "vsimne": [
+    "w_vsimnout_si"
+  ],
+  "všimneme si": [
+    "w_vsimnout_si"
+  ],
+  "vsimneme si": [
+    "w_vsimnout_si"
+  ],
+  "všimneme": [
+    "w_vsimnout_si"
+  ],
+  "vsimneme": [
+    "w_vsimnout_si"
+  ],
+  "všimnete si": [
+    "w_vsimnout_si"
+  ],
+  "vsimnete si": [
+    "w_vsimnout_si"
+  ],
+  "všimnete": [
+    "w_vsimnout_si"
+  ],
+  "vsimnete": [
+    "w_vsimnout_si"
+  ],
+  "všimnou si": [
+    "w_vsimnout_si"
+  ],
+  "vsimnou si": [
+    "w_vsimnout_si"
+  ],
+  "všimnou": [
+    "w_vsimnout_si"
+  ],
+  "vsimnou": [
+    "w_vsimnout_si"
+  ],
+  "vážit si": [
+    "w_vazit_si"
+  ],
+  "vazit si": [
+    "w_vazit_si"
+  ],
+  "vážit": [
+    "w_vazit_si"
+  ],
+  "vazit": [
+    "w_vazit_si"
+  ],
+  "vážím si": [
+    "w_vazit_si"
+  ],
+  "vazim si": [
+    "w_vazit_si"
+  ],
+  "vážím": [
+    "w_vazit_si"
+  ],
+  "vazim": [
+    "w_vazit_si"
+  ],
+  "vážíš si": [
+    "w_vazit_si"
+  ],
+  "vazis si": [
+    "w_vazit_si"
+  ],
+  "vážíš": [
+    "w_vazit_si"
+  ],
+  "vazis": [
+    "w_vazit_si"
+  ],
+  "váží si": [
+    "w_vazit_si"
+  ],
+  "vazi si": [
+    "w_vazit_si"
+  ],
+  "váží": [
+    "w_vazit_si"
+  ],
+  "vazi": [
+    "w_vazit_si"
+  ],
+  "vážíme si": [
+    "w_vazit_si"
+  ],
+  "vazime si": [
+    "w_vazit_si"
+  ],
+  "vážíme": [
+    "w_vazit_si"
+  ],
+  "vazime": [
+    "w_vazit_si"
+  ],
+  "vážíte si": [
+    "w_vazit_si"
+  ],
+  "vazite si": [
+    "w_vazit_si"
+  ],
+  "vážíte": [
+    "w_vazit_si"
+  ],
+  "vazite": [
+    "w_vazit_si"
+  ],
+  "účastnit se": [
+    "w_ucastnit_se"
+  ],
+  "ucastnit se": [
+    "w_ucastnit_se"
+  ],
+  "účastnit": [
+    "w_ucastnit_se"
+  ],
+  "ucastnit": [
+    "w_ucastnit_se"
+  ],
+  "účastním se": [
+    "w_ucastnit_se"
+  ],
+  "ucastnim se": [
+    "w_ucastnit_se"
+  ],
+  "účastním": [
+    "w_ucastnit_se"
+  ],
+  "ucastnim": [
+    "w_ucastnit_se"
+  ],
+  "účastníš se": [
+    "w_ucastnit_se"
+  ],
+  "ucastnis se": [
+    "w_ucastnit_se"
+  ],
+  "účastníš": [
+    "w_ucastnit_se"
+  ],
+  "ucastnis": [
+    "w_ucastnit_se"
+  ],
+  "účastní se": [
+    "w_ucastnit_se"
+  ],
+  "ucastni se": [
+    "w_ucastnit_se"
+  ],
+  "účastní": [
+    "w_ucastnit_se"
+  ],
+  "ucastni": [
+    "w_ucastnit_se"
+  ],
+  "účastníme se": [
+    "w_ucastnit_se"
+  ],
+  "ucastnime se": [
+    "w_ucastnit_se"
+  ],
+  "účastníme": [
+    "w_ucastnit_se"
+  ],
+  "ucastnime": [
+    "w_ucastnit_se"
+  ],
+  "účastníte se": [
+    "w_ucastnit_se"
+  ],
+  "ucastnite se": [
+    "w_ucastnit_se"
+  ],
+  "účastníte": [
+    "w_ucastnit_se"
+  ],
+  "ucastnite": [
+    "w_ucastnit_se"
+  ],
+  "pozvat": [
+    "w_pozvat"
+  ],
+  "pozvu": [
+    "w_pozvat"
+  ],
+  "pozveš": [
+    "w_pozvat"
+  ],
+  "pozves": [
+    "w_pozvat"
+  ],
+  "pozve": [
+    "w_pozvat"
+  ],
+  "pozveme": [
+    "w_pozvat"
+  ],
+  "pozvete": [
+    "w_pozvat"
+  ],
+  "pozvou": [
+    "w_pozvat"
+  ],
+  "přijet": [
+    "w_prijet"
+  ],
+  "prijet": [
+    "w_prijet"
+  ],
+  "přijedu": [
+    "w_prijet"
+  ],
+  "prijedu": [
+    "w_prijet"
+  ],
+  "přijedeš": [
+    "w_prijet"
+  ],
+  "prijedes": [
+    "w_prijet"
+  ],
+  "přijede": [
+    "w_prijet"
+  ],
+  "prijede": [
+    "w_prijet"
+  ],
+  "přijedeme": [
+    "w_prijet"
+  ],
+  "prijedeme": [
+    "w_prijet"
+  ],
+  "přijedete": [
+    "w_prijet"
+  ],
+  "prijedete": [
+    "w_prijet"
+  ],
+  "přijedou": [
+    "w_prijet"
+  ],
+  "prijedou": [
+    "w_prijet"
+  ],
+  "přijmout": [
+    "w_prijmout"
+  ],
+  "prijmout": [
+    "w_prijmout"
+  ],
+  "přijmu": [
+    "w_prijmout"
+  ],
+  "prijmu": [
+    "w_prijmout"
+  ],
+  "přijmeš": [
+    "w_prijmout"
+  ],
+  "prijmes": [
+    "w_prijmout"
+  ],
+  "přijme": [
+    "w_prijmout"
+  ],
+  "prijme": [
+    "w_prijmout"
+  ],
+  "přijmeme": [
+    "w_prijmout"
+  ],
+  "prijmeme": [
+    "w_prijmout"
+  ],
+  "přijmete": [
+    "w_prijmout"
+  ],
+  "prijmete": [
+    "w_prijmout"
+  ],
+  "přijmou": [
+    "w_prijmout"
+  ],
+  "prijmou": [
+    "w_prijmout"
+  ],
+  "nakupovat": [
+    "w_nakupovat"
+  ],
+  "nakupuju": [
+    "w_nakupovat"
+  ],
+  "nakupuješ": [
+    "w_nakupovat"
+  ],
+  "nakupujes": [
+    "w_nakupovat"
+  ],
+  "nakupuje": [
+    "w_nakupovat"
+  ],
+  "nakupujeme": [
+    "w_nakupovat"
+  ],
+  "nakupujete": [
+    "w_nakupovat"
+  ],
+  "nakupujou": [
+    "w_nakupovat"
+  ],
+  "letět": [
+    "w_letet"
+  ],
+  "letet": [
+    "w_letet"
+  ],
+  "letím": [
+    "w_letet"
+  ],
+  "letim": [
+    "w_letet"
+  ],
+  "letíš": [
+    "w_letet"
+  ],
+  "letis": [
+    "w_letet"
+  ],
+  "letí": [
+    "w_letet"
+  ],
+  "leti": [
+    "w_letet"
+  ],
+  "letíme": [
+    "w_letet"
+  ],
+  "letime": [
+    "w_letet"
+  ],
+  "letíte": [
+    "w_letet"
+  ],
+  "letite": [
+    "w_letet"
+  ],
+  "stát se": [
+    "w_stat_se"
+  ],
+  "stat se": [
+    "w_stat_se"
+  ],
+  "stanu se": [
+    "w_stat_se"
+  ],
+  "stanu": [
+    "w_stat_se"
+  ],
+  "staneš se": [
+    "w_stat_se"
+  ],
+  "stanes se": [
+    "w_stat_se"
+  ],
+  "staneš": [
+    "w_stat_se"
+  ],
+  "stanes": [
+    "w_stat_se"
+  ],
+  "stane se": [
+    "w_stat_se"
+  ],
+  "stane": [
+    "w_stat_se"
+  ],
+  "staneme se": [
+    "w_stat_se"
+  ],
+  "staneme": [
+    "w_stat_se"
+  ],
+  "stanete se": [
+    "w_stat_se"
+  ],
+  "stanete": [
+    "w_stat_se"
+  ],
+  "stanou se": [
+    "w_stat_se"
+  ],
+  "stanou": [
+    "w_stat_se"
+  ],
+  "vyhrát": [
+    "w_vyhrat"
+  ],
+  "vyhrat": [
+    "w_vyhrat"
+  ],
+  "vyhraju": [
+    "w_vyhrat"
+  ],
+  "vyhraješ": [
+    "w_vyhrat"
+  ],
+  "vyhrajes": [
+    "w_vyhrat"
+  ],
+  "vyhraje": [
+    "w_vyhrat"
+  ],
+  "vyhrajeme": [
+    "w_vyhrat"
+  ],
+  "vyhrajete": [
+    "w_vyhrat"
+  ],
+  "vyhrajou": [
+    "w_vyhrat"
+  ],
+  "bezvadný": [
+    "w_bezvadny"
+  ],
+  "bezvadny": [
+    "w_bezvadny"
+  ],
+  "bezvadná": [
+    "w_bezvadny"
+  ],
+  "bezvadna": [
+    "w_bezvadny"
+  ],
+  "bezvadné": [
+    "w_bezvadny"
+  ],
+  "bezvadne": [
+    "w_bezvadny"
+  ],
+  "čínský": [
+    "w_cinsky"
+  ],
+  "cinsky": [
+    "w_cinsky"
+  ],
+  "čínská": [
+    "w_cinsky"
+  ],
+  "cinska": [
+    "w_cinsky"
+  ],
+  "čínské": [
+    "w_cinsky"
+  ],
+  "cinske": [
+    "w_cinsky"
+  ],
+  "hodný": [
+    "w_hodny"
+  ],
+  "hodny": [
+    "w_hodny"
+  ],
+  "hodná": [
+    "w_hodny"
+  ],
+  "hodna": [
+    "w_hodny"
+  ],
+  "hodné": [
+    "w_hodny"
+  ],
+  "laskavý": [
+    "w_laskavy"
+  ],
+  "laskavy": [
+    "w_laskavy"
+  ],
+  "laskavá": [
+    "w_laskavy"
+  ],
+  "laskava": [
+    "w_laskavy"
+  ],
+  "laskavé": [
+    "w_laskavy"
+  ],
+  "laskave": [
+    "w_laskavy"
+  ],
+  "lepší": [
+    "w_lepsi"
+  ],
+  "lepsi": [
+    "w_lepsi"
+  ],
+  "nemocný": [
+    "w_nemocny"
+  ],
+  "nemocny": [
+    "w_nemocny"
+  ],
+  "nemocná": [
+    "w_nemocny"
+  ],
+  "nemocna": [
+    "w_nemocny"
+  ],
+  "nemocné": [
+    "w_nemocny"
+  ],
+  "nemocne": [
+    "w_nemocny"
+  ],
+  "nesmělý": [
+    "w_nesmely"
+  ],
+  "nesmely": [
+    "w_nesmely"
+  ],
+  "nesmělá": [
+    "w_nesmely"
+  ],
+  "nesmela": [
+    "w_nesmely"
+  ],
+  "nesmělé": [
+    "w_nesmely"
+  ],
+  "nesmele": [
+    "w_nesmely"
+  ],
+  "podobný": [
+    "w_podobny"
+  ],
+  "podobny": [
+    "w_podobny"
+  ],
+  "podobná": [
+    "w_podobny"
+  ],
+  "podobna": [
+    "w_podobny"
+  ],
+  "podobné": [
+    "w_podobny"
+  ],
+  "podobne": [
+    "w_podobny"
+  ],
+  "protivný": [
+    "w_protivny"
+  ],
+  "protivny": [
+    "w_protivny"
+  ],
+  "protivná": [
+    "w_protivny"
+  ],
+  "protivna": [
+    "w_protivny"
+  ],
+  "protivné": [
+    "w_protivny"
+  ],
+  "protivne": [
+    "w_protivny"
+  ],
+  "přísný": [
+    "w_prisny"
+  ],
+  "prisny": [
+    "w_prisny"
+  ],
+  "přísná": [
+    "w_prisny"
+  ],
+  "prisna": [
+    "w_prisny"
+  ],
+  "přísné": [
+    "w_prisny"
+  ],
+  "prisne": [
+    "w_prisny"
+  ],
+  "stejný": [
+    "w_stejny"
+  ],
+  "stejny": [
+    "w_stejny"
+  ],
+  "stejná": [
+    "w_stejny"
+  ],
+  "stejna": [
+    "w_stejny"
+  ],
+  "stejné": [
+    "w_stejny"
+  ],
+  "stejne": [
+    "w_stejny",
+    "w_stejne"
+  ],
+  "veselý": [
+    "w_vesely"
+  ],
+  "vesely": [
+    "w_vesely"
+  ],
+  "veselá": [
+    "w_vesely"
+  ],
+  "vesela": [
+    "w_vesely"
+  ],
+  "veselé": [
+    "w_vesely"
+  ],
+  "vesele": [
+    "w_vesely"
+  ],
+  "bláznivý": [
+    "w_blaznivy"
+  ],
+  "blaznivy": [
+    "w_blaznivy"
+  ],
+  "bláznivá": [
+    "w_blaznivy"
+  ],
+  "blazniva": [
+    "w_blaznivy"
+  ],
+  "bláznivé": [
+    "w_blaznivy"
+  ],
+  "blaznive": [
+    "w_blaznivy"
+  ],
+  "osobní": [
+    "w_osobni"
+  ],
+  "osobni": [
+    "w_osobni"
+  ],
+  "až": [
+    "w_az"
+  ],
+  "az": [
+    "w_az"
+  ],
+  "jinak": [
+    "w_jinak"
+  ],
+  "mnoho": [
+    "w_mnoho"
+  ],
+  "naposledy": [
+    "w_naposledy"
+  ],
+  "oba": [
+    "w_oba"
+  ],
+  "obě": [
+    "w_oba"
+  ],
+  "obe": [
+    "w_oba"
+  ],
+  "půl": [
+    "w_pul"
+  ],
+  "pul": [
+    "w_pul"
+  ],
+  "půlka": [
+    "w_pul"
+  ],
+  "pulka": [
+    "w_pul"
+  ],
+  "stejně": [
+    "w_stejne"
+  ],
+  "tolik": [
+    "w_tolik"
+  ],
+  "úplně": [
+    "w_uplne",
+    "w_to_je_uplne_jedno"
+  ],
+  "uplne": [
+    "w_uplne",
+    "w_to_je_uplne_jedno"
+  ],
+  "zase": [
+    "w_zase"
+  ],
+  "pořád": [
+    "w_porad"
+  ],
+  "porad": [
+    "w_porad"
+  ],
+  "občas": [
+    "w_obcas"
+  ],
+  "obcas": [
+    "w_obcas"
+  ],
+  "obvykle": [
+    "w_obvykle"
+  ],
+  "pravidelně": [
+    "w_pravidelne"
+  ],
+  "pravidelne": [
+    "w_pravidelne"
+  ],
+  "několikrát": [
+    "w_nekolikrat"
+  ],
+  "nekolikrat": [
+    "w_nekolikrat"
+  ],
+  "málokdy": [
+    "w_malokdy"
+  ],
+  "malokdy": [
+    "w_malokdy"
+  ],
+  "dost": [
+    "w_dost"
+  ],
+  "náhodou": [
+    "w_nahodou"
+  ],
+  "nahodou": [
+    "w_nahodou"
+  ],
+  "do": [
+    "w_do",
+    "w_host_do_domu_buh_do_domu"
+  ],
+  "z / ze": [
+    "w_z_ze"
+  ],
+  "u": [
+    "w_u"
+  ],
+  "kolem": [
+    "w_kolem"
+  ],
+  "během": [
+    "w_behem"
+  ],
+  "behem": [
+    "w_behem"
+  ],
+  "kromě": [
+    "w_krome"
+  ],
+  "krome": [
+    "w_krome"
+  ],
+  "podle": [
+    "w_podle",
+    "w_podle_toho"
+  ],
+  "kousek od": [
+    "w_kousek_od"
+  ],
+  "co se stalo": [
+    "w_co_se_stalo"
+  ],
+  "to nejde": [
+    "w_to_nejde"
+  ],
+  "nejde": [
+    "w_to_nejde"
+  ],
+  "to je úplně jedno": [
+    "w_to_je_uplne_jedno"
+  ],
+  "to je uplne jedno": [
+    "w_to_je_uplne_jedno"
+  ],
+  "jak chceš": [
+    "w_jak_chces"
+  ],
+  "jak chces": [
+    "w_jak_chces"
+  ],
+  "být vedle": [
+    "w_byt_vedle"
+  ],
+  "byt vedle": [
+    "w_byt_vedle"
+  ],
+  "dělat si z někoho legraci": [
+    "w_delat_si_z_nekoho_legraci"
+  ],
+  "delat si z nekoho legraci": [
+    "w_delat_si_z_nekoho_legraci"
+  ],
+  "někoho": [
+    "w_delat_si_z_nekoho_legraci"
+  ],
+  "nekoho": [
+    "w_delat_si_z_nekoho_legraci"
+  ],
+  "legraci": [
+    "w_delat_si_z_nekoho_legraci"
+  ],
+  "kdepak": [
+    "w_kdepak"
+  ],
+  "to snad není pravda": [
+    "w_to_snad_neni_pravda"
+  ],
+  "to snad neni pravda": [
+    "w_to_snad_neni_pravda"
+  ],
+  "no tohle": [
+    "w_no_tohle"
+  ],
+  "tohle": [
+    "w_no_tohle"
+  ],
+  "a tečka": [
+    "w_a_tecka"
+  ],
+  "a tecka": [
+    "w_a_tecka"
+  ],
+  "to těžko říct": [
+    "w_to_tezko_rict"
+  ],
+  "to tezko rict": [
+    "w_to_tezko_rict"
+  ],
+  "těžko": [
+    "w_to_tezko_rict"
+  ],
+  "tezko": [
+    "w_to_tezko_rict"
+  ],
+  "říct": [
+    "w_to_tezko_rict"
+  ],
+  "rict": [
+    "w_to_tezko_rict"
+  ],
+  "co je nového": [
+    "w_co_je_noveho"
+  ],
+  "co je noveho": [
+    "w_co_je_noveho"
+  ],
+  "nového": [
+    "w_co_je_noveho"
+  ],
+  "noveho": [
+    "w_co_je_noveho"
+  ],
+  "jen tak": [
+    "w_jen_tak"
+  ],
+  "tak": [
+    "w_jen_tak"
+  ],
+  "podle toho": [
+    "w_podle_toho"
+  ],
+  "toho": [
+    "w_podle_toho"
+  ],
+  "rád tě vidím": [
+    "w_rad_te_vidim"
+  ],
+  "rad te vidim": [
+    "w_rad_te_vidim"
+  ],
+  "tě": [
+    "w_rad_te_vidim"
+  ],
+  "te": [
+    "w_rad_te_vidim"
+  ],
+  "host a ryba třetí den smrdí": [
+    "w_host_a_ryba_treti_den_smrdi"
+  ],
+  "host a ryba treti den smrdi": [
+    "w_host_a_ryba_treti_den_smrdi"
+  ],
+  "třetí": [
+    "w_host_a_ryba_treti_den_smrdi"
+  ],
+  "treti": [
+    "w_host_a_ryba_treti_den_smrdi"
+  ],
+  "smrdí": [
+    "w_host_a_ryba_treti_den_smrdi"
+  ],
+  "smrdi": [
+    "w_host_a_ryba_treti_den_smrdi"
+  ],
+  "host do domu bůh do domu": [
+    "w_host_do_domu_buh_do_domu"
+  ],
+  "host do domu buh do domu": [
+    "w_host_do_domu_buh_do_domu"
+  ],
+  "bůh": [
+    "w_host_do_domu_buh_do_domu"
+  ],
+  "buh": [
+    "w_host_do_domu_buh_do_domu"
+  ],
+  "leje jako z konve": [
+    "w_leje_jako_z_konve"
+  ],
+  "leje": [
+    "w_leje_jako_z_konve"
+  ],
+  "jako": [
+    "w_leje_jako_z_konve"
+  ],
+  "konve": [
+    "w_leje_jako_z_konve"
   ]
 }

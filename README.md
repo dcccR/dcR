@@ -1,7 +1,7 @@
 # ČEŠTINA APP
 
 捷克語整合複習 App。規格見 [`docs/design-spec.md`](docs/design-spec.md)，
-程式架構見 [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)（含流程圖）。依規格實作，目前完成 **M0 資料管線** 與 **M1 單字模組（無語音）**。
+程式架構見 [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)（含流程圖）。依規格實作，目前完成 **M0 資料管線**、**M1 單字模組（無語音）**、**文法閱讀與全域搜尋**，內容到 L8。
 
 不計分、不計時、不排行。回饋只有「對／錯 + 解釋」與「這個單元學完了沒」。
 
@@ -9,10 +9,33 @@
 
 ```bash
 npm install
-npm run ingest      # 來源 → content/*.json + content/REPORT.md
 npm run validate    # id 唯一、unit ≤12 字、雙向參照一致…
 npm run dev
 ```
+
+## 新增一課（L8 起）
+
+> ⚠️ **不要再跑 `npm run ingest`。** L1–L7 的教材 HTML 不在 `sources/`，重跑會用種子資料覆寫整份內容。
+> ingest 現在偵測到 `content/lessons/` 就會拒絕執行。
+
+L8 起，`content/*.json` 就是正本，新課以「追加」的方式加入：
+
+1. 把新課整理成 `content/lessons/<課次>.json`（格式見 `content/lessons/L8.json`）：
+   - `grammar`：新文法節（`number` 接續、`source` 如 `L9p1`、`categories`、`bodyHtml`）
+   - `words`：新單字（與 `words.json` 同欄位，不需 `units`／例句 id）
+   - `updates`：既有單字要補的來源、例句、文法參照
+   - `topics`：新主題（若有）
+2. 新課次標籤要先加進 `src/types/content.ts` 的 `SOURCES`（L8–L11 已加）。
+3. `npm run add-lessons && npm run validate`
+
+`add-lessons` 可重跑（已加過的字與文法節會略過）；它只在主題末尾**追加**新小節，既有小節的 id 與字不變，使用者的學習進度不受影響。
+
+## 文法與搜尋
+
+- 「文法」分頁：依課次或依主題分區瀏覽，可就地搜尋標題與內文；每節可標為已讀。
+- 文法節內，點粗體捷克文的任一個字會查單字（變格形也查得到）並可朗讀整句；頂部列出本節相關單字。
+- 單字卡的「文法」標籤與 vazba 框都會連到對應的文法節。
+- 全域搜尋（單字頁頂部，或 `#/search?q=`）同時找單字、文法節、例句；不打變音符也行（`cestina` → `čeština`），輸入變格形也找得到（`Praze` → `Praha`）。
 
 其他指令：`npm run build`、`npm test`（Vitest，41 項）、`npm run e2e`（Playwright 煙霧測試）。
 

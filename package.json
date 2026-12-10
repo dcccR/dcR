@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "ingest": "tsx scripts/ingest.ts",
     "validate": "tsx scripts/validate.ts",
+    "add-lessons": "tsx scripts/add-lessons.ts",
     "test": "vitest run",
     "typecheck": "tsc -b --noEmit false --force",
     "e2e": "node e2e/smoke.mjs",

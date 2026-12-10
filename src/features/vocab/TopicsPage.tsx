@@ -3,6 +3,7 @@ import { listTopics, unitsOfTopic, verbTopic, wordsOfTopic, units as allUnits, w
 import { useUser } from "@/store/user";
 import { ProgressBlocks } from "@/components/Bits";
 import { PageHeader } from "@/components/AppShell";
+import { SearchBar } from "@/components/SearchBar";
 import { SOURCES, type Source } from "@/types/content";
 import { useState } from "react";
 
@@ -29,6 +30,8 @@ export function TopicsPage() {
   return (
     <>
       <PageHeader title="Slovíčka 單字" subtitle="主題 → 小節（每節 ≤10 字）→ 單字卡 → 檢查點" />
+
+      <SearchBar />
 
       <div className="mb-4 flex flex-wrap items-center gap-2">
         <select

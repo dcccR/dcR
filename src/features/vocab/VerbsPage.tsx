@@ -29,7 +29,25 @@ export function VerbGroupsPage() {
                     {g.zh} <span className="tag-mono text-[var(--ink-soft)]">{g.cz}</span>
                   </p>
                   <p className="text-sm text-[var(--ink-soft)]">
-                    {g.hint} ・ {count} 個 ・ 文法第 {g.grammarRefs.join("、")} 節
+                    {g.hint} ・ {count} 個 ・ 文法第{" "}
+                    {g.grammarRefs.map((n, i) => (
+                      <span key={n}>
+                        {i > 0 && "、"}
+                        <span
+                          role="link"
+                          tabIndex={0}
+                          className="underline"
+                          onClick={(e) => {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            navigate(`/grammar/${n}`);
+                          }}
+                        >
+                          {n}
+                        </span>
+                      </span>
+                    ))}{" "}
+                    節
                   </p>
                 </div>
                 <ProgressBlocks states={us.map((u) => unitProgress[u.id]?.status ?? "new")} />
