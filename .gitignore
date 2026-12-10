@@ -7,3 +7,5 @@ e2e/shots/
 
 # 教材原始檔不進版控
 sources/*.html
+
+*.tsbuildinfo
